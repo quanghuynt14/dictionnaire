@@ -249,10 +249,14 @@ def apply_edits(entries, code):
             # Un patch `blocks` écrit avant la troisième langue remplace les
             # sens vietnamiens ; il ne doit pas effacer l'anglais de
             # « faire » venu du Wiktionnaire anglais.
+            # Un patch qui écrit lui-même des blocs d'une langue (« en »)
+            # remplace aussi ceux-là : corriger « cintre », c'est corriger
+            # le vietnamien ET l'anglais, sans doublon.
             if "blocks" in patch:
                 home = "fr" if code == "vi" else "vi"
+                written = {b.get("gloss_lang", home) for b in patch["blocks"]}
                 added = added + [b for b in base.get("blocks", [])
-                                 if b.get("gloss_lang", "vi") != home]
+                                 if b.get("gloss_lang", "vi") not in written | {home}]
             base.update({k: v for k, v in patch.items() if k not in ("id", "add_blocks")})
             # Les sens vietnamiens d'abord : c'est la langue du dictionnaire.
             base["blocks"] = sorted(base.get("blocks", []) + added,
