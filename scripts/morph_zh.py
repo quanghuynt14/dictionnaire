@@ -613,7 +613,11 @@ def merge(by_word, freq):
                 # « 着 » -> 著, qu'OpenCC garde tel quel : 着 est le plus
                 # courant, c'est lui qu'on écrit. « 㐀 » -> 丘 n'est qu'une
                 # graphie rare de 丘 : une seule entrée, sous 丘.
-                if freq.get(word) > freq.get(targets[0]):
+                # « 咁 » -> 銜 n'en est pas : 銜 a sa forme simplifiée, 衔.
+                # 咁 est fréquent par ses sens cantonais, que l'entrée ne
+                # garde pas.
+                if (freq.get(word) > freq.get(targets[0])
+                        and simplify(targets[0]) in (targets[0], word)):
                     confirmed = targets
                 else:
                     union(word, targets[0])
@@ -661,9 +665,12 @@ def merge(by_word, freq):
         # la page principale. Un renvoi seul ne suffit pas : « 囯 » renvoie
         # aussi à 國, mais personne ne l'écrit ; il doit être plus fréquent
         # que la page.
+        # Le renvoi ne vaut que pour une page sans forme simplifiée à elle :
+        # 咁 renvoie à 銜, mais 銜 s'écrit 衔.
         picks = [m for m in members if also_simplified(m) and (
             m == main or simplifies_to(main, m)
-            or (main in redirect_of.get(m, ()) and freq.get(m) > freq.get(main)))]
+            or (main in redirect_of.get(m, ()) and simplify(main) == main
+                and freq.get(m) > freq.get(main)))]
         if picks:
             best = max(picks, key=lambda m: (freq.get(m), m == head, m))
             # « 𧹒 », simplification non standard de 買 qu'OpenCC admet,
