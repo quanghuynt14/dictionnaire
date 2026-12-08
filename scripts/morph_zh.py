@@ -669,11 +669,13 @@ def merge(by_word, freq):
         # la page principale. Un renvoi seul ne suffit pas : « 囯 » renvoie
         # aussi à 國, mais personne ne l'écrit ; il doit être plus fréquent
         # que la page.
-        # Le renvoi ne vaut que pour une page sans page simplifiée à elle :
-        # 咁 renvoie à 銜, mais 銜 s'écrit 衔 ; 笵 renvoie à 範, qui s'écrit 范.
+        # Un renvoi sans sens à lui ne vaut que pour une page sans page
+        # simplifiée : 咁 renvoie à 銜, mais 銜 s'écrit 衔 ; 笵 renvoie à 範,
+        # qui s'écrit 范. 干, qui a ses sens, garde la tête.
         picks = [m for m in members if also_simplified(m) and (
             m == main or simplifies_to(main, m)
-            or (main in redirect_of.get(m, ()) and not own_simple(main, m)
+            or (main in redirect_of.get(m, ())
+                and (has_body(by_word[m]) or not own_simple(main, m))
                 and freq.get(m) > freq.get(main)))]
         if picks:
             best = max(picks, key=lambda m: (freq.get(m), m == head, m))

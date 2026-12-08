@@ -265,7 +265,13 @@ def main():
             own[lemmas[0]] = own.pop(word)
     missing = sorted(set(own) - heads)
     if missing:
-        raise SystemExit(f"entrées reindoo sans vedette : {missing[:10]}")
+        # Où le mot est parti : la vedette qui le range parmi ses graphies.
+        where = {w: sorted({t["lemma"] for t in forms.get(w, [])}) for w in missing[:10]}
+        for e in lexicon:
+            for w in missing[:10]:
+                if w in (e.get("variants") or []):
+                    where[w] = where[w] + [f"variante de {e['headword']}"]
+        raise SystemExit(f"entrées reindoo sans vedette : {where}")
 
     # Việt–Trung n'est fait que de ses entrées : le Wiktionnaire complète,
     # il n'ajoute pas de vedettes.
