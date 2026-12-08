@@ -579,6 +579,11 @@ def merge(by_word, freq):
         if len(options) == 1 and options[0] != trad:
             only_simple[options[0]].append(trad)
 
+    def own_simple(trad, other):
+        """La traditionnelle a-t-elle sa page simplifiée, autre que `other` ?"""
+        simple = simplify(trad)
+        return simple not in (trad, other) and simple in by_word
+
     ambiguous, absorbs, redirect_of = {}, {}, {}
     for word, rows in by_word.items():
         stub = not has_body(rows)
@@ -613,11 +618,10 @@ def merge(by_word, freq):
                 # « 着 » -> 著, qu'OpenCC garde tel quel : 着 est le plus
                 # courant, c'est lui qu'on écrit. « 㐀 » -> 丘 n'est qu'une
                 # graphie rare de 丘 : une seule entrée, sous 丘.
-                # « 咁 » -> 銜 n'en est pas : 銜 a sa forme simplifiée, 衔.
+                # « 咁 » -> 銜 n'en est pas : 銜 a sa page simplifiée, 衔.
                 # 咁 est fréquent par ses sens cantonais, que l'entrée ne
                 # garde pas.
-                if (freq.get(word) > freq.get(targets[0])
-                        and simplify(targets[0]) in (targets[0], word)):
+                if freq.get(word) > freq.get(targets[0]) and not own_simple(targets[0], word):
                     confirmed = targets
                 else:
                     union(word, targets[0])
@@ -665,11 +669,11 @@ def merge(by_word, freq):
         # la page principale. Un renvoi seul ne suffit pas : « 囯 » renvoie
         # aussi à 國, mais personne ne l'écrit ; il doit être plus fréquent
         # que la page.
-        # Le renvoi ne vaut que pour une page sans forme simplifiée à elle :
-        # 咁 renvoie à 銜, mais 銜 s'écrit 衔.
+        # Le renvoi ne vaut que pour une page sans page simplifiée à elle :
+        # 咁 renvoie à 銜, mais 銜 s'écrit 衔 ; 笵 renvoie à 範, qui s'écrit 范.
         picks = [m for m in members if also_simplified(m) and (
             m == main or simplifies_to(main, m)
-            or (main in redirect_of.get(m, ()) and simplify(main) == main
+            or (main in redirect_of.get(m, ()) and not own_simple(main, m)
                 and freq.get(m) > freq.get(main)))]
         if picks:
             best = max(picks, key=lambda m: (freq.get(m), m == head, m))
