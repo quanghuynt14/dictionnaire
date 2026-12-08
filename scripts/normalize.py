@@ -269,10 +269,29 @@ def apply_edits(entries, code):
             patch.setdefault("lang", code)
             patch.setdefault("headword", eid.split(":", 1)[1])
             patch.setdefault("blocks", [])
+            patch["blocks"] = patch["blocks"] + patch.pop("add_blocks", [])
             patch.setdefault("rank", 0.0)
             entries[eid] = patch
         else:
-            base.update({k: v for k, v in patch.items() if k != "id"})
+            # `add_blocks` ajoute au lieu de remplacer : c'est ainsi qu'un mot
+            # anglais reçoit un bloc français écrit par Claude sans perdre
+            # ses sens vietnamiens. Le reste du patch remplace, comme avant.
+            added = patch.get("add_blocks") or []
+            # Un patch `blocks` écrit avant la troisième langue remplace les
+            # sens vietnamiens ; il ne doit pas effacer l'anglais de
+            # « faire » venu du Wiktionnaire anglais.
+            # Un patch qui écrit lui-même des blocs d'une langue (« en »)
+            # remplace aussi ceux-là : corriger « cintre », c'est corriger
+            # le vietnamien ET l'anglais, sans doublon.
+            if "blocks" in patch:
+                home = "fr" if code == "vi" else "vi"
+                written = {b.get("gloss_lang", home) for b in patch["blocks"]}
+                added = added + [b for b in base.get("blocks", [])
+                                 if b.get("gloss_lang", "vi") not in written | {home}]
+            base.update({k: v for k, v in patch.items() if k not in ("id", "add_blocks")})
+            # Les sens vietnamiens d'abord : c'est la langue du dictionnaire.
+            base["blocks"] = sorted(base.get("blocks", []) + added,
+                                    key=lambda b: b.get("gloss_lang", "vi") != "vi")
         entries[eid]["edited"] = True
         n += 1
     return n
@@ -374,6 +393,34 @@ def main():
             by_word[row["word"]].append(row)
             n_rescued += 1
         print(f"    {n_rescued:,} blocs rattrapés sur le wikitexte")
+
+    # La troisième langue complète une vedette, elle n'en crée pas : un mot
+    # que seul le Wiktionnaire anglais connaît n'a rien à faire dans
+    # Pháp–Việt. Voir foreign.py.
+    if any(src.get("attach") for src in S.kaikki_sources(code)):
+        # Le Wiktionnaire vietnamien écrit parfois « soeur », « oeuvre » sans
+        # ligature ; l'anglais, « sœur ». Les lignes anglaises rejoignent la
+        # vedette vietnamienne au lieu d'être écartées comme orphelines.
+        for word in [w for w in by_word if "œ" in w or "æ" in w]:
+            plain = word.replace("œ", "oe").replace("æ", "ae")
+            rows = by_word[word]
+            if plain in by_word and all((r.get("_src") or {}).get("attach") for r in rows):
+                by_word[plain].extend(rows)
+                del by_word[word]
+        before = len(by_word)
+        # Une vedette que les retouches créent (« je », que le Wiktionnaire
+        # vietnamien n'a pas) garde ses lignes de la troisième langue.
+        created = set()
+        edits = S.ROOT / "data" / f"edits-{code}.jsonl"
+        if edits.exists():
+            for line in open(edits, encoding="utf-8"):
+                line = line.strip()
+                if line and not line.startswith("//"):
+                    created.add(json.loads(line).get("id", "").split(":", 1)[-1])
+        by_word = collections.defaultdict(list, {
+            w: rows for w, rows in by_word.items()
+            if w in created or any(not (r.get("_src") or {}).get("attach") for r in rows)})
+        print(f"    {before - len(by_word):,} vedettes de la troisième langue seule, écartées")
 
     freq = morph.frequency()
     print(f"    {len(freq):,} lemmes classés par fréquence")

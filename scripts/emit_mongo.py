@@ -41,6 +41,9 @@ TARGET_OF = {"fr": "vietnamese", "en": "vietnamese", "vi": "french", "zh": "viet
 # Wiktionnaire français se tait ou date. Un sens anglais porte cette marque,
 # pour qu'on ne le prenne pas pour du français.
 FOREIGN_MARK = {"en": "EN"}
+# Pháp–Việt et Anh–Việt portent aussi leur troisième langue (foreign.py) :
+# l'anglais d'un mot français, le français d'un mot anglais.
+FOREIGN_MARK_OF = {"fr": {"en": "EN"}, "en": {"fr": "FR"}}
 
 # Un équivalent que ni le Wiktionnaire ni le corpus ne confirme : Claude l'a
 # écrit, personne ne l'a encore vérifié. Mesuré dans vi-zh-study, ces
@@ -144,6 +147,10 @@ def own_explains(own):
                                    for e in sense["zh"]]
         elif "vi" in sense:
             item["equivalents"] = [{k: e[k] for k in ("w", "labels")} for e in sense["vi"]]
+        # Việt–Pháp : les équivalents anglais du même sens, à côté du
+        # français, pour qui apprend les trois langues.
+        if sense.get("en"):
+            item["en"] = sense["en"]
         out.append(item)
     return out
 
@@ -196,7 +203,7 @@ def translated_of(entry, code):
     return " / ".join(out[:3])
 
 
-def explains_of(entry):
+def explains_of(entry, code=None):
     """Les sens, dans la forme `explains` que practice lit déjà.
 
     Les synonymes et les antonymes sont portés par l'entrée chez nous, pas par
@@ -219,7 +226,7 @@ def explains_of(entry):
                 for ex in sense.get("examples", []) if ex.get("tr")
             ]
             explain = sense.get("gloss", "")
-            mark = FOREIGN_MARK.get(block.get("gloss_lang"))
+            mark = FOREIGN_MARK_OF.get(code, FOREIGN_MARK).get(block.get("gloss_lang"))
             if mark:
                 explain = f"[{mark}] {explain}"
             # La catégorie grammaticale devant le sens : « Danh từ » contre
@@ -227,12 +234,17 @@ def explains_of(entry):
             # `explains` n'a pas de champ pour la porter.
             if block.get("pos_vi"):
                 explain = f"({block['pos_vi']}) {explain}"
-            out.append({
+            item = {
                 "explain": explain,
                 "synonyms": (entry.get("synonyms") or [])[:2] if first else [],
                 "antonyms": (entry.get("antonyms") or [])[:2] if first else [],
                 "exampleSentences": examples[:4],
-            })
+            }
+            # Un bloc écrit par Claude (une retouche `add_blocks`) le dit,
+            # sens par sens : le reste de l'entrée vient du Wiktionnaire.
+            if block.get("by"):
+                item["by"] = block["by"]
+            out.append(item)
             first = False
     return out
 
@@ -249,16 +261,29 @@ def main():
     forms = json.load(open(S.BUILD / f"forms-{code}.json", encoding="utf-8"))
     heads = {e["headword"] for e in lexicon}
     own = own_entries(code)
-    # Une entrée écrite sous une graphie traditionnelle qui n'est plus
-    # vedette (聽, fondu dans 听) va à sa vedette simplifiée. Si celle-ci a
-    # déjà la sienne, elle fait double emploi : on la laisse de côté.
+    # Une entrée écrite sous une graphie que la fusion n'a pas gardée va à
+    # la vedette gardée : la traditionnelle (聽, fondue dans 听), ou une
+    # autre orthographe (« công ti » dans « công ty », « hoà » dans « hòa »).
+    # Si la vedette a déjà la sienne, c'est le même mot écrit deux fois : on
+    # garde celle de la vedette.
+    RESPELLED = {"viết i/y", "dấu đặt chỗ khác", "phồn thể"}
     for word in sorted(set(own) - heads):
         lemmas = [t["lemma"] for t in forms.get(word, [])
-                  if t["lemma"] in heads and t.get("analysis") == "phồn thể"]
+                  if t["lemma"] in heads and t.get("analysis") in RESPELLED]
         if not lemmas:
             continue
         if lemmas[0] in own:
-            print(f"  {word} : doublon de l'entrée {lemmas[0]}, laissé de côté")
+            # Le doublon peut avoir l'anglais que l'entrée gardée n'a pas
+            # (« công ti », écrit après les premières entrées) : même glose,
+            # on le reprend.
+            dup = {s.get("gloss"): s.get("en") for s in own[word]["senses"]}
+            n = 0
+            for sense in own[lemmas[0]]["senses"]:
+                if not sense.get("en") and sense.get("gloss") and dup.get(sense["gloss"]):
+                    sense["en"] = dup[sense["gloss"]]
+                    n += 1
+            print(f"  {word} : doublon de l'entrée {lemmas[0]}, laissé de côté"
+                  + (f" ({n} sens anglais repris)" if n else ""))
             del own[word]
         else:
             print(f"  {word} : entrée rattachée à {lemmas[0]}")
@@ -280,7 +305,7 @@ def main():
     n_words = n_forms = 0
     with open(out, "w", encoding="utf-8") as f:
         for entry in lexicon:
-            explains = explains_of(entry)
+            explains = explains_of(entry, code)
             mine = own.get(entry["headword"])
             if only_own and not mine:
                 continue

@@ -166,7 +166,10 @@ def main():
         else:
             # Une autre langue : ses dumps kaikki, rien de plus (vz n'a que le
             # Wiktionnaire anglais des mots vietnamiens).
-            fresh = {s["key"]: fetch_kaikki(s, force) for s in S.kaikki_sources(only)}
+            # --limit et --words ne touchent que les dumps filtrés (la
+            # troisième langue de fr et en, voir foreign.py).
+            fresh = {s["key"]: fetch_kaikki(s, force, limit, words)
+                     for s in S.kaikki_sources(only)}
         if limit or words:
             what = f"{limit:,} lignes" if limit else f"{len(words):,} vedettes"
             print(f"\n  échantillon de {what} : sources.lock inchangé")
