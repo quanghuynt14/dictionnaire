@@ -593,7 +593,14 @@ def merge(by_word, freq):
                 if t != word and t in by_word and t not in targets:
                     targets.append(t)
             for f in row.get("forms") or []:
-                if set(f.get("tags") or []) & {"Simplified-Chinese", "Traditional-Chinese"}:
+                tags = set(f.get("tags") or [])
+                # Une graphie « alternative » ou de la seconde simplification
+                # (abolie en 1986) n'est pas le même mot : 韓 cite 干 comme
+                # graphie rare, 贛 s'écrivait 干 en 1977. Les suivre fondait
+                # 韓 et 贛 dans 干.
+                if tags & {"alternative", "Second-Round-Simplified-Chinese"}:
+                    continue
+                if tags & {"Simplified-Chinese", "Traditional-Chinese"}:
                     union(f["form"], word)
         redirect_of[word] = targets
         if also_simplified(word):
