@@ -423,12 +423,48 @@ def wanted(code, args):
     return read_pilot(code)
 
 
+# Quand plus de la moitié des paires d'un lemme ne le contiennent que sous une
+# forme qu'un autre lemme, plus fréquent, revendique (« tu » pour taire,
+# « maintenant » pour maintenir, « fils » pour fil), la preuve parle de
+# l'autre mot. On garde alors les seules paires sans ambiguïté, s'il y en a
+# assez.
+SHARED, OWN_MIN = 0.5, 20
+
+
+def shared_forms(corpus, code, word, hit_ids):
+    """(part ambiguë, autres lemmes, paires sans ambiguïté ou None), ou None."""
+    if code != "fr":
+        return None
+    forms = corpus.forms.get(word, set()) | {word}
+    shared = {f for f in forms if corpus.lemma_of.get(f, word) != word}
+    if not shared:
+        return None
+    mine = forms - shared
+    own = array("I", (i for i in hit_ids if mine & set(fr_tokens(corpus.fr[i]))))
+    share = 1 - len(own) / max(len(hit_ids), 1)
+    if share <= SHARED:
+        return None
+    others = Counter(corpus.lemma_of[f] for f in shared).most_common(3)
+    return share, [o for o, _ in others], own if len(own) >= OWN_MIN else None
+
+
 def evidence_one(job):
     code, word, r, pos = job
     corpus, tato = _C, _T
     hit_ids = corpus.hits(code, word)
+    warn = shared_forms(corpus, code, word, hit_ids)
+    if warn and warn[2]:
+        hit_ids = warn[2]
     md = [f"# {word}", "", f"Rang {r:,}." + (f" Catégories (Lexique) : {pos}." if pos else ""),
           f"Paires de sous-titres qui le contiennent : {len(hit_ids):,}.", ""]
+    if warn:
+        share, others, own = warn
+        md += [f"**Attention : {share:.0%} des paires ne contiennent « {word} » que sous une "
+               f"forme partagée avec {', '.join(f'« {o} »' for o in others)}.** "
+               + ("La preuve ci-dessous ne garde que les paires où la forme est sans ambiguïté."
+                  if own else "La preuve parle surtout de l'autre mot : écrire l'entrée de "
+                  "sa propre connaissance, et ne prendre une paire Tatoeba que si elle "
+                  "montre bien ce mot."), ""]
     md += ["## Ce que le corpus aligne en face (n-gramme, paires, lift)", ""]
     for g, k, lift in corpus.associated(code, hit_ids):
         md.append(f"- {g} — {k} — ×{lift:.1f}")
@@ -438,7 +474,10 @@ def evidence_one(job):
         md.append(f"- FR: {corpus.fr[i]}\n  VI: {corpus.vi[i]}")
     md += ["", "## Tatoeba : publiable, à recopier à l'identique avec \"source\": \"tatoeba\"", ""]
     if code == "fr":
-        found = [(f, v) for f, v, ft, _ in tato if (corpus.forms.get(word, set()) | {word}) & ft][:10]
+        forms = corpus.forms.get(word, set()) | {word}
+        if warn:
+            forms = {f for f in forms if corpus.lemma_of.get(f, word) == word}
+        found = [(f, v) for f, v, ft, _ in tato if forms & ft][:10]
     else:
         target = vi_syllables(word)
         found = [(f, v) for f, v, _, vs in tato if contains(vs, target)][:10]
