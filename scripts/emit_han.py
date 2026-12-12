@@ -123,6 +123,29 @@ def own(code):
     return [clean(json.loads(l)) for l in open(S.own_path(code), encoding="utf-8") if l.strip()]
 
 
+def add_examples(entries):
+    """Les exemples écrits par Claude (data/han-zh-examples.jsonl), chacun
+    rattaché à son sens par numéro, nature et premier équivalent : un sens
+    qui a changé depuis ne reçoit rien."""
+    if not S.HAN_ZH_EXAMPLES.exists():
+        return 0, 0
+    by = {e["word"]: e for e in entries}
+    added = stale = 0
+    for x in map(json.loads, open(S.HAN_ZH_EXAMPLES, encoding="utf-8")):
+        e = by.get(x["word"])
+        senses = e["senses"] if e else []
+        if not 1 <= x["sense"] <= len(senses):
+            stale += 1
+            continue
+        s = senses[x["sense"] - 1]
+        if s["pos"] != x["pos"] or not s["vi"] or s["vi"][0]["w"] != x["first"]:
+            stale += 1
+            continue
+        s["examples"].append({k: x[k] for k in ("zh", "pinyin", "vi", "source")})
+        added += 1
+    return added, stale
+
+
 def emit_zh():
     ce = cedict()
     hv = {}
@@ -130,6 +153,9 @@ def emit_zh():
         hv = {r["word"]: r for r in map(json.loads, open(S.HAN_HANVIET, encoding="utf-8"))}
     freq = morph_zh.frequency()
     entries = own("zh")
+    added, stale = add_examples(entries)
+    if added or stale:
+        print(f"  exemples de Claude : {added:,} (sens changés : {stale})")
     heads = {e["word"] for e in entries}
     forms = collections.defaultdict(list)
     out = S.BUILD / "mongo-zh.ndjson"

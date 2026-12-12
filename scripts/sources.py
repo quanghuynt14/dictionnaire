@@ -269,6 +269,7 @@ CEDICT_URL = "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdb
 # Les lectures Hán Việt des vedettes Trung–Việt, écrites par Claude et
 # confrontées à Unihan (research/han-drafts, hanviet_collect.py).
 HAN_HANVIET = ROOT / "data" / "han-hanviet.jsonl"
+HAN_ZH_EXAMPLES = ROOT / "data" / "han-zh-examples.jsonl"
 
 OPENCC_TS = SOURCES / "opencc-ts.txt"
 OPENCC_TS_URL = ("https://raw.githubusercontent.com/BYVoid/OpenCC/"
