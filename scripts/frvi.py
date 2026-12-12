@@ -193,6 +193,27 @@ def vietnamese(word):
     return all(VI_SYLLABLE_SHAPE.match(s) for s in word.split("_"))
 
 
+# Des sous-titres en vietnamien, mais pas des mots vietnamiens : de l'anglais
+# laissé tel quel, des noms coréens romanisés, du vietnamien tapé sans
+# accents (« khong », « tai sao »), de l'abréviation de chat (« ko »), des
+# paires de pronoms collées par la segmentation (« cha anh »). Ils ont tous
+# la forme d'une syllabe vietnamienne ; la liste est faite à la main, sur les
+# 618 mots sans diacritique des 10 000 premiers rangs. « to », « pin »,
+# « run », « son », « gym », « ti vi » sont vietnamiens et restent.
+VI_NOISE = set("""
+i hey you the um it my on that man go yo be he re de not up at by they out get
+let but got bye him see guy then too top going boy doing chat aye hot mean boom
+keep been try ding thing them hop sun soon much hip true set bit bet sit ain
+room bee key min met each die hat ring rain gee cut lot gum goo git yet soup
+goat ouch eep yep yup yay hee hoo hu ya pa ka ki ku kai kan kit am ang en ne le
+nu oi ui oa mu ri bo ke bu xy rum pia mom bem mo tong boo ky bam ty bai gin te
+sin tru hit nhe dum gun hooc pao pum pop nic tun hup tap goi bin et hec liu ngo
+nhac chon tae sae yun soo hyung yeon geum gyeon yi kung trym chuy qu vy thy rap
+net ten hi toi khong ko pho
+""".split()) | {"tai sao", "ko sao", "ha ha", "ha ha ha", "em em", "ai ai", "be be",
+                "cha anh", "cha em", "cha ta", "xem tay", "cho xong", "tha ma", "ve been"}
+
+
 def vi_ranking(sample):
     """Les mots vietnamiens des sous-titres, segmentés par pyvi. Un mot écrit
     surtout avec une majuscule hors du début de phrase est un nom propre."""
@@ -211,7 +232,8 @@ def vi_ranking(sample):
             if i > 0 and t[0].isupper():
                 capital[w] += 1
     ranked = [(w.replace("_", " "), c) for w, c in count.most_common()
-              if capital[w] <= c / 2 and vietnamese(w)]
+              if capital[w] <= c / 2 and vietnamese(w)
+              and w.replace("_", " ") not in VI_NOISE]
     return ranked[:TOP]
 
 
