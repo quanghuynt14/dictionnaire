@@ -145,6 +145,14 @@ MERGE = {"l'": "le", "la": "le", "les": "le", "une": "un", "d'": "de", "j'": "je
 KEEP_SHORT = {"à", "y", "ô"}
 DROP = {"parce"}
 
+# Lexique écrit « oe » pour « œ » : « coeur », « oeil », « chef-d'oeuvre ».
+# « moelle » et « coefficient » gardent leur « oe ».
+OE = re.compile(r"oeu|oeil|^oe(?=[csdn])|(?<=f)oet")
+
+
+def ligature(word):
+    return OE.sub(lambda m: "œ" + m.group()[2:], word)
+
 
 def lexique():
     """Les lemmes : fréquence dans les films, catégories, formes. Et pour
@@ -154,17 +162,19 @@ def lexique():
     with open(S.LEXIQUE, encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter="\t"):
             lemma, cg, form = nfc(r["lemme"]), r["cgram"], nfc(r["ortho"])
-            original, lemma = lemma, MERGE.get(lemma, lemma)
+            original, lemma = lemma, ligature(MERGE.get(lemma, lemma))
             # Une fréquence de lemme par (lemme d'origine, catégorie) : « j »
             # et « je » s'additionnent, chacun une fois.
             if (original, cg) not in seen:
                 seen.add((original, cg))
                 freq[lemma] += float(r["freqlemfilms2"] or 0)
             pos[lemma].add(POS_FR.get(cg, cg.lower()))
-            forms[lemma].add(form)
             ff = float(r["freqfilms2"] or 0)
-            if form not in best or ff > best[form][1]:
-                best[form] = (lemma, ff)
+            # Les sous-titres écrivent « coeur » comme « cœur » : on garde les deux.
+            for f in {form, ligature(form)}:
+                forms[lemma].add(f)
+                if f not in best or ff > best[f][1]:
+                    best[f] = (lemma, ff)
     for lemma in [l for l in freq if (len(l) == 1 and l not in KEEP_SHORT) or l in DROP]:
         del freq[lemma]
     return freq, pos, forms, {k: v[0] for k, v in best.items()}
@@ -569,6 +579,10 @@ PAIR_WORDS, LONG = 6, 10
 # dix mille vedettes, « Tôi không biết. » finirait partout.
 TATOEBA_REUSE = 3
 HINT = {"fr": "hint", "vi": "sense"}
+# Règle 3 : un exemple a douze mots au plus. On compte la phrase française :
+# une syllabe vietnamienne n'est pas un mot.
+MAX_WORDS = 12
+WORD = re.compile(r"[^\W\d_]+(?:['’-][^\W\d_]+)*")
 
 
 def cmd_check(args):
@@ -626,6 +640,8 @@ def cmd_check(args):
                         errors.append(f"{where}: example source {src!r}")
                     if src == "tatoeba" and pair not in tato:
                         errors.append(f"{where}: not in Tatoeba as written: {pair[0]}")
+                    if len(WORD.findall(pair[0])) > MAX_WORDS:
+                        errors.append(f"{where}: example over {MAX_WORDS} words: {pair[0]}")
                     if src == "tatoeba":
                         used[pair] += 1
                         if used[pair] == TATOEBA_REUSE + 1:

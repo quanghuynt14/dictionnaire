@@ -66,8 +66,10 @@ français.
    "note": "Formule d'adieu, pour quelqu'un qui part loin ou vers un danger. Plus grave que « giữ gìn sức khỏe »."}]}
 ```
 
-- `pos` : Nom, Verbe, Adjectif, Adverbe, Pronom, Préposition, Conjonction,
-  Interjection, Particule, Classificateur, Numéral, Locution.
+- `pos` : Nom, Verbe, Adjectif, Adverbe, Pronom, Déterminant, Préposition,
+  Conjonction, Interjection, Particule, Classificateur, Numéral, Locution.
+  `Déterminant` pour ce qui se place devant un nom pour le délimiter (`mỗi`,
+  `mọi`, `bất cứ`, `các`), comme `Từ hạn định` côté Pháp–Việt.
 - `clf` (noms seulement, quand il y en a un d'usage) : `"con"`, `"cái"`,
   `"quyển"`…
 - `sense` : quand le mot a plusieurs sens, ce qui distingue celui-ci, en
@@ -114,6 +116,11 @@ français.
 11. **Deux sens de même nature se distinguent.** Le premier sens d'une nature
    peut laisser `hint` (ou `sense`) vide ; un second sens de la même nature
    dit toujours ce qui le distingue. `frvi.py check` refuse le vide.
+12. **Une forme fléchie n'est pas une vedette.** `cette`, `ces`, `ma`, `mes`,
+   `quelle`, un féminin ou un pluriel d'adjectif : quand le mot de base a sa
+   propre ligne dans `data/frvi-rank-fr.tsv`, la forme reçoit
+   `{"word": "cette", "skip": "forme de ce"}`. La construction du dictionnaire
+   renvoie la forme vers l'entrée du mot de base, qui nomme ses formes.
 
 ## Ce que le pilote a appris
 
