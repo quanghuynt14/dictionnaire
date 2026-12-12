@@ -115,6 +115,19 @@ def fetch_zh(force, limit=None, words=None):
     return lock
 
 
+def fetch_han(force):
+    """Reindoo Hán Việt 1.1 (emit_han.py) : rien du Wiktionnaire. CC-CEDICT,
+    la fréquence des deux langues et la table traditionnel -> simplifié."""
+    lock = {}
+    for key, url, dest in (("cedict", S.CEDICT_URL, S.CEDICT),
+                           ("frequence-zh", S.FREQ_ZH_URL, S.FREQ_ZH),
+                           ("frequence-vi", S.FREQ_VI_URL, S.FREQ_VI),
+                           ("opencc-ts", S.OPENCC_TS_URL, S.OPENCC_TS)):
+        download(url, dest, force)
+        lock[key] = {"url": url, "sha256": digest(dest)}
+    return lock
+
+
 def copy_from(src, dest, force):
     if dest.exists() and not force:
         print(f"  = {dest.name} déjà là")
@@ -160,8 +173,11 @@ def main():
 
     # Une langue seule : on complète le verrou au lieu de le réécrire.
     if only:
-        S.lang(only)
-        if only == "zh":
+        if only != "han":
+            S.lang(only)
+        if only == "han":
+            fresh = fetch_han(force)
+        elif only == "zh":
             fresh = fetch_zh(force, limit, words)
         else:
             # Une autre langue : ses dumps kaikki, rien de plus (vz n'a que le

@@ -261,6 +261,15 @@ FREQ_ZH_URL = ("https://raw.githubusercontent.com/hermitdave/FrequencyWords/"
 # vedette affichée parmi les graphies que le Wiktionnaire relie déjà ; elle
 # ne fabrique aucun mot. Épinglée sur un commit : la table bouge peu, mais
 # un changement silencieux changerait des vedettes.
+# Reindoo Hán Việt 1.1 : le dictionnaire propre, sans le Wiktionnaire
+# (emit_han.py). CC-CEDICT donne le pinyin et la graphie traditionnelle des
+# vedettes ; il change chaque jour, sources.lock en garde l'empreinte.
+CEDICT = SOURCES / "cedict.txt.gz"
+CEDICT_URL = "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz"
+# Les lectures Hán Việt des vedettes Trung–Việt, écrites par Claude et
+# confrontées à Unihan (research/han-drafts, hanviet_collect.py).
+HAN_HANVIET = ROOT / "data" / "han-hanviet.jsonl"
+
 OPENCC_TS = SOURCES / "opencc-ts.txt"
 OPENCC_TS_URL = ("https://raw.githubusercontent.com/BYVoid/OpenCC/"
                  "fae2a0a911c30764e669a7d8b0591cd8e852934a/data/dictionary/"
