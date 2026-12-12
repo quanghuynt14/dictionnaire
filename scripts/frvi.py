@@ -640,6 +640,12 @@ PAIR_WORDS, LONG = 6, 10
 # dix mille vedettes, « Tôi không biết. » finirait partout.
 TATOEBA_REUSE = 3
 HINT = {"fr": "hint", "vi": "sense"}
+# Les étiquettes de registre que l'application sait afficher. Le côté fr-vi
+# n'a pas de région : la région va dans la note.
+REGISTERS = {
+    "fr": {"thân mật", "thông tục", "trang trọng", "cổ", "chuyên ngành"},
+    "vi": {"familier", "vulgaire", "soutenu", "vieilli", "technique", "Nord", "Sud"},
+}
 # Règle 3 : un exemple a douze mots au plus. On compte la phrase française :
 # une syllabe vietnamienne n'est pas un mot.
 MAX_WORDS = 12
@@ -692,6 +698,9 @@ def cmd_check(args):
                     errors.append(f"{where}: sense {i} has the same pos as an earlier one "
                                   f"and an empty {HINT[code]}")
                 pos_seen.add(s.get("pos"))
+                for r in s.get("register", []):
+                    if r not in REGISTERS[code]:
+                        errors.append(f"{where}: unknown register {r!r}")
                 if not equivalents(code, s) and not s.get("note"):
                     errors.append(f"{where}: no equivalent and no note to say why")
                 for ex in s.get("examples", []):
