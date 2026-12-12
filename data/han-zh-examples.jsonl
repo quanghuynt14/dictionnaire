@@ -501,7 +501,7 @@
 {"word": "里面", "sense": 1, "pos": "Danh từ", "first": "bên trong", "zh": "箱子里面有什么？", "pinyin": "Xiāngzi lǐmiàn yǒu shénme?", "vi": "Trong vali có gì?", "source": "claude"}
 {"word": "呃", "sense": 1, "pos": "Thán từ", "first": "ờ", "zh": "呃，我想想再说。", "pinyin": "E, wǒ xiǎngxiang zài shuō.", "vi": "Ờ, để tôi nghĩ đã rồi nói.", "source": "claude"}
 {"word": "呃", "sense": 2, "pos": "Thán từ", "first": "ồ", "zh": "呃，原来是你啊！", "pinyin": "E, yuánlái shì nǐ a!", "vi": "Ồ, hóa ra là anh à!", "source": "claude"}
-{"word": "呃", "sense": 3, "pos": "Động từ", "first": "ợ", "zh": "吃得太快容易呃逆。", "pinyin": "Chī de tài kuài róngyì ènì.", "vi": "Ăn nhanh quá dễ bị nấc cụt.", "source": "claude"}
+{"word": "呃", "sense": 3, "pos": "Động từ", "first": "nấc", "zh": "吃得太快容易呃逆。", "pinyin": "Chī de tài kuài róngyì ènì.", "vi": "Ăn nhanh quá dễ bị nấc cụt.", "source": "claude"}
 {"word": "还好", "sense": 1, "pos": "Tính từ", "first": "cũng được", "zh": "这家店的菜还好，不算特别好吃。", "pinyin": "Zhè jiā diàn de cài háihǎo, bù suàn tèbié hǎochī.", "vi": "Món ở quán này cũng được, không hẳn là ngon lắm.", "source": "claude"}
 {"word": "还好", "sense": 2, "pos": "Phó từ", "first": "may mà", "zh": "还好我带了伞。", "pinyin": "Háihǎo wǒ dàile sǎn.", "vi": "May mà tôi có mang ô.", "source": "claude"}
 {"word": "小时", "sense": 1, "pos": "Danh từ", "first": "giờ", "zh": "从这儿开车去机场要一个小时。", "pinyin": "Cóng zhèr kāichē qù jīchǎng yào yī gè xiǎoshí.", "vi": "Lái xe từ đây ra sân bay mất một tiếng.", "source": "claude"}
@@ -1407,7 +1407,7 @@
 {"word": "一旦", "sense": 2, "pos": "Danh từ", "first": "một sớm một chiều", "zh": "多年的努力毁于一旦。", "pinyin": "Duō nián de nǔlì huǐyúyīdàn.", "vi": "Bao năm nỗ lực tan thành mây khói trong chốc lát.", "source": "claude"}
 {"word": "味道", "sense": 1, "pos": "Danh từ", "first": "vị", "zh": "这汤味道不错。", "pinyin": "Zhè tāng wèidào bùcuò.", "vi": "Canh này vị ngon đấy.", "source": "claude"}
 {"word": "味道", "sense": 2, "pos": "Danh từ", "first": "mùi", "zh": "冰箱里有一股奇怪的味道。", "pinyin": "Bīngxiāng lǐ yǒu yī gǔ qíguài de wèidào.", "vi": "Trong tủ lạnh có một mùi lạ.", "source": "claude"}
-{"word": "味道", "sense": 3, "pos": "Danh từ", "first": "chút", "zh": "他的话里有点批评的味道。", "pinyin": "Tā de huà lǐ yǒudiǎn pīpíng de wèidào.", "vi": "Lời anh ấy có chút hơi hướng phê bình.", "source": "claude"}
+{"word": "味道", "sense": 3, "pos": "Danh từ", "first": "vẻ", "zh": "他的话里有点批评的味道。", "pinyin": "Tā de huà lǐ yǒudiǎn pīpíng de wèidào.", "vi": "Lời anh ấy có chút hơi hướng phê bình.", "source": "claude"}
 {"word": "味道", "sense": 4, "pos": "Danh từ", "first": "cái hay", "zh": "这本小说越读越有味道。", "pinyin": "Zhè běn xiǎoshuō yuè dú yuè yǒu wèidào.", "vi": "Cuốn tiểu thuyết này càng đọc càng thấy hay.", "source": "claude"}
 {"word": "实际上", "sense": 1, "pos": "Phó từ", "first": "thực ra", "zh": "他看起来很凶，实际上人很好。", "pinyin": "Tā kàn qǐlái hěn xiōng, shíjìshàng rén hěn hǎo.", "vi": "Trông anh ấy dữ, thực ra người rất tốt.", "source": "claude"}
 {"word": "感受", "sense": 1, "pos": "Động từ", "first": "cảm nhận", "zh": "我第一次感受到家的温暖。", "pinyin": "Wǒ dì-yī cì gǎnshòu dào jiā de wēnnuǎn.", "vi": "Lần đầu tiên tôi cảm nhận được hơi ấm gia đình.", "source": "claude"}
@@ -1842,7 +1842,7 @@
 {"word": "怪物", "sense": 2, "pos": "Danh từ", "first": "người quái dị", "zh": "大家都觉得他是个怪物。", "pinyin": "Dàjiā dōu juéde tā shì gè guàiwu.", "vi": "Mọi người đều thấy anh ta là kẻ lập dị.", "source": "claude"}
 {"word": "反应", "sense": 2, "pos": "Động từ", "first": "phản ứng", "zh": "我叫了他好几声，他都没反应。", "pinyin": "Wǒ jiào le tā hǎo jǐ shēng, tā dōu méi fǎnyìng.", "vi": "Tôi gọi mấy tiếng mà anh ấy chẳng phản ứng gì.", "source": "claude"}
 {"word": "某个", "sense": 1, "pos": "Từ hạn định", "first": "nào đó", "zh": "我好像在某个地方见过他。", "pinyin": "Wǒ hǎoxiàng zài mǒugè dìfang jiànguo tā.", "vi": "Hình như tôi đã gặp anh ta ở một nơi nào đó.", "source": "claude"}
-{"word": "意见", "sense": 2, "pos": "Danh từ", "first": "sự phản đối", "zh": "邻居对我们的狗很有意见。", "pinyin": "Línjū duì wǒmen de gǒu hěn yǒu yìjiàn.", "vi": "Hàng xóm rất bực con chó nhà mình.", "source": "claude"}
+{"word": "意见", "sense": 2, "pos": "Danh từ", "first": "sự bất mãn", "zh": "邻居对我们的狗很有意见。", "pinyin": "Línjū duì wǒmen de gǒu hěn yǒu yìjiàn.", "vi": "Hàng xóm rất bực con chó nhà mình.", "source": "claude"}
 {"word": "时刻", "sense": 1, "pos": "Danh từ", "first": "khoảnh khắc", "zh": "那是我一生中最快乐的时刻。", "pinyin": "Nà shì wǒ yīshēng zhōng zuì kuàilè de shíkè.", "vi": "Đó là giây phút hạnh phúc nhất đời tôi.", "source": "claude"}
 {"word": "时刻", "sense": 2, "pos": "Phó từ", "first": "luôn luôn", "zh": "妈妈时刻都在担心你。", "pinyin": "Māma shíkè dōu zài dānxīn nǐ.", "vi": "Mẹ lúc nào cũng lo cho con.", "source": "claude"}
 {"word": "于是", "sense": 1, "pos": "Liên từ", "first": "thế là", "zh": "外面下雨了，于是我们决定不出门。", "pinyin": "Wàimiàn xià yǔ le, yúshì wǒmen juédìng bù chūmén.", "vi": "Ngoài trời mưa, thế là chúng tôi quyết định không ra ngoài.", "source": "claude"}
@@ -1933,7 +1933,7 @@
 {"word": "正好", "sense": 3, "pos": "Tính từ", "first": "vừa", "zh": "这双鞋我穿正好。", "pinyin": "Zhè shuāng xié wǒ chuān zhènghǎo.", "vi": "Đôi giày này tôi đi vừa khít.", "source": "claude"}
 {"word": "秒", "sense": 1, "pos": "Lượng từ", "first": "giây", "zh": "一分钟有六十秒。", "pinyin": "Yī fēnzhōng yǒu liùshí miǎo.", "vi": "Một phút có sáu mươi giây.", "source": "claude"}
 {"word": "秒", "sense": 2, "pos": "Phó từ", "first": "ngay lập tức", "zh": "消息一发，他秒回。", "pinyin": "Xiāoxi yī fā, tā miǎo huí.", "vi": "Tin nhắn vừa gửi đi, anh ấy trả lời ngay lập tức.", "source": "claude"}
-{"word": "秒", "sense": 3, "pos": "Động từ", "first": "giải gọn", "zh": "这道题太简单，我一看就秒了。", "pinyin": "Zhè dào tí tài jiǎndān, wǒ yī kàn jiù miǎo le.", "vi": "Bài này dễ quá, tôi nhìn qua là giải gọn luôn.", "source": "claude"}
+{"word": "秒", "sense": 3, "pos": "Động từ", "first": "xử gọn", "zh": "这道题太简单，我一看就秒了。", "pinyin": "Zhè dào tí tài jiǎndān, wǒ yī kàn jiù miǎo le.", "vi": "Bài này dễ quá, tôi nhìn qua là giải gọn luôn.", "source": "claude"}
 {"word": "表示", "sense": 1, "pos": "Động từ", "first": "bày tỏ", "zh": "他表示明天会准时到。", "pinyin": "Tā biǎoshì míngtiān huì zhǔnshí dào.", "vi": "Anh ấy cho biết mai sẽ đến đúng giờ.", "source": "claude"}
 {"word": "表示", "sense": 2, "pos": "Động từ", "first": "biểu thị", "zh": "绿灯表示可以通行。", "pinyin": "Lǜdēng biǎoshì kěyǐ tōngxíng.", "vi": "Đèn xanh có nghĩa là được đi.", "source": "claude"}
 {"word": "表示", "sense": 3, "pos": "Danh từ", "first": "sự bày tỏ", "zh": "人家帮了大忙，我们总得有点表示。", "pinyin": "Rénjia bāng le dà máng, wǒmen zǒngděi yǒudiǎn biǎoshì.", "vi": "Người ta giúp mình nhiều, mình cũng phải có chút lòng thành.", "source": "claude"}
@@ -2399,7 +2399,7 @@
 {"word": "分享", "sense": 1, "pos": "Động từ", "first": "chia sẻ", "zh": "我想和大家分享一个好消息。", "pinyin": "Wǒ xiǎng hé dàjiā fēnxiǎng yī gè hǎo xiāoxi.", "vi": "Tôi muốn chia sẻ với mọi người một tin vui.", "source": "claude"}
 {"word": "把手", "sense": 1, "pos": "Danh từ", "first": "tay cầm", "zh": "门把手坏了。", "pinyin": "Mén bǎshǒu huài le.", "vi": "Tay nắm cửa hỏng rồi.", "source": "claude"}
 {"word": "莎拉", "sense": 1, "pos": "Danh từ riêng", "first": "Sarah", "zh": "莎拉是我的室友。", "pinyin": "Shālā shì wǒ de shìyǒu.", "vi": "Sarah là bạn cùng phòng của tôi.", "source": "claude"}
-{"word": "年前", "sense": 1, "pos": "Cụm từ", "first": "năm trước", "zh": "我三年前来到河内。", "pinyin": "Wǒ sān nián qián láidào Hénèi.", "vi": "Tôi đến Hà Nội ba năm trước.", "source": "claude"}
+{"word": "年前", "sense": 1, "pos": "Cụm từ", "first": "… năm trước", "zh": "我三年前来到河内。", "pinyin": "Wǒ sān nián qián láidào Hénèi.", "vi": "Tôi đến Hà Nội ba năm trước.", "source": "claude"}
 {"word": "年前", "sense": 2, "pos": "Danh từ", "first": "trước Tết", "zh": "年前我得回老家一趟。", "pinyin": "Niánqián wǒ děi huí lǎojiā yī tàng.", "vi": "Trước Tết tôi phải về quê một chuyến.", "source": "claude"}
 {"word": "冲", "sense": 1, "pos": "Động từ", "first": "lao", "zh": "孩子们冲出了教室。", "pinyin": "Háizimen chōngchū le jiàoshì.", "vi": "Bọn trẻ lao ra khỏi lớp học.", "source": "claude"}
 {"word": "冲", "sense": 2, "pos": "Động từ", "first": "dội", "zh": "上完厕所要冲水。", "pinyin": "Shàng wán cèsuǒ yào chōng shuǐ.", "vi": "Đi vệ sinh xong phải xả nước.", "source": "claude"}
@@ -2785,7 +2785,7 @@
 {"word": "度", "sense": 5, "pos": "Lượng từ", "first": "lần", "zh": "他一度想放弃。", "pinyin": "Tā yīdù xiǎng fàngqì.", "vi": "Có lúc anh ấy đã muốn bỏ cuộc.", "source": "claude"}
 {"word": "揍", "sense": 1, "pos": "Động từ", "first": "đánh", "zh": "再不听话我就揍你。", "pinyin": "Zài bù tīnghuà wǒ jiù zòu nǐ.", "vi": "Còn không nghe lời là tao đánh cho đấy.", "source": "claude"}
 {"word": "打架", "sense": 1, "pos": "Động từ", "first": "đánh nhau", "zh": "两个男孩在操场上打架。", "pinyin": "Liǎng gè nánhái zài cāochǎng shang dǎjià.", "vi": "Hai cậu bé đánh nhau trên sân trường.", "source": "claude"}
-{"word": "打架", "sense": 2, "pos": "Động từ", "first": "cãi nhau", "zh": "他们夫妻俩天天打架。", "pinyin": "Tāmen fūqī liǎ tiāntiān dǎjià.", "vi": "Hai vợ chồng họ ngày nào cũng cãi nhau.", "source": "claude"}
+{"word": "打架", "sense": 2, "pos": "Động từ", "first": "xung đột", "zh": "他们夫妻俩天天打架。", "pinyin": "Tāmen fūqī liǎ tiāntiān dǎjià.", "vi": "Hai vợ chồng họ ngày nào cũng cãi nhau.", "source": "claude"}
 {"word": "女王", "sense": 1, "pos": "Danh từ", "first": "nữ hoàng", "zh": "英国女王访问了这座城市。", "pinyin": "Yīngguó nǚwáng fǎngwèn le zhè zuò chéngshì.", "vi": "Nữ hoàng Anh đã đến thăm thành phố này.", "source": "claude"}
 {"word": "尽", "sense": 1, "pos": "Động từ", "first": "hết", "zh": "我的钱已经用尽了。", "pinyin": "Wǒ de qián yǐjīng yòngjìn le.", "vi": "Tiền của tôi đã tiêu hết rồi.", "source": "claude"}
 {"word": "尽", "sense": 2, "pos": "Động từ", "first": "dốc hết", "zh": "我会尽力帮你。", "pinyin": "Wǒ huì jìnlì bāng nǐ.", "vi": "Tôi sẽ cố hết sức giúp bạn.", "source": "claude"}
@@ -2819,7 +2819,7 @@
 {"word": "警探", "sense": 1, "pos": "Danh từ", "first": "thanh tra cảnh sát", "zh": "这位警探破过很多大案。", "pinyin": "Zhè wèi jǐngtàn pòguo hěn duō dà'àn.", "vi": "Viên thanh tra này đã phá nhiều vụ án lớn.", "source": "claude"}
 {"word": "洗澡", "sense": 1, "pos": "Động từ", "first": "tắm", "zh": "我每天晚上洗澡。", "pinyin": "Wǒ měitiān wǎnshang xǐzǎo.", "vi": "Tối nào tôi cũng tắm.", "source": "claude"}
 {"word": "便宜", "sense": 2, "pos": "Danh từ", "first": "lợi", "zh": "他总想占别人的便宜。", "pinyin": "Tā zǒng xiǎng zhàn biérén de piányi.", "vi": "Anh ta lúc nào cũng muốn kiếm phần hời của người khác.", "source": "claude"}
-{"word": "便宜", "sense": 3, "pos": "Động từ", "first": "tha dễ", "zh": "这次就便宜你了。", "pinyin": "Zhè cì jiù piányi nǐ le.", "vi": "Lần này tha cho mày đấy.", "source": "claude"}
+{"word": "便宜", "sense": 3, "pos": "Động từ", "first": "cho thoát dễ dàng", "zh": "这次就便宜你了。", "pinyin": "Zhè cì jiù piányi nǐ le.", "vi": "Lần này tha cho mày đấy.", "source": "claude"}
 {"word": "大多数", "sense": 1, "pos": "Danh từ", "first": "hầu hết", "zh": "大多数人都同意这个计划。", "pinyin": "Dàduōshù rén dōu tóngyì zhège jìhuà.", "vi": "Đa số mọi người đều đồng ý với kế hoạch này.", "source": "claude"}
 {"word": "伪", "sense": 1, "pos": "Tiền tố", "first": "giả", "zh": "这张钞票是伪造的。", "pinyin": "Zhè zhāng chāopiào shì wěizào de.", "vi": "Tờ tiền này là tiền giả.", "source": "claude"}
 {"word": "伪", "sense": 2, "pos": "Tiền tố", "first": "ngụy", "zh": "那时这里由伪政府控制。", "pinyin": "Nà shí zhèlǐ yóu wěi zhèngfǔ kòngzhì.", "vi": "Hồi đó nơi này do chính quyền bù nhìn kiểm soát.", "source": "claude"}
@@ -2854,7 +2854,7 @@
 {"word": "擦", "sense": 2, "pos": "Động từ", "first": "bôi", "zh": "出门前记得擦防晒霜。", "pinyin": "Chūmén qián jìde cā fángshàishuāng.", "vi": "Trước khi ra ngoài nhớ bôi kem chống nắng.", "source": "claude"}
 {"word": "擦", "sense": 3, "pos": "Động từ", "first": "chà", "zh": "他每天早上擦皮鞋。", "pinyin": "Tā měitiān zǎoshang cā píxié.", "vi": "Sáng nào anh ấy cũng đánh giày.", "source": "claude"}
 {"word": "擦", "sense": 4, "pos": "Động từ", "first": "sượt qua", "zh": "子弹擦着他的耳朵飞过去。", "pinyin": "Zǐdàn cāzhe tā de ěrduo fēi guòqu.", "vi": "Viên đạn sượt qua tai anh ta.", "source": "claude"}
-{"word": "擦", "sense": 5, "pos": "Danh từ", "first": "cái lau", "zh": "我的橡皮擦不见了。", "pinyin": "Wǒ de xiàngpícā bù jiàn le.", "vi": "Cục tẩy của tôi mất rồi.", "source": "claude"}
+{"word": "擦", "sense": 5, "pos": "Danh từ", "first": "đồ lau", "zh": "我的橡皮擦不见了。", "pinyin": "Wǒ de xiàngpícā bù jiàn le.", "vi": "Cục tẩy của tôi mất rồi.", "source": "claude"}
 {"word": "爵士", "sense": 1, "pos": "Danh từ", "first": "ngài", "zh": "他被女王封为爵士。", "pinyin": "Tā bèi nǚwáng fēng wéi juéshì.", "vi": "Ông được nữ hoàng phong tước hiệp sĩ.", "source": "claude"}
 {"word": "爵士", "sense": 2, "pos": "Danh từ", "first": "jazz", "zh": "我喜欢听爵士乐。", "pinyin": "Wǒ xǐhuan tīng juéshìyuè.", "vi": "Tôi thích nghe nhạc jazz.", "source": "claude"}
 {"word": "场", "sense": 1, "pos": "Lượng từ", "first": "trận", "zh": "昨晚那场比赛太精彩了。", "pinyin": "Zuówǎn nà chǎng bǐsài tài jīngcǎi le.", "vi": "Trận đấu tối qua hay quá.", "source": "claude"}
@@ -3814,7 +3814,7 @@
 {"word": "今早", "sense": 1, "pos": "Danh từ", "first": "sáng nay", "zh": "今早我又睡过头了。", "pinyin": "Jīnzǎo wǒ yòu shuìguòtóu le.", "vi": "Sáng nay tôi lại ngủ quên.", "source": "claude"}
 {"word": "宗教", "sense": 1, "pos": "Danh từ", "first": "tôn giáo", "zh": "他没有任何宗教信仰。", "pinyin": "Tā méiyǒu rènhé zōngjiào xìnyǎng.", "vi": "Anh ấy không theo tôn giáo nào.", "source": "claude"}
 {"word": "某", "sense": 1, "pos": "Từ hạn định", "first": "nào đó", "zh": "我好像在某个地方见过他。", "pinyin": "Wǒ hǎoxiàng zài mǒu gè dìfang jiànguo tā.", "vi": "Hình như tôi đã gặp anh ta ở đâu đó.", "source": "claude"}
-{"word": "某", "sense": 2, "pos": "Đại từ", "first": "người họ… nào đó", "zh": "犯罪嫌疑人王某已被抓获。", "pinyin": "Fànzuì xiányírén Wáng mǒu yǐ bèi zhuāhuò.", "vi": "Nghi phạm họ Vương đã bị bắt.", "source": "claude"}
+{"word": "某", "sense": 2, "pos": "Đại từ", "first": "người họ…", "zh": "犯罪嫌疑人王某已被抓获。", "pinyin": "Fànzuì xiányírén Wáng mǒu yǐ bèi zhuāhuò.", "vi": "Nghi phạm họ Vương đã bị bắt.", "source": "claude"}
 {"word": "老朋友", "sense": 2, "pos": "Danh từ", "first": "kinh nguyệt", "zh": "我老朋友来了，今天不能游泳。", "pinyin": "Wǒ lǎopéngyou lái le, jīntiān bù néng yóuyǒng.", "vi": "Mình đến tháng rồi, hôm nay không bơi được.", "source": "claude"}
 {"word": "之下", "sense": 1, "pos": "Giới từ", "first": "dưới", "zh": "他的能力不在你之下。", "pinyin": "Tā de nénglì bù zài nǐ zhīxià.", "vi": "Năng lực của anh ấy không thua gì bạn.", "source": "claude"}
 {"word": "之下", "sense": 2, "pos": "Giới từ", "first": "dưới", "zh": "在医生的帮助之下，她很快康复了。", "pinyin": "Zài yīshēng de bāngzhù zhīxià, tā hěn kuài kāngfù le.", "vi": "Nhờ bác sĩ giúp đỡ, cô ấy hồi phục rất nhanh.", "source": "claude"}
@@ -3897,7 +3897,7 @@
 {"word": "下降", "sense": 1, "pos": "Động từ", "first": "giảm", "zh": "最近他的成绩下降了不少。", "pinyin": "Zuìjìn tā de chéngjì xiàjiàngle bù shǎo.", "vi": "Gần đây điểm của cậu ấy giảm khá nhiều.", "source": "claude"}
 {"word": "下降", "sense": 2, "pos": "Động từ", "first": "hạ xuống", "zh": "飞机开始下降，请系好安全带。", "pinyin": "Fēijī kāishǐ xiàjiàng, qǐng jìhǎo ānquándài.", "vi": "Máy bay bắt đầu hạ độ cao, xin thắt dây an toàn.", "source": "claude"}
 {"word": "提前", "sense": 1, "pos": "Phó từ", "first": "trước", "zh": "你要来的话，提前告诉我。", "pinyin": "Nǐ yào lái dehuà, tíqián gàosu wǒ.", "vi": "Nếu bạn định đến thì báo trước cho tôi.", "source": "claude"}
-{"word": "提前", "sense": 2, "pos": "Động từ", "first": "dời sớm lên", "zh": "会议提前到了周三。", "pinyin": "Huìyì tíqián dàole zhōusān.", "vi": "Cuộc họp được dời sớm lên thứ Tư.", "source": "claude"}
+{"word": "提前", "sense": 2, "pos": "Động từ", "first": "dời lên sớm hơn", "zh": "会议提前到了周三。", "pinyin": "Huìyì tíqián dàole zhōusān.", "vi": "Cuộc họp được dời sớm lên thứ Tư.", "source": "claude"}
 {"word": "建造", "sense": 1, "pos": "Động từ", "first": "xây", "zh": "这座桥建造了整整三年。", "pinyin": "Zhè zuò qiáo jiànzàole zhěngzhěng sān nián.", "vi": "Cây cầu này xây mất tròn ba năm.", "source": "claude"}
 {"word": "柏林", "sense": 1, "pos": "Danh từ riêng", "first": "Berlin", "zh": "她在柏林读了两年书。", "pinyin": "Tā zài Bólín dúle liǎng nián shū.", "vi": "Cô ấy học ở Berlin hai năm.", "source": "claude"}
 {"word": "搞笑", "sense": 1, "pos": "Tính từ", "first": "buồn cười", "zh": "这部电影特别搞笑。", "pinyin": "Zhè bù diànyǐng tèbié gǎoxiào.", "vi": "Bộ phim này hài cực.", "source": "claude"}
@@ -5007,7 +5007,7 @@
 {"word": "大小", "sense": 3, "pos": "Danh từ", "first": "lớn bé", "zh": "全家大小都来了。", "pinyin": "Quán jiā dàxiǎo dōu lái le.", "vi": "Cả nhà lớn bé đều đến đông đủ.", "source": "claude"}
 {"word": "大小", "sense": 4, "pos": "Phó từ", "first": "dù sao", "zh": "他大小也是个经理。", "pinyin": "Tā dàxiǎo yě shì gè jīnglǐ.", "vi": "Dù sao anh ấy cũng là giám đốc.", "source": "claude"}
 {"word": "今", "sense": 1, "pos": "Danh từ", "first": "nay", "zh": "从今以后，我不再抽烟了。", "pinyin": "Cóng jīn yǐhòu, wǒ bù zài chōuyān le.", "vi": "Từ nay về sau tôi không hút thuốc nữa.", "source": "claude"}
-{"word": "今", "sense": 2, "pos": "Từ hạn định", "first": "này", "zh": "今晚我们去看电影。", "pinyin": "Jīnwǎn wǒmen qù kàn diànyǐng.", "vi": "Tối nay mình đi xem phim.", "source": "claude"}
+{"word": "今", "sense": 2, "pos": "Từ hạn định", "first": "nay", "zh": "今晚我们去看电影。", "pinyin": "Jīnwǎn wǒmen qù kàn diànyǐng.", "vi": "Tối nay mình đi xem phim.", "source": "claude"}
 {"word": "按摩", "sense": 1, "pos": "Động từ", "first": "xoa bóp", "zh": "我想去做个按摩。", "pinyin": "Wǒ xiǎng qù zuò gè ànmó.", "vi": "Tôi muốn đi mát-xa một chút.", "source": "claude"}
 {"word": "气味", "sense": 1, "pos": "Danh từ", "first": "mùi", "zh": "厨房里有一股奇怪的气味。", "pinyin": "Chúfáng lǐ yǒu yī gǔ qíguài de qìwèi.", "vi": "Trong bếp có một mùi lạ.", "source": "claude"}
 {"word": "气味", "sense": 2, "pos": "Danh từ", "first": "tính khí", "zh": "他们俩气味相投，很快成了朋友。", "pinyin": "Tāmen liǎ qìwèixiāngtóu, hěn kuài chéng le péngyou.", "vi": "Hai người hợp tính nhau nên nhanh chóng thành bạn.", "source": "claude"}
@@ -6244,7 +6244,7 @@
 {"word": "力气", "sense": 1, "pos": "Danh từ", "first": "sức", "zh": "我饿得一点力气都没有。", "pinyin": "Wǒ è de yīdiǎn lìqi dōu méiyǒu.", "vi": "Tôi đói đến chẳng còn chút sức nào.", "source": "claude"}
 {"word": "声称", "sense": 1, "pos": "Động từ", "first": "tuyên bố", "zh": "他声称自己见过外星人。", "pinyin": "Tā shēngchēng zìjǐ jiànguo wàixīngrén.", "vi": "Anh ta khẳng định mình từng gặp người ngoài hành tinh.", "source": "claude"}
 {"word": "越过", "sense": 1, "pos": "Động từ", "first": "vượt qua", "zh": "他们越过了边境。", "pinyin": "Tāmen yuèguò le biānjìng.", "vi": "Họ đã vượt qua biên giới.", "source": "claude"}
-{"word": "越过", "sense": 2, "pos": "Động từ", "first": "vượt lên", "zh": "这件事已经越过了我的底线。", "pinyin": "Zhè jiàn shì yǐjīng yuèguò le wǒ de dǐxiàn.", "vi": "Chuyện này đã vượt quá giới hạn của tôi.", "source": "claude"}
+{"word": "越过", "sense": 2, "pos": "Động từ", "first": "vượt quá", "zh": "这件事已经越过了我的底线。", "pinyin": "Zhè jiàn shì yǐjīng yuèguò le wǒ de dǐxiàn.", "vi": "Chuyện này đã vượt quá giới hạn của tôi.", "source": "claude"}
 {"word": "马车", "sense": 1, "pos": "Danh từ", "first": "xe ngựa", "zh": "公园里可以坐马车游览。", "pinyin": "Gōngyuán lǐ kěyǐ zuò mǎchē yóulǎn.", "vi": "Trong công viên có thể đi xe ngựa dạo chơi.", "source": "claude"}
 {"word": "房租", "sense": 1, "pos": "Danh từ", "first": "tiền thuê nhà", "zh": "这个月的房租还没交。", "pinyin": "Zhège yuè de fángzū hái méi jiāo.", "vi": "Tiền nhà tháng này chưa đóng.", "source": "claude"}
 {"word": "这回", "sense": 1, "pos": "Danh từ", "first": "lần này", "zh": "这回我可不帮你了。", "pinyin": "Zhèhuí wǒ kě bù bāng nǐ le.", "vi": "Lần này tôi không giúp cậu nữa đâu.", "source": "claude"}
@@ -6447,7 +6447,7 @@
 {"word": "重建", "sense": 2, "pos": "Động từ", "first": "tái tạo", "zh": "医生帮她重建了鼻子。", "pinyin": "Yīshēng bāng tā chóngjiàn le bízi.", "vi": "Bác sĩ đã tái tạo mũi cho cô ấy.", "source": "claude"}
 {"word": "奔", "sense": 1, "pos": "Động từ", "first": "chạy", "zh": "孩子们奔向操场。", "pinyin": "Háizimen bēn xiàng cāochǎng.", "vi": "Lũ trẻ lao ra sân.", "source": "claude"}
 {"word": "奔", "sense": 2, "pos": "Động từ", "first": "đi thẳng tới", "zh": "下了飞机，他直奔医院。", "pinyin": "Xià le fēijī, tā zhí bèn yīyuàn.", "vi": "Xuống máy bay, anh ấy đi thẳng tới bệnh viện.", "source": "claude"}
-{"word": "奔", "sense": 3, "pos": "Động từ", "first": "sắp tới tuổi", "zh": "我爸都奔六十的人了。", "pinyin": "Wǒ bà dōu bèn liùshí de rén le.", "vi": "Bố tôi đã gần sáu mươi rồi.", "source": "claude"}
+{"word": "奔", "sense": 3, "pos": "Động từ", "first": "sắp", "zh": "我爸都奔六十的人了。", "pinyin": "Wǒ bà dōu bèn liùshí de rén le.", "vi": "Bố tôi đã gần sáu mươi rồi.", "source": "claude"}
 {"word": "休假", "sense": 1, "pos": "Động từ", "first": "nghỉ phép", "zh": "下个月我休假一周。", "pinyin": "Xià gè yuè wǒ xiūjià yī zhōu.", "vi": "Tháng sau tôi nghỉ phép một tuần.", "source": "claude"}
 {"word": "幽默", "sense": 1, "pos": "Tính từ", "first": "hài hước", "zh": "我们老师说话很幽默。", "pinyin": "Wǒmen lǎoshī shuōhuà hěn yōumò.", "vi": "Thầy giáo chúng tôi nói chuyện rất dí dỏm.", "source": "claude"}
 {"word": "幽默", "sense": 2, "pos": "Danh từ", "first": "sự hài hước", "zh": "他的幽默让大家都笑了。", "pinyin": "Tā de yōumò ràng dàjiā dōu xiào le.", "vi": "Óc hài hước của anh ấy làm mọi người đều bật cười.", "source": "claude"}
@@ -6684,7 +6684,7 @@
 {"word": "各地", "sense": 1, "pos": "Danh từ", "first": "các nơi", "zh": "游客来自全国各地。", "pinyin": "Yóukè láizì quánguó gèdì.", "vi": "Du khách đến từ khắp nơi trong nước.", "source": "claude"}
 {"word": "收音机", "sense": 1, "pos": "Danh từ", "first": "đài", "zh": "爷爷每天早上听收音机。", "pinyin": "Yéye měitiān zǎoshang tīng shōuyīnjī.", "vi": "Sáng nào ông cũng nghe đài.", "source": "claude"}
 {"word": "命名", "sense": 1, "pos": "Động từ", "first": "đặt tên", "zh": "这颗小行星以她的名字命名。", "pinyin": "Zhè kē xiǎoxíngxīng yǐ tā de míngzi mìngmíng.", "vi": "Tiểu hành tinh này được đặt theo tên bà ấy.", "source": "claude"}
-{"word": "命名", "sense": 2, "pos": "Danh từ", "first": "tên gọi", "zh": "这些文件的命名太乱了。", "pinyin": "Zhèxiē wénjiàn de mìngmíng tài luàn le.", "vi": "Cách đặt tên các tệp này lộn xộn quá.", "source": "claude"}
+{"word": "命名", "sense": 2, "pos": "Danh từ", "first": "cách đặt tên", "zh": "这些文件的命名太乱了。", "pinyin": "Zhèxiē wénjiàn de mìngmíng tài luàn le.", "vi": "Cách đặt tên các tệp này lộn xộn quá.", "source": "claude"}
 {"word": "弹药", "sense": 1, "pos": "Danh từ", "first": "đạn dược", "zh": "士兵的弹药快用完了。", "pinyin": "Shìbīng de dànyào kuài yòng wán le.", "vi": "Đạn dược của binh lính sắp hết.", "source": "claude"}
 {"word": "核心", "sense": 1, "pos": "Danh từ", "first": "cốt lõi", "zh": "他是球队的核心。", "pinyin": "Tā shì qiúduì de héxīn.", "vi": "Anh ấy là nòng cốt của đội bóng.", "source": "claude"}
 {"word": "核心", "sense": 2, "pos": "Danh từ", "first": "lõi", "zh": "这款电脑的处理器有八个核心。", "pinyin": "Zhè kuǎn diànnǎo de chǔlǐqì yǒu bā gè héxīn.", "vi": "Bộ xử lý của máy tính này có tám lõi.", "source": "claude"}
@@ -6743,7 +6743,7 @@
 {"word": "幼稚", "sense": 1, "pos": "Tính từ", "first": "trẻ con", "zh": "别这么幼稚，都三十岁了。", "pinyin": "Bié zhème yòuzhì, dōu sānshí suì le.", "vi": "Đừng trẻ con thế, ba mươi tuổi rồi.", "source": "claude"}
 {"word": "电", "sense": 2, "pos": "Tính từ", "first": "điện", "zh": "他骑电动车上班。", "pinyin": "Tā qí diàndòngchē shàngbān.", "vi": "Anh ấy đi xe điện đi làm.", "source": "claude"}
 {"word": "电", "sense": 3, "pos": "Danh từ", "first": "chớp", "zh": "天上电闪雷鸣。", "pinyin": "Tiān shang diàn shǎn léi míng.", "vi": "Trên trời sấm chớp đùng đùng.", "source": "claude"}
-{"word": "电", "sense": 4, "pos": "Động từ", "first": "giật điện", "zh": "修灯时我被电了一下。", "pinyin": "Xiū dēng shí wǒ bèi diàn le yīxià.", "vi": "Lúc sửa đèn tôi bị điện giật một cái.", "source": "claude"}
+{"word": "电", "sense": 4, "pos": "Động từ", "first": "điện giật", "zh": "修灯时我被电了一下。", "pinyin": "Xiū dēng shí wǒ bèi diàn le yīxià.", "vi": "Lúc sửa đèn tôi bị điện giật một cái.", "source": "claude"}
 {"word": "电", "sense": 5, "pos": "Danh từ", "first": "rung động", "zh": "我们见了几次，可是不来电。", "pinyin": "Wǒmen jiàn le jǐ cì, kěshì bù lái diàn.", "vi": "Chúng tôi gặp nhau vài lần nhưng không thấy rung động.", "source": "claude"}
 {"word": "解散", "sense": 1, "pos": "Động từ", "first": "giải tán", "zh": "训练结束，解散！", "pinyin": "Xùnliàn jiéshù, jiěsàn!", "vi": "Tập luyện kết thúc, giải tán!", "source": "claude"}
 {"word": "解散", "sense": 2, "pos": "Động từ", "first": "giải thể", "zh": "这个乐队去年解散了。", "pinyin": "Zhège yuèduì qùnián jiěsàn le.", "vi": "Ban nhạc này đã tan rã năm ngoái.", "source": "claude"}
@@ -7088,7 +7088,7 @@
 {"word": "画家", "sense": 1, "pos": "Danh từ", "first": "họa sĩ", "zh": "她的梦想是当画家。", "pinyin": "Tā de mèngxiǎng shì dāng huàjiā.", "vi": "Ước mơ của cô bé là làm họa sĩ.", "source": "claude"}
 {"word": "脚下", "sense": 1, "pos": "Danh từ", "first": "dưới chân", "zh": "小心脚下，地很滑。", "pinyin": "Xiǎoxīn jiǎoxià, dì hěn huá.", "vi": "Cẩn thận dưới chân, sàn trơn lắm.", "source": "claude"}
 {"word": "脚下", "sense": 2, "pos": "Danh từ", "first": "chân núi", "zh": "我家就在泰山脚下。", "pinyin": "Wǒ jiā jiù zài Tàishān jiǎoxià.", "vi": "Nhà tôi ở ngay chân núi Thái Sơn.", "source": "claude"}
-{"word": "腊", "sense": 1, "pos": "Danh từ", "first": "thịt ướp khô", "zh": "妈妈做的腊肉很香。", "pinyin": "Māma zuò de làròu hěn xiāng.", "vi": "Thịt ướp khô mẹ làm thơm lắm.", "source": "claude"}
+{"word": "腊", "sense": 1, "pos": "Danh từ", "first": "thịt hun khói", "zh": "妈妈做的腊肉很香。", "pinyin": "Māma zuò de làròu hěn xiāng.", "vi": "Thịt ướp khô mẹ làm thơm lắm.", "source": "claude"}
 {"word": "腊", "sense": 2, "pos": "Danh từ", "first": "tháng chạp", "zh": "腊月里大家都忙着准备过年。", "pinyin": "Làyuè li dàjiā dōu mángzhe zhǔnbèi guònián.", "vi": "Tháng chạp ai cũng bận chuẩn bị đón Tết.", "source": "claude"}
 {"word": "以往", "sense": 1, "pos": "Danh từ", "first": "trước đây", "zh": "今年冬天比以往冷得多。", "pinyin": "Jīnnián dōngtiān bǐ yǐwǎng lěng de duō.", "vi": "Mùa đông năm nay lạnh hơn trước đây nhiều.", "source": "claude"}
 {"word": "别墅", "sense": 1, "pos": "Danh từ", "first": "biệt thự", "zh": "他们在海边买了一栋别墅。", "pinyin": "Tāmen zài hǎibiān mǎile yī dòng biéshù.", "vi": "Họ mua một căn biệt thự bên biển.", "source": "claude"}
@@ -7426,7 +7426,7 @@
 {"word": "清洗", "sense": 1, "pos": "Động từ", "first": "rửa", "zh": "水果要清洗干净再吃。", "pinyin": "Shuǐguǒ yào qīngxǐ gānjìng zài chī.", "vi": "Hoa quả phải rửa sạch rồi mới ăn.", "source": "claude"}
 {"word": "清洗", "sense": 2, "pos": "Động từ", "first": "thanh trừng", "zh": "新领导上台后清洗了一批官员。", "pinyin": "Xīn lǐngdǎo shàngtái hòu qīngxǐle yī pī guānyuán.", "vi": "Lãnh đạo mới lên nắm quyền liền thanh trừng một loạt quan chức.", "source": "claude"}
 {"word": "点心", "sense": 1, "pos": "Danh từ", "first": "đồ ăn nhẹ", "zh": "下午饿了就吃点点心。", "pinyin": "Xiàwǔ è le jiù chī diǎn diǎnxīn.", "vi": "Chiều đói thì ăn chút bánh trái.", "source": "claude"}
-{"word": "点心", "sense": 2, "pos": "Danh từ", "first": "dimsum", "zh": "周末我们去茶楼吃点心。", "pinyin": "Zhōumò wǒmen qù chálóu chī diǎnxīn.", "vi": "Cuối tuần chúng tôi đi quán trà ăn dimsum.", "source": "claude"}
+{"word": "点心", "sense": 2, "pos": "Danh từ", "first": "dim sum", "zh": "周末我们去茶楼吃点心。", "pinyin": "Zhōumò wǒmen qù chálóu chī diǎnxīn.", "vi": "Cuối tuần chúng tôi đi quán trà ăn dimsum.", "source": "claude"}
 {"word": "装饰", "sense": 1, "pos": "Động từ", "first": "trang trí", "zh": "我们用气球装饰教室。", "pinyin": "Wǒmen yòng qìqiú zhuāngshì jiàoshì.", "vi": "Chúng tôi trang trí lớp học bằng bóng bay.", "source": "claude"}
 {"word": "装饰", "sense": 2, "pos": "Danh từ", "first": "đồ trang trí", "zh": "墙上的装饰都是她自己做的。", "pinyin": "Qiáng shang de zhuāngshì dōu shì tā zìjǐ zuò de.", "vi": "Đồ trang trí trên tường đều do cô ấy tự làm.", "source": "claude"}
 {"word": "跪", "sense": 1, "pos": "Động từ", "first": "quỳ", "zh": "他跪下来向她求婚。", "pinyin": "Tā guì xialai xiàng tā qiúhūn.", "vi": "Anh ấy quỳ xuống cầu hôn cô ấy.", "source": "claude"}
@@ -7612,7 +7612,7 @@
 {"word": "赞", "sense": 2, "pos": "Danh từ", "first": "lượt thích", "zh": "给我这条视频点个赞吧。", "pinyin": "Gěi wǒ zhè tiáo shìpín diǎn gè zàn ba.", "vi": "Like giúp tôi video này nhé.", "source": "claude"}
 {"word": "赞", "sense": 3, "pos": "Tính từ", "first": "tuyệt", "zh": "这家咖啡太赞了！", "pinyin": "Zhè jiā kāfēi tài zàn le!", "vi": "Cà phê quán này đỉnh quá!", "source": "claude"}
 {"word": "轰炸", "sense": 1, "pos": "Động từ", "first": "ném bom", "zh": "这座城市在战争中被轰炸过。", "pinyin": "Zhè zuò chéngshì zài zhànzhēng zhōng bèi hōngzhàguo.", "vi": "Thành phố này từng bị ném bom trong chiến tranh.", "source": "claude"}
-{"word": "轰炸", "sense": 2, "pos": "Động từ", "first": "dồn dập", "zh": "一大早就被老板的消息轰炸。", "pinyin": "Yī dà zǎo jiù bèi lǎobǎn de xiāoxi hōngzhà.", "vi": "Mới sáng sớm đã bị sếp nhắn tin tới tấp.", "source": "claude"}
+{"word": "轰炸", "sense": 2, "pos": "Động từ", "first": "tấn công tới tấp", "zh": "一大早就被老板的消息轰炸。", "pinyin": "Yī dà zǎo jiù bèi lǎobǎn de xiāoxi hōngzhà.", "vi": "Mới sáng sớm đã bị sếp nhắn tin tới tấp.", "source": "claude"}
 {"word": "斯蒂芬", "sense": 1, "pos": "Danh từ riêng", "first": "Stephen", "zh": "斯蒂芬下个月要来越南。", "pinyin": "Sīdìfēn xià gè yuè yào lái Yuènán.", "vi": "Tháng sau Stephen sẽ sang Việt Nam.", "source": "claude"}
 {"word": "身处", "sense": 1, "pos": "Động từ", "first": "ở", "zh": "身处异国，他很想家。", "pinyin": "Shēnchǔ yìguó, tā hěn xiǎngjiā.", "vi": "Ở nơi đất khách, anh ấy rất nhớ nhà.", "source": "claude"}
 {"word": "有力", "sense": 1, "pos": "Tính từ", "first": "mạnh mẽ", "zh": "他握手很有力。", "pinyin": "Tā wòshǒu hěn yǒulì.", "vi": "Anh ấy bắt tay rất chắc.", "source": "claude"}
@@ -7628,7 +7628,7 @@
 {"word": "整", "sense": 4, "pos": "Động từ", "first": "làm", "zh": "这事儿咋整？", "pinyin": "Zhè shìr zǎ zhěng?", "vi": "Việc này giờ làm sao đây?", "source": "claude"}
 {"word": "整", "sense": 5, "pos": "Động từ", "first": "chơi khăm", "zh": "他们老是整新来的同事。", "pinyin": "Tāmen lǎoshì zhěng xīn lái de tóngshì.", "vi": "Bọn họ toàn chơi khăm đồng nghiệp mới.", "source": "claude"}
 {"word": "活力", "sense": 1, "pos": "Danh từ", "first": "sức sống", "zh": "这座城市充满活力。", "pinyin": "Zhè zuò chéngshì chōngmǎn huólì.", "vi": "Thành phố này tràn đầy sức sống.", "source": "claude"}
-{"word": "小弟弟", "sense": 1, "pos": "Danh từ", "first": "em trai út", "zh": "我还有个小弟弟在上幼儿园。", "pinyin": "Wǒ hái yǒu gè xiǎodìdi zài shàng yòu'éryuán.", "vi": "Tôi còn một em trai út đang học mẫu giáo.", "source": "claude"}
+{"word": "小弟弟", "sense": 1, "pos": "Danh từ", "first": "em trai nhỏ", "zh": "我还有个小弟弟在上幼儿园。", "pinyin": "Wǒ hái yǒu gè xiǎodìdi zài shàng yòu'éryuán.", "vi": "Tôi còn một em trai út đang học mẫu giáo.", "source": "claude"}
 {"word": "小弟弟", "sense": 2, "pos": "Danh từ", "first": "em", "zh": "小弟弟，你妈妈呢？", "pinyin": "Xiǎodìdi, nǐ māma ne?", "vi": "Bé ơi, mẹ con đâu?", "source": "claude"}
 {"word": "小弟弟", "sense": 3, "pos": "Danh từ", "first": "chim", "zh": "他踢球时被踢到了小弟弟。", "pinyin": "Tā tīqiú shí bèi tī dàole xiǎodìdi.", "vi": "Lúc đá bóng anh ấy bị đá trúng chỗ hiểm.", "source": "claude"}
 {"word": "水里", "sense": 1, "pos": "Danh từ", "first": "dưới nước", "zh": "孩子不小心掉进水里了。", "pinyin": "Háizi bù xiǎoxīn diào jìn shuǐ li le.", "vi": "Đứa bé sơ ý ngã xuống nước.", "source": "claude"}
@@ -8264,11 +8264,11 @@
 {"word": "在", "sense": 5, "pos": "Động từ", "first": "tùy", "zh": "成不成功，在你自己。", "pinyin": "Chéng bù chénggōng, zài nǐ zìjǐ.", "vi": "Thành công hay không là ở chính cậu.", "source": "claude"}
 {"word": "他", "sense": 1, "pos": "Đại từ", "first": "anh ấy", "zh": "他是我哥哥。", "pinyin": "Tā shì wǒ gēge.", "vi": "Anh ấy là anh trai tôi.", "source": "claude"}
 {"word": "我们", "sense": 1, "pos": "Đại từ", "first": "chúng tôi", "zh": "我们一起去吃饭吧。", "pinyin": "Wǒmen yīqǐ qù chīfàn ba.", "vi": "Chúng ta cùng đi ăn đi.", "source": "claude"}
-{"word": "我们", "sense": 2, "pos": "Đại từ", "first": "nhà tôi", "zh": "我们公司明天放假。", "pinyin": "Wǒmen gōngsī míngtiān fàngjià.", "vi": "Công ty tôi mai được nghỉ.", "source": "claude"}
+{"word": "我们", "sense": 2, "pos": "Đại từ", "first": "của tôi", "zh": "我们公司明天放假。", "pinyin": "Wǒmen gōngsī míngtiān fàngjià.", "vi": "Công ty tôi mai được nghỉ.", "source": "claude"}
 {"word": "不", "sense": 1, "pos": "Phó từ", "first": "không", "zh": "我不喝咖啡。", "pinyin": "Wǒ bù hē kāfēi.", "vi": "Tôi không uống cà phê.", "source": "claude"}
 {"word": "不", "sense": 2, "pos": "Thán từ", "first": "không", "zh": "不，这不是我的。", "pinyin": "Bù, zhè bù shì wǒ de.", "vi": "Không, cái này không phải của tôi.", "source": "claude"}
 {"word": "不", "sense": 3, "pos": "Phó từ", "first": "không … được", "zh": "这箱子太重了，我搬不动。", "pinyin": "Zhè xiāngzi tài zhòng le, wǒ bān bù dòng.", "vi": "Cái thùng này nặng quá, tôi bê không nổi.", "source": "claude"}
-{"word": "不", "sense": 4, "pos": "Liên từ", "first": "không … thì …", "zh": "他周末不是看书就是睡觉。", "pinyin": "Tā zhōumò bù shì kàn shū jiùshì shuìjiào.", "vi": "Cuối tuần anh ấy không đọc sách thì ngủ.", "source": "claude"}
+{"word": "不", "sense": 4, "pos": "Liên từ", "first": "không phải … thì là …", "zh": "他周末不是看书就是睡觉。", "pinyin": "Tā zhōumò bù shì kàn shū jiùshì shuìjiào.", "vi": "Cuối tuần anh ấy không đọc sách thì ngủ.", "source": "claude"}
 {"word": "好", "sense": 1, "pos": "Tính từ", "first": "tốt", "zh": "今天天气真好。", "pinyin": "Jīntiān tiānqì zhēn hǎo.", "vi": "Hôm nay trời đẹp thật.", "source": "claude"}
 {"word": "好", "sense": 2, "pos": "Thán từ", "first": "được", "zh": "好，就这么定了。", "pinyin": "Hǎo, jiù zhème dìng le.", "vi": "Được, cứ quyết vậy đi.", "source": "claude"}
 {"word": "好", "sense": 3, "pos": "Tính từ", "first": "tốt", "zh": "奶奶对我特别好。", "pinyin": "Nǎinai duì wǒ tèbié hǎo.", "vi": "Bà nội rất tốt với tôi.", "source": "claude"}
@@ -9017,7 +9017,7 @@
 {"word": "案", "sense": 4, "pos": "Danh từ", "first": "bàn", "zh": "他伏案写了一整夜。", "pinyin": "Tā fú'àn xiě le yī zhěng yè.", "vi": "Ông ấy cúi bên bàn viết suốt đêm.", "source": "claude"}
 {"word": "埃", "sense": 1, "pos": "Danh từ riêng", "first": "Ai", "zh": "我的同事埃里克是加拿大人。", "pinyin": "Wǒ de tóngshì Āilǐkè shì Jiānádàrén.", "vi": "Đồng nghiệp Eric của tôi là người Canada.", "source": "claude"}
 {"word": "埃", "sense": 2, "pos": "Danh từ", "first": "bụi", "zh": "桌上落满了尘埃。", "pinyin": "Zhuō shang luò mǎn le chén'āi.", "vi": "Trên bàn phủ đầy bụi.", "source": "claude"}
-{"word": "埃", "sense": 3, "pos": "Lượng từ", "first": "ăngstrom", "zh": "这个原子的半径约为一埃。", "pinyin": "Zhège yuánzǐ de bànjìng yuē wéi yī āi.", "vi": "Bán kính nguyên tử này khoảng một ăngstrom.", "source": "claude"}
+{"word": "埃", "sense": 3, "pos": "Lượng từ", "first": "angstrom", "zh": "这个原子的半径约为一埃。", "pinyin": "Zhège yuánzǐ de bànjìng yuē wéi yī āi.", "vi": "Bán kính nguyên tử này khoảng một ăngstrom.", "source": "claude"}
 {"word": "单", "sense": 1, "pos": "Tính từ", "first": "đơn", "zh": "我想订一间单人房。", "pinyin": "Wǒ xiǎng dìng yī jiān dānrénfáng.", "vi": "Tôi muốn đặt một phòng đơn.", "source": "claude"}
 {"word": "单", "sense": 2, "pos": "Danh từ", "first": "danh sách", "zh": "这个月的电费单来了。", "pinyin": "Zhège yuè de diànfèidān lái le.", "vi": "Hóa đơn tiền điện tháng này tới rồi.", "source": "claude"}
 {"word": "单", "sense": 3, "pos": "Phó từ", "first": "chỉ", "zh": "单靠一个人是不够的。", "pinyin": "Dān kào yī gè rén shì bù gòu de.", "vi": "Chỉ dựa vào một người thì không đủ.", "source": "claude"}

@@ -225,8 +225,7 @@ chacune marquée `"by": "claude"`.
 make mongo LANG=vz      # → build/mongo-vz.ndjson
 ```
 
-Le dictionnaire ne contient que ces vedettes. Sous leurs sens viennent ceux
-du Wiktionnaire anglais, marqués EN.
+Le dictionnaire ne contient que ces vedettes, et rien du Wiktionnaire.
 
 Chaque équivalent porte une étiquette, calculée sur les sources, jamais par
 le rédacteur :
@@ -234,8 +233,9 @@ le rédacteur :
 - **« Wiktionary ✓ »** : un Wiktionnaire donne aussi cette traduction ;
 - **« Kho câu ✓ »** : le corpus TED l'atteste (au moins 3 cooccurrences,
   dans les 20 premières) ;
-- **aucune** : Claude l'a écrite, personne ne l'a vérifiée. Le texte du sens
-  le dit : « 别人 biérén (chưa đối chiếu) ».
+- **aucune** : Claude l'a écrite. Un juge (Claude encore) l'a relue une à
+  une et l'a gardée, corrigée ou retirée (`checked` porte la date). Rien ne
+  s'affiche : le lecteur voit les équivalents, sans étiquette.
 
 Champs en plus : `equivalents` (les équivalents un par un, avec leurs
 étiquettes) et `by` sur chaque sens écrit ; `etymon` (le mot chinois d'où vient

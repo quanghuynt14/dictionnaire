@@ -45,13 +45,6 @@ FOREIGN_MARK = {"en": "EN"}
 # l'anglais d'un mot français, le français d'un mot anglais.
 FOREIGN_MARK_OF = {"fr": {"en": "EN"}, "en": {"fr": "FR"}}
 
-# Un équivalent que ni le Wiktionnaire ni le corpus ne confirme : Claude l'a
-# écrit, personne ne l'a encore vérifié. Mesuré dans vi-zh-study, ces
-# équivalents-là sont justes 62 % du temps, contre 91 % pour ceux que le
-# Wiktionnaire donne aussi. Le lecteur doit le savoir.
-UNCONFIRMED = "chưa đối chiếu"
-
-
 def own_entries(code):
     """Les entrées écrites pour reindoo, par mot : Việt–Pháp
     (data/reindoo-vi.jsonl, voir import_reindoo.py), Trung–Việt et Việt–Trung
@@ -63,15 +56,12 @@ def own_entries(code):
 
 
 def _equivalents(items, key, reading=None):
-    """« 学生 xuésheng, 学员 xuéyuán (chưa đối chiếu) » : chaque équivalent,
-    sa lecture, et la marque de ceux qu'aucune source ne confirme."""
-    out = []
-    for it in items:
-        text = it[key] + (f" {it[reading]}" if reading and it.get(reading) else "")
-        if not it.get("labels"):
-            text += f" ({UNCONFIRMED})"
-        out.append(text)
-    return ", ".join(out)
+    """« 学生 xuésheng, 学员 xuéyuán » : chaque équivalent et sa lecture.
+    Aucune marque de vérification : chaque équivalent est vérifié avant
+    d'entrer (research/han-drafts, cf_apply.py), le lecteur n'a rien à
+    trier."""
+    return ", ".join(it[key] + (f" {it[reading]}" if reading and it.get(reading) else "")
+                     for it in items)
 
 
 def own_explain_text(sense):
@@ -126,8 +116,7 @@ def own_explains(own):
 
     Pour les entrées de Claude : `by`, et `equivalents`, les équivalents un
     par un avec leurs étiquettes de vérification (« Wiktionary ✓ »,
-    « Kho câu ✓ », ou aucune), pour qu'une app qui les lit puisse les
-    afficher autrement que dans le texte.
+    « Kho câu ✓ », ou aucune). Données internes : l'app ne les affiche pas.
     """
     out = []
     for sense in own["senses"]:
