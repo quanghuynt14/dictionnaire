@@ -22,7 +22,12 @@ Ce script fait tout ce qui n'est pas la rédaction :
   check     vérifie les deux fichiers : forme, exemples Tatoeba recopiés à
             l'identique, aucun exemple « claude » pris aux sous-titres
 
-Les sources (data/sources/, hors de git) :
+Le corpus ne tient pas sur le VPS : words, evidence, label et check (sans
+--fast) tournent dans GitHub Actions (.github/workflows/frvi.yml). Le
+classement des vedettes y est calculé une fois, puis gardé dans git
+(data/frvi-rank-*.tsv) : les lots et les rangs ne bougent plus ensuite.
+
+Les sources (data/sources/, hors de git ; fetch.py --lang frvi) :
   Lexique383.tsv               Lexique 3.83, CC BY-SA 4.0
   opus/OpenSubtitles.fr-vi.*   OPUS OpenSubtitles v2018 : preuve seulement
   opus/Tatoeba.fr-vi.*         OPUS Tatoeba v2023-04-12, CC BY 2.0 FR
@@ -44,11 +49,12 @@ from collections import Counter, defaultdict
 
 import sources as S
 
-OPUS = S.SOURCES / "opus"
+OPUS = S.OPUS
 SUBS_FR, SUBS_VI = OPUS / "OpenSubtitles.fr-vi.fr", OPUS / "OpenSubtitles.fr-vi.vi"
 TATO_FR, TATO_VI = OPUS / "Tatoeba.fr-vi.fr", OPUS / "Tatoeba.fr-vi.vi"
 OUT = S.BUILD / "frvi"
 FILES = {"fr": S.ROOT / "data" / "fr-vi.jsonl", "vi": S.ROOT / "data" / "vi-fr.jsonl"}
+RANKS = {c: S.ROOT / "data" / f"frvi-rank-{c}.tsv" for c in ("fr", "vi")}
 
 # L'étiquette, dans la langue du lecteur : Pháp–Việt est lu par un
 # Vietnamien, Việt–Pháp par un francophone.
@@ -209,11 +215,11 @@ def cmd_words(args):
     OUT.mkdir(parents=True, exist_ok=True)
     freq, pos, _, _ = lexique()
     fr = sorted(freq.items(), key=lambda kv: -kv[1])[:TOP]
-    with open(OUT / "fr-rank.tsv", "w", encoding="utf-8") as f:
+    with open(RANKS["fr"], "w", encoding="utf-8") as f:
         for i, (w, c) in enumerate(fr, 1):
             f.write(f"{i}\t{w}\t{','.join(sorted(pos[w]))}\t{c:.2f}\n")
     vi = vi_ranking(args.sample)
-    with open(OUT / "vi-rank.tsv", "w", encoding="utf-8") as f:
+    with open(RANKS["vi"], "w", encoding="utf-8") as f:
         for i, (w, c) in enumerate(vi, 1):
             f.write(f"{i}\t{w}\t\t{c}\n")
     for code, ranked in (("fr", fr), ("vi", vi)):
@@ -225,14 +231,15 @@ def cmd_words(args):
 
 def read_rank(code):
     out = {}
-    for line in lines(OUT / f"{code}-rank.tsv"):
+    for line in lines(RANKS[code]):
         r, w, pos, _ = line.split("\t")
         out[w] = (int(r), pos)
     return out
 
 
 def read_pilot(code):
-    return [line.split("\t")[1] for line in lines(OUT / f"pilot-{code}.tsv")]
+    path = OUT / f"pilot-{code}.tsv"
+    return [line.split("\t")[1] for line in lines(path)] if path.exists() else []
 
 
 # --- corpus ----------------------------------------------------------------------
@@ -558,6 +565,10 @@ SOURCES_OK = {"claude", "tatoeba", "huy"}
 # que tout le monde écrit. On ne compte comme copie que la paire alignée d'au
 # moins PAIR_WORDS mots, ou une phrase seule d'au moins LONG mots.
 PAIR_WORDS, LONG = 6, 10
+# Une même paire Tatoeba illustre au plus TATOEBA_REUSE sens par fichier : à
+# dix mille vedettes, « Tôi không biết. » finirait partout.
+TATOEBA_REUSE = 3
+HINT = {"fr": "hint", "vi": "sense"}
 
 
 def cmd_check(args):
@@ -582,7 +593,7 @@ def cmd_check(args):
     else:
         targets = [(code, FILES[code]) for code in ("fr", "vi")]
     for code, path in targets:
-        seen = set()
+        seen, used = set(), Counter()
         entries = [json.loads(l) for l in lines(path) if l.strip() and not l.startswith("//")]
         for n, e in enumerate(entries, 1):
             where = f"{path.name}:{e.get('word', n)}"
@@ -596,9 +607,16 @@ def cmd_check(args):
             for k in REQUIRED[code]:
                 if k not in e:
                     errors.append(f"{where}: missing {k}")
-            for s in e.get("senses", []):
+            pos_seen = set()
+            for i, s in enumerate(e.get("senses", []), 1):
                 if not s.get("pos"):
                     errors.append(f"{where}: sense without pos")
+                # Le premier sens d'une nature peut se passer de précision ;
+                # un second sens de même nature doit dire ce qui le distingue.
+                if s.get("pos") in pos_seen and not s.get(HINT[code]):
+                    errors.append(f"{where}: sense {i} has the same pos as an earlier one "
+                                  f"and an empty {HINT[code]}")
+                pos_seen.add(s.get("pos"))
                 if not equivalents(code, s) and not s.get("note"):
                     errors.append(f"{where}: no equivalent and no note to say why")
                 for ex in s.get("examples", []):
@@ -608,6 +626,11 @@ def cmd_check(args):
                         errors.append(f"{where}: example source {src!r}")
                     if src == "tatoeba" and pair not in tato:
                         errors.append(f"{where}: not in Tatoeba as written: {pair[0]}")
+                    if src == "tatoeba":
+                        used[pair] += 1
+                        if used[pair] == TATOEBA_REUSE + 1:
+                            errors.append(f"{where}: Tatoeba pair used more than "
+                                          f"{TATOEBA_REUSE} times: {pair[0]}")
                     if src == "claude" and subs_pairs is not None and (
                             (pair in subs_pairs and len(pair[0].split()) >= PAIR_WORDS)
                             or pair[0] in long_lines or pair[1] in long_lines):
@@ -627,7 +650,7 @@ def main():
     e.add_argument("--code", choices=("fr", "vi"))
     e.add_argument("--ranks", help="une tranche de rangs, par exemple 1-10000")
     e.add_argument("--batch", help="un fichier de lot (rang<TAB>mot)")
-    e.add_argument("--jobs", type=int, default=8)
+    e.add_argument("--jobs", type=int, default=4)
     e.add_argument("--force", action="store_true", help="refaire les dossiers existants")
     sub.add_parser("batches")
     m = sub.add_parser("merge")

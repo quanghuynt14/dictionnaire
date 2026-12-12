@@ -221,6 +221,21 @@ LANGS = {
 # --- morphologie française --------------------------------------------------
 
 LEXIQUE = SOURCES / "Lexique383.tsv"
+# Hors du VPS (la CI de frvi.py), Lexique vient de lexique.org. L'empreinte
+# est celle de la copie de conjugaison : les deux doivent être le même fichier.
+LEXIQUE_URL = "https://www.lexique.org/databases/Lexique383/Lexique383.tsv"
+LEXIQUE_SHA256 = "637ba37a767a66679c48371d673ece50cbf541b49a4e40e598963d4f3fbce52b"
+
+# --- Pháp–Việt et Việt–Pháp sans le Wiktionnaire (frvi.py) ---------------------
+
+# Les sous-titres alignés servent de preuve et ne sont jamais publiés ;
+# Tatoeba est publiable (CC BY 2.0 FR). 90 Mo et 60 ko zippés : la CI les
+# télécharge, le VPS n'a pas la place.
+OPUS = SOURCES / "opus"
+OPUS_ZIPS = {
+    "OpenSubtitles": "https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2018/moses/fr-vi.txt.zip",
+    "Tatoeba": "https://object.pouta.csc.fi/OPUS-Tatoeba/v2023-04-12/moses/fr-vi.txt.zip",
+}
 VERBS = SOURCES / "verbs-fr.xml"
 CONJUGATIONS = SOURCES / "conjugations-fr.xml"
 

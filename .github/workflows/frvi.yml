@@ -1,0 +1,114 @@
+# Pháp–Việt et Việt–Pháp sans le Wiktionnaire (scripts/frvi.py).
+#
+# Les sous-titres alignés d'OPUS pèsent trop pour le VPS : tout ce qui les lit
+# tourne ici. Le VPS, lui, rédige et relit avec les dossiers de preuves que ce
+# workflow publie en artefact.
+#
+#   words     classe les vedettes, une fois, et pousse data/frvi-rank-*.tsv
+#   evidence  les dossiers de preuves d'une tranche de rangs, en artefact :
+#               gh run download <id> -n frvi-evidence-<code>-<rangs> -D build/frvi/evidence
+#   label     étiquette les équivalents et pousse les deux fichiers
+#
+# À chaque push des deux fichiers, `check` complet : forme, Tatoeba recopié à
+# l'identique, aucun exemple pris aux sous-titres.
+name: frvi
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Ce qu'on fait
+        type: choice
+        options: [evidence, words, label]
+        default: evidence
+      ranks:
+        description: Tranche de rangs (evidence)
+        default: 1-1000
+      code:
+        description: Langue de la vedette (evidence)
+        type: choice
+        options: [both, fr, vi]
+        default: both
+  push:
+    branches: [frvi]
+    paths:
+      - data/fr-vi.jsonl
+      - data/vi-fr.jsonl
+      - scripts/frvi.py
+      - .github/workflows/frvi.yml
+
+permissions:
+  contents: write
+
+# words et label poussent sur la branche : un seul à la fois.
+concurrency:
+  group: frvi-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  frvi:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      TASK: ${{ github.event_name == 'push' && 'check' || inputs.task }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sources en cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/sources/opus
+            data/sources/Lexique383.tsv
+          key: frvi-sources-${{ hashFiles('scripts/sources.py') }}
+      - name: Sources
+        run: python3 scripts/fetch.py --lang frvi
+
+      - name: check
+        if: env.TASK == 'check'
+        run: python3 scripts/frvi.py check
+
+      - name: words
+        if: env.TASK == 'words'
+        run: |
+          pip install pyvi==0.1.1
+          python3 scripts/frvi.py words
+          head -5 data/frvi-rank-fr.tsv data/frvi-rank-vi.tsv
+
+      - name: evidence
+        if: env.TASK == 'evidence'
+        run: |
+          set -euo pipefail
+          code=()
+          [ "${{ inputs.code }}" = both ] || code=(--code "${{ inputs.code }}")
+          python3 scripts/frvi.py evidence --ranks "${{ inputs.ranks }}" "${code[@]}"
+          du -sh build/frvi/evidence/*
+      - uses: actions/upload-artifact@v4
+        if: env.TASK == 'evidence'
+        with:
+          name: frvi-evidence-${{ inputs.code }}-${{ inputs.ranks }}
+          path: build/frvi/evidence
+          retention-days: 90
+
+      - name: label
+        if: env.TASK == 'label'
+        run: python3 scripts/frvi.py label
+
+      - name: Pousser
+        if: env.TASK == 'words' || env.TASK == 'label'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$TASK" = words ]; then
+            git add data/frvi-rank-fr.tsv data/frvi-rank-vi.tsv
+            msg="frvi: headword ranks (Lexique for French, OPUS subtitles for Vietnamese)"
+          else
+            git add data/fr-vi.jsonl data/vi-fr.jsonl
+            msg="frvi: corpus labels on the equivalents"
+          fi
+          git diff --cached --quiet && { echo "rien de neuf"; exit 0; }
+          git commit -m "$msg"
+          git push

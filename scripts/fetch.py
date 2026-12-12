@@ -128,6 +128,29 @@ def fetch_han(force):
     return lock
 
 
+def fetch_frvi(force):
+    """frvi.py : Lexique, et les deux corpus d'OPUS dont on ne garde que les
+    deux fichiers de texte alignés."""
+    lock = {}
+    S.OPUS.mkdir(parents=True, exist_ok=True)
+    download(S.LEXIQUE_URL, S.LEXIQUE, force)
+    if digest(S.LEXIQUE) != S.LEXIQUE_SHA256:
+        sys.exit(f"{S.LEXIQUE.name} : ce n'est pas le Lexique de conjugaison")
+    lock["lexique"] = {"url": S.LEXIQUE_URL, "sha256": S.LEXIQUE_SHA256}
+    for name, url in S.OPUS_ZIPS.items():
+        wanted = [S.OPUS / f"{name}.fr-vi.{c}" for c in ("fr", "vi")]
+        if force or not all(p.exists() for p in wanted):
+            print(f"  ↓ {name}.fr-vi.txt.zip")
+            zpath = S.OPUS / f"{name}.zip"
+            download(url, zpath, True)
+            with zipfile.ZipFile(zpath) as z:
+                for p in wanted:
+                    p.write_bytes(z.read(p.name))
+            zpath.unlink()
+        lock[f"opus-{name.lower()}"] = {"url": url, **{p.suffix[1:]: digest(p) for p in wanted}}
+    return lock
+
+
 def copy_from(src, dest, force):
     if dest.exists() and not force:
         print(f"  = {dest.name} déjà là")
@@ -173,10 +196,12 @@ def main():
 
     # Une langue seule : on complète le verrou au lieu de le réécrire.
     if only:
-        if only != "han":
+        if only not in ("han", "frvi"):
             S.lang(only)
         if only == "han":
             fresh = fetch_han(force)
+        elif only == "frvi":
+            fresh = fetch_frvi(force)
         elif only == "zh":
             fresh = fetch_zh(force, limit, words)
         else:

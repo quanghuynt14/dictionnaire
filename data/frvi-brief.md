@@ -109,6 +109,11 @@ français.
    l'ancienne, le rédacteur écrit l'entrée sous la moderne.
 10. **Une paire Tatoeba se relit comme le reste.** Certaines sont fausses (une
    date changée, une faute de frappe, un prénom remplacé) : on ne les prend pas.
+   Une même paire sert **trois fois au plus** dans un fichier : `frvi.py
+   check` refuse la quatrième. Mieux vaut une phrase écrite pour l'entrée.
+11. **Deux sens de même nature se distinguent.** Le premier sens d'une nature
+   peut laisser `hint` (ou `sense`) vide ; un second sens de la même nature
+   dit toujours ce qui le distingue. `frvi.py check` refuse le vide.
 
 ## Ce que le pilote a appris
 
