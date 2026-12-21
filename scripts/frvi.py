@@ -603,6 +603,21 @@ def cmd_label(args):
 
 # --- merge -----------------------------------------------------------------------
 
+TONES = "\u0300\u0301\u0303\u0309\u0323"
+
+
+def spelling_key(word):
+    """La même pour « hoà » et « hòa », « kí » et « ký », « tỉ » et « tỷ » :
+    chaque syllabe sans son ton, y lu comme i, puis le ton à part."""
+    out = []
+    for syl in word.lower().split(" "):
+        d = unicodedata.normalize("NFD", syl)
+        tone = "".join(c for c in d if c in TONES)
+        base = unicodedata.normalize("NFC", "".join(c for c in d if c not in TONES))
+        out.append(base.replace("y", "i") + tone)
+    return " ".join(out)
+
+
 def cmd_merge(args):
     """Les brouillons relus rejoignent data/, dans l'ordre des rangs. Une
     vedette n'y entre qu'une fois : ce qui est déjà dans data/ l'emporte."""
@@ -623,7 +638,10 @@ def cmd_merge(args):
                     have.add(e["word"])
                     entries.append(e)
                     added += 1
-        entries.sort(key=lambda e: rank.get(e["word"], 10**6))
+        # Règle 9 : une entrée écrite sous la graphie moderne (« hóa thạch »)
+        # prend le rang de la graphie de la liste (« hoá thạch »).
+        loose = {spelling_key(w): r for w, r in rank.items()}
+        entries.sort(key=lambda e: rank.get(e["word"], loose.get(spelling_key(e["word"]), 10**6)))
         write_entries(code, entries)
         print(f"{code}: {added:,} added, {len(entries):,} lines in {FILES[code].name}")
 
@@ -644,7 +662,7 @@ HINT = {"fr": "hint", "vi": "sense"}
 # n'a pas de région : la région va dans la note.
 REGISTERS = {
     "fr": {"thân mật", "thông tục", "trang trọng", "cổ", "chuyên ngành"},
-    "vi": {"familier", "vulgaire", "soutenu", "vieilli", "technique", "Nord", "Sud"},
+    "vi": {"familier", "vulgaire", "soutenu", "vieilli", "technique", "Nord", "Sud", "Centre"},
 }
 # Règle 3 : un exemple a douze mots au plus. On compte la phrase française :
 # une syllabe vietnamienne n'est pas un mot.

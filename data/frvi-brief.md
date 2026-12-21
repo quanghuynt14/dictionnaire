@@ -76,7 +76,7 @@ français.
   quelques mots. Sinon `""`.
 - `fr` : les équivalents, 1 à 4, comme `vi` plus haut.
 - `register` (facultatif) : `["familier"]`, `["vulgaire"]`, `["soutenu"]`,
-  `["vieilli"]`, `["Nord"]`, `["Sud"]`, `["technique"]`.
+  `["vieilli"]`, `["Nord"]`, `["Sud"]`, `["Centre"]` (`mô`, `răng`, `ri`, `chi`…), `["technique"]`.
 
 ## Les règles
 
