@@ -73,9 +73,24 @@ ELISION = {"j": "je", "l": "le", "d": "de", "n": "ne", "m": "me", "t": "te",
 FR_TOKEN = re.compile(r"[a-zàâäçéèêëîïôöûùüÿñæœ]+(?:-[a-zàâäçéèêëîïôöûùüÿñæœ]+)*'?")
 
 
+# Les mots où l'apostrophe est dedans, pas une élision.
+WHOLE = ("quelqu'un", "quelqu'une", "aujourd'hui", "prud'homme", "presqu'île",
+         "entr'ouvrir", "c'est-à-dire")
+WHOLE_RE = re.compile("|".join(re.escape(w) for w in WHOLE))
+
+
+def fr_key(word):
+    """La forme de comparaison : Lexique écrit « oeil », le dictionnaire « œil »."""
+    return nfc(word).lower().replace("œ", "oe").replace("æ", "ae")
+
+
 def fr_tokens(line):
     out = []
-    for t in FR_TOKEN.findall(nfc(line).lower().replace("’", "'")):
+    text = fr_key(line).replace("’", "'")
+    keep = WHOLE_RE.findall(text)
+    text = WHOLE_RE.sub(" ", text)
+    out.extend(keep)
+    for t in FR_TOKEN.findall(text):
         if t.endswith("'"):
             t = ELISION.get(t[:-1], t[:-1])
         out.append(t)
@@ -140,6 +155,9 @@ KEEP_SHORT = {"à", "y", "ô"}
 DROP = {"parce"}
 
 
+FORM_FREQ = {}   # (forme, lemme) -> fréquence de la forme sous ce lemme
+
+
 def lexique():
     """Les lemmes : fréquence dans les films, catégories, formes. Et pour
     chaque forme, son lemme le plus fréquent, pour lemmatiser le corpus."""
@@ -157,6 +175,7 @@ def lexique():
             pos[lemma].add(POS_FR.get(cg, cg.lower()))
             forms[lemma].add(form)
             ff = float(r["freqfilms2"] or 0)
+            FORM_FREQ[(form, lemma)] = FORM_FREQ.get((form, lemma), 0) + ff
             if form not in best or ff > best[form][1]:
                 best[form] = (lemma, ff)
     for lemma in [l for l in freq if (len(l) == 1 and l not in KEEP_SHORT) or l in DROP]:
@@ -248,10 +267,16 @@ class Corpus:
 
     def __init__(self):
         self.freq, self.pos, self.forms, self.lemma_of = lexique()
-        self.lemmas_of = defaultdict(set)
-        for lemma, forms in self.forms.items():
-            for f in forms:
-                self.lemmas_of[f].add(lemma)
+        # Une forme compte pour chaque lemme qui l'emploie vraiment : « allions »
+        # pour aller et pour allier, mais « plus » pour plus seulement, pas pour
+        # le passé simple de plaire, cent fois plus rare.
+        by_form = defaultdict(dict)
+        for (form, lemma), f in FORM_FREQ.items():
+            by_form[form][lemma] = f
+        self.lemmas_of = {}
+        for form, lems in by_form.items():
+            top = max(lems.values())
+            self.lemmas_of[form] = {l for l, f in lems.items() if f >= top * AMBIGUOUS or top == 0}
         self.fr = list(lines(SUBS_FR))
         self.vi = list(lines(SUBS_VI))
         self.n = len(self.vi)
@@ -268,7 +293,7 @@ class Corpus:
         return [self.lemma_of.get(t, t) for t in fr_tokens(line)]
 
     def build(self, fr_keys=(), vi_keys=()):
-        fr_keys = {nfc(k) for k in fr_keys} - set(self.post_fr)
+        fr_keys = {fr_key(k) for k in fr_keys} - set(self.post_fr)
         vi_keys = {" ".join(vi_syllables(k)) for k in vi_keys} - set(self.post_vi)
         vi_keys.discard("")
         if not fr_keys and not vi_keys:
@@ -294,7 +319,7 @@ class Corpus:
 
     def hits(self, code, word):
         if code == "fr":
-            return self.post_fr.get(nfc(word), array("I"))
+            return self.post_fr.get(fr_key(word), array("I"))
         return self.post_vi.get(" ".join(vi_syllables(word)), array("I"))
 
     def background(self, size=300_000):
@@ -359,6 +384,8 @@ class Corpus:
         lift = (k / len(hit_set)) / ((len(other) + 1) / self.n)
         return k, lift
 
+
+AMBIGUOUS = 0.1  # une forme compte pour un lemme qui en fait au moins 10 %
 
 FR_STOP = {"le", "de", "un", "à", "se", "en", "que", "qui", "ce", "il", "elle",
            "être", "avoir", "faire", "pour", "par", "sur", "dans", "ne", "pas"}
@@ -445,9 +472,12 @@ def batch_size(rank):
 def cmd_batches(args):
     folder = OUT / "batches"
     folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*.tsv"):
+        old.unlink()
     for code in ("fr", "vi"):
         done = {e["word"] for e in read_entries(code)} | set(read_pilot(code))
-        todo = sorted((r, w) for w, (r, _) in read_rank(code).items() if w not in done)
+        todo = sorted((r, w) for w, (r, _) in read_rank(code).items()
+                      if w not in done and r <= args.top)
         n, i = 0, 0
         while i < len(todo):
             size = batch_size(todo[i][0])
@@ -529,7 +559,8 @@ def cmd_merge(args):
     """Les brouillons relus rejoignent data/, dans l'ordre des rangs. Une
     vedette n'y entre qu'une fois : ce qui est déjà dans data/ l'emporte."""
     for code in ("fr", "vi"):
-        rank = {w: r for w, (r, _) in read_rank(code).items()}
+        rank = {fr_key(w) if code == "fr" else w: r for w, (r, _) in read_rank(code).items()}
+        key = fr_key if code == "fr" else (lambda w: w)
         entries = read_entries(code)
         have = {e["word"] for e in entries}
         added = 0
@@ -545,7 +576,7 @@ def cmd_merge(args):
                     have.add(e["word"])
                     entries.append(e)
                     added += 1
-        entries.sort(key=lambda e: rank.get(e["word"], 10**6))
+        entries.sort(key=lambda e: rank.get(key(e["word"]), 10**6))
         write_entries(code, entries)
         print(f"{code}: {added:,} added, {len(entries):,} lines in {FILES[code].name}")
 
@@ -629,7 +660,8 @@ def main():
     e.add_argument("--batch", help="un fichier de lot (rang<TAB>mot)")
     e.add_argument("--jobs", type=int, default=8)
     e.add_argument("--force", action="store_true", help="refaire les dossiers existants")
-    sub.add_parser("batches")
+    b = sub.add_parser("batches")
+    b.add_argument("--top", type=int, default=5_000, help="le dernier rang écrit")
     m = sub.add_parser("merge")
     m.add_argument("--unreviewed", action="store_true", help="prendre aussi les lots non relus")
     sub.add_parser("label")

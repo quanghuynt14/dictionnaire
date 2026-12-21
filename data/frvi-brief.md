@@ -74,7 +74,8 @@ français.
   quelques mots. Sinon `""`.
 - `fr` : les équivalents, 1 à 4, comme `vi` plus haut.
 - `register` (facultatif) : `["familier"]`, `["vulgaire"]`, `["soutenu"]`,
-  `["vieilli"]`, `["Nord"]`, `["Sud"]`, `["technique"]`.
+  `["vieilli"]`, `["Nord"]`, `["Sud"]`, `["Centre"]` (mô, răng, ri, chi…),
+  `["technique"]`.
 
 ## Les règles
 
@@ -93,7 +94,11 @@ français.
 5. **Orthographe vietnamienne** : celle des journaux d'aujourd'hui. Le ton à
    la place moderne (`hòa`, `thủy`, `khỏe`), `y` là où ils l'écrivent (`kỹ`,
    `quý`, `lý do`).
-6. **Une vedette qui n'en est pas une** — un nom propre, une erreur de
+6. **Une forme de la liste est une vedette.** `nos`, `cet`, `quelle`, `mes`
+   sont sur la liste parce que le lecteur les cherche : chacune reçoit son
+   entrée, qui peut renvoyer à l'autre forme dans sa note. « C'est une forme
+   de X » n'est pas une raison de `skip`.
+   **Une vedette qui n'en est pas une** — un nom propre, une erreur de
    segmentation (`ra đây`, `hiều`), un bout de locution — reçoit une ligne
    `{"word": "...", "skip": "<raison courte>"}` et rien d'autre.
 7. **Pas de copie** : ni d'un dictionnaire publié, ni d'un sous-titre.
@@ -107,6 +112,11 @@ français.
    en général sa propre ligne dans la liste : l'ancienne reçoit alors
    `{"word": "yêu quí", "skip": "graphie de yêu quý"}`. Si la liste n'a que
    l'ancienne, le rédacteur écrit l'entrée sous la moderne.
+9 bis. **Une variante régionale n'est pas une graphie ancienne.** `gởi` (Sud)
+   pour `gửi`, `kêu` pour `gọi` : c'est ainsi que la moitié du pays écrit
+   aujourd'hui. Elle reçoit une entrée courte, marquée `Sud` ou `Nord`, dont la
+   note renvoie au mot de l'autre région. Seule la graphie ancienne (`cám ơn`,
+   `hi vọng`, `quí`) reçoit un `skip`.
 10. **Une paire Tatoeba se relit comme le reste.** Certaines sont fausses (une
    date changée, une faute de frappe, un prénom remplacé) : on ne les prend pas.
 
