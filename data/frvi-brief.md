@@ -17,8 +17,8 @@ Le dossier contient :
   sous-titres sont souvent mal alignés ;
 - **des paires de sous-titres** : des preuves de l'usage. **On ne les recopie
   jamais**, même retouchées : elles ne sont pas publiables ;
-- **des paires Tatoeba** : publiables (CC BY 2.0 FR), si on les recopie **à
-  l'identique**, les deux côtés, avec `"source": "tatoeba"`.
+- **des paires Tatoeba** : des preuves aussi. **On ne les recopie plus**
+  (décision du 21 décembre 2026) : tous les exemples sont écrits pour ici.
 
 ## Les deux fichiers
 
@@ -86,9 +86,9 @@ français.
 2. **Un équivalent faux est pire qu'un équivalent absent.** Dans le doute, on
    n'écrit pas.
 3. **Exemples : un ou deux par sens**, courts (douze mots au plus), naturels,
-   d'aujourd'hui. Une paire Tatoeba du dossier si elle illustre bien le sens,
-   recopiée à l'identique. Sinon une phrase écrite pour l'entrée,
-   `"source": "claude"`, qui n'est pas une phrase de sous-titre retouchée.
+   d'aujourd'hui. Une phrase écrite pour l'entrée, `"source": "claude"`, qui
+   n'est ni une phrase de sous-titre ni une paire Tatoeba, même retouchée. Elle
+   montre la vedette dans ce sens, avec un des équivalents de la liste.
 4. **La note** dit le piège que le lecteur risque : un faux ami, une
    construction, un registre, une différence avec sa langue. Sinon `""`. Pas de
    culture générale.
@@ -109,10 +109,8 @@ français.
    en général sa propre ligne dans la liste : l'ancienne reçoit alors
    `{"word": "yêu quí", "skip": "graphie de yêu quý"}`. Si la liste n'a que
    l'ancienne, le rédacteur écrit l'entrée sous la moderne.
-10. **Une paire Tatoeba se relit comme le reste.** Certaines sont fausses (une
-   date changée, une faute de frappe, un prénom remplacé) : on ne les prend pas.
-   Une même paire sert **trois fois au plus** dans un fichier : `frvi.py
-   check` refuse la quatrième. Mieux vaut une phrase écrite pour l'entrée.
+10. **Pas d'exemple Tatoeba.** `frvi.py check` refuse la source `tatoeba` et
+   toute paire recopiée. Une même phrase ne sert pas à plusieurs vedettes.
 11. **Deux sens de même nature se distinguent.** Le premier sens d'une nature
    peut laisser `hint` (ou `sense`) vide ; un second sens de la même nature
    dit toujours ce qui le distingue. `frvi.py check` refuse le vide.

@@ -9,8 +9,8 @@
 #               gh run download <id> -n frvi-evidence-<code>-<rangs> -D build/frvi/evidence
 #   label     étiquette les équivalents et pousse les deux fichiers
 #
-# À chaque push des deux fichiers, `check` complet : forme, Tatoeba recopié à
-# l'identique, aucun exemple pris aux sous-titres.
+# À chaque push des deux fichiers, `check` complet : forme, aucun exemple
+# pris à Tatoeba ni aux sous-titres.
 name: frvi
 
 on:

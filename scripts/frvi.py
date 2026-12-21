@@ -15,12 +15,11 @@ Ce script fait tout ce qui n'est pas la rédaction :
   evidence  écrit, pour chaque vedette (du pilote, d'un lot, d'une tranche
             de rangs), ce que le rédacteur lit :
             les mots que le corpus aligne avec elle, des paires de phrases
-            (des preuves, jamais publiées), et les paires de Tatoeba
-            (publiables)
+            et des paires de Tatoeba (des preuves, jamais publiées)
   label     calcule l'étiquette de chaque équivalent : attesté dans le
             corpus aligné, ou non. Le rédacteur ne la pose jamais.
-  check     vérifie les deux fichiers : forme, exemples Tatoeba recopiés à
-            l'identique, aucun exemple « claude » pris aux sous-titres
+  check     vérifie les deux fichiers : forme, aucun exemple pris à
+            Tatoeba ni aux sous-titres
 
 Le corpus ne tient pas sur le VPS : words, evidence, label et check (sans
 --fast) tournent dans GitHub Actions (.github/workflows/frvi.yml). Le
@@ -463,7 +462,7 @@ def evidence_one(job):
                f"forme partagée avec {', '.join(f'« {o} »' for o in others)}.** "
                + ("La preuve ci-dessous ne garde que les paires où la forme est sans ambiguïté."
                   if own else "La preuve parle surtout de l'autre mot : écrire l'entrée de "
-                  "sa propre connaissance, et ne prendre une paire Tatoeba que si elle "
+                  "sa propre connaissance, et ne se fier à une paire Tatoeba que si elle "
                   "montre bien ce mot."), ""]
     md += ["## Ce que le corpus aligne en face (n-gramme, paires, lift)", ""]
     for g, k, lift in corpus.associated(code, hit_ids):
@@ -472,7 +471,7 @@ def evidence_one(job):
     random.seed(sum(map(ord, word)))
     for i in random.sample(list(hit_ids), min(8, len(hit_ids))):
         md.append(f"- FR: {corpus.fr[i]}\n  VI: {corpus.vi[i]}")
-    md += ["", "## Tatoeba : publiable, à recopier à l'identique avec \"source\": \"tatoeba\"", ""]
+    md += ["", "## Tatoeba : preuve seulement, ne pas recopier", ""]
     if code == "fr":
         forms = corpus.forms.get(word, set()) | {word}
         if warn:
@@ -649,14 +648,12 @@ def cmd_merge(args):
 # --- check -----------------------------------------------------------------------
 
 REQUIRED = {"fr": ("word", "by", "added", "senses"), "vi": ("word", "by", "added", "senses")}
-SOURCES_OK = {"claude", "tatoeba", "huy"}
+# Huy, 2026-12-21 : plus aucun exemple de Tatoeba, tous sont écrits pour ici.
+SOURCES_OK = {"claude", "huy"}
 # Une phrase courte et banale (« J'ai faim. » → « Tôi đói. ») est la traduction
 # que tout le monde écrit. On ne compte comme copie que la paire alignée d'au
 # moins PAIR_WORDS mots, ou une phrase seule d'au moins LONG mots.
 PAIR_WORDS, LONG = 6, 10
-# Une même paire Tatoeba illustre au plus TATOEBA_REUSE sens par fichier : à
-# dix mille vedettes, « Tôi không biết. » finirait partout.
-TATOEBA_REUSE = 3
 HINT = {"fr": "hint", "vi": "sense"}
 # Les étiquettes de registre que l'application sait afficher. Le côté fr-vi
 # n'a pas de région : la région va dans la note.
@@ -692,7 +689,7 @@ def cmd_check(args):
     else:
         targets = [(code, FILES[code]) for code in ("fr", "vi")]
     for code, path in targets:
-        seen, used = set(), Counter()
+        seen = set()
         entries = [json.loads(l) for l in lines(path) if l.strip() and not l.startswith("//")]
         for n, e in enumerate(entries, 1):
             where = f"{path.name}:{e.get('word', n)}"
@@ -726,15 +723,10 @@ def cmd_check(args):
                     pair = (nfc(ex.get("fr", "")).strip(), nfc(ex.get("vi", "")).strip())
                     if src not in SOURCES_OK:
                         errors.append(f"{where}: example source {src!r}")
-                    if src == "tatoeba" and pair not in tato:
-                        errors.append(f"{where}: not in Tatoeba as written: {pair[0]}")
+                    if pair in tato and len(pair[0].split()) >= PAIR_WORDS:
+                        errors.append(f"{where}: example copied from Tatoeba: {pair[0]}")
                     if len(WORD.findall(pair[0])) > MAX_WORDS:
                         errors.append(f"{where}: example over {MAX_WORDS} words: {pair[0]}")
-                    if src == "tatoeba":
-                        used[pair] += 1
-                        if used[pair] == TATOEBA_REUSE + 1:
-                            errors.append(f"{where}: Tatoeba pair used more than "
-                                          f"{TATOEBA_REUSE} times: {pair[0]}")
                     if src == "claude" and subs_pairs is not None and (
                             (pair in subs_pairs and len(pair[0].split()) >= PAIR_WORDS)
                             or pair[0] in long_lines or pair[1] in long_lines):
