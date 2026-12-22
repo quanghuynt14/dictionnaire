@@ -78,6 +78,16 @@ jobs:
         run: |
           make mongo LANG=fr
           make mongo LANG=vi
+          gzip -k build/mongo-fr.ndjson build/mongo-vi.ndjson
+          ls -la build/mongo-*
+      # À charger dans la base du site (seedLexicon.ts --keep-ids, dans reindoo).
+      - uses: actions/upload-artifact@v4
+        if: env.TASK == 'check'
+        with:
+          name: mongo-frvi
+          path: build/mongo-*.ndjson.gz
+          compression-level: 0
+          retention-days: 30
 
       - name: words
         if: env.TASK == 'words'
