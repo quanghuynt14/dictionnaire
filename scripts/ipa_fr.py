@@ -33,7 +33,7 @@ BY_HAND = {
     # Absents de Lexique.
     "petit-enfant": ["pətitɑ̃fɑ̃"], "représaille": ["ʁəpʁezaj"], "dénuer": ["denɥe"],
     "pom-pom-girl": ["pɔmpɔmɡœʁl"], "boumer": ["bume"], "hirondeau": ["iʁɔ̃do"],
-    "tronçonneur": ["tʁɔ̃sɔnœʁ"], "seoir": ["swaʁ"], "dépourvoir": ["depuʁvwaʁ"],
+    "tronçonneur": ["tʁɔ̃sɔnœʁ"], "infécond": ["ɛ̃fekɔ̃"], "seoir": ["swaʁ"], "dépourvoir": ["depuʁvwaʁ"],
     # Faux dans Lexique.
     "peur": ["pœʁ"], "peuple": ["pœpl"], "tandis que": ["tɑ̃dikə"], "afin que": ["afɛ̃kə"],
     "parce que": ["paʁskə"], "probable": ["pʁɔbabl"], "diplômer": ["diplome"],
