@@ -187,6 +187,18 @@ def ranks(code, words):
     return {w: lookup(w) or 0.0 for w in words}
 
 
+def form_ranks(code, sounds):
+    """forme -> sa fréquence à elle, dans l'unité des vedettes. L'app s'en sert
+    pour choisir entre « cet », forme de ce, et « CET », vedette anglaise."""
+    if code == "fr":
+        return {w: sum(float(r["freqfilms2"] or 0) for r in rows) for w, rows in sounds.items()}
+    out = {}
+    for line in open(S.ROOT / "data" / f"frvi-rank-{code}.tsv", encoding="utf-8"):
+        cols = line.rstrip("\n").split("\t")
+        out[cols[1]] = float(cols[3])
+    return out
+
+
 def emit(code):
     rows = [json.loads(l) for l in open(FILES[code], encoding="utf-8") if l.strip()]
     written = [r for r in rows if "senses" in r]
@@ -245,6 +257,7 @@ def emit(code):
     (S.BUILD / f"forms-{code}.json").write_text(
         json.dumps(index, ensure_ascii=False, indent=0), encoding="utf-8")
 
+    of_form = form_ranks(code, sounds)
     out = S.BUILD / f"mongo-{code}.ndjson"
     n_forms = 0
     with open(out, "w", encoding="utf-8") as f:
@@ -260,10 +273,12 @@ def emit(code):
             }, ensure_ascii=False) + "\n")
         for form, targets in index.items():
             n_forms += 1
+            seen = round(of_form.get(form.replace("oe", "œ"), 0), 2)
             f.write(json.dumps({
                 "_collection": "dictionary_forms", "form": form,
                 "sourceLanguage": NAMES[code], "lemmas": [t["lemma"] for t in targets],
                 "analysis": targets[0]["analysis"],
+                **({"rank": seen} if seen else {}),
             }, ensure_ascii=False) + "\n")
 
     print(f"  {S.lang(code)['name']} : {len(written):,} vedettes + {n_forms:,} formes "
