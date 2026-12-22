@@ -36,6 +36,7 @@ on:
       - data/vi-fr.jsonl
       - scripts/frvi.py
       - scripts/emit_frvi.py
+      - scripts/ipa_fr.py
       - .github/workflows/frvi.yml
 
 permissions:

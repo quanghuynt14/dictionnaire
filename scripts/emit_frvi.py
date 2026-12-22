@@ -8,6 +8,7 @@
      build/mongo-LL.ndjson                         ce que lisent l'app iOS et le site
 
 Rien du Wiktionnaire : ni sens, ni exemples, ni API, ni audio, ni lien.
+La prononciation française vient de Lexique (ipa_fr.py).
 Ce script remplace normalize.py et emit_mongo.py pour ces deux langues.
 
 Un `skip` n'est pas une entrée. S'il dit de quel mot il est la forme, la
@@ -22,6 +23,7 @@ import json
 import re
 import sys
 
+import ipa_fr
 import morph_fr
 import morph_vi
 import normalize
@@ -192,6 +194,9 @@ def emit(code):
     heads = {r["word"] for r in written}
     rank = ranks(code, heads)
 
+    sounds = ipa_fr.load() if code == "fr" else None
+    ipa = {r["word"]: ipa_fr.pronunciations(r, sounds) if sounds else [] for r in written}
+
     index = collections.defaultdict(dict)
     morph = {"fr": morph_fr, "vi": morph_vi}[code]
     built, _ = morph.build({h: [] for h in heads})
@@ -225,7 +230,7 @@ def emit(code):
 
     entries = {f"{code}:{r['word']}": {
         "id": f"{code}:{r['word']}", "lang": code, "headword": r["word"],
-        "wiki": None, "wikis": [], "rank": rank[r["word"]], "ipa": [], "audio": None,
+        "wiki": None, "wikis": [], "rank": rank[r["word"]], "ipa": ipa[r["word"]], "audio": None,
         "blocks": blocks_of(code, r),
         "derived": [], "related": [], "synonyms": [], "antonyms": [],
         "forms": sorted(by_lemma[r["word"]], key=str.lower),
@@ -250,6 +255,7 @@ def emit(code):
                 "sourceLanguage": NAMES[code], "targetLanguage": NAMES[OTHER[code]],
                 "translated": translated_of(code, r), "explains": explains_of(code, r),
                 "rank": rank[r["word"]], "by": r["by"],
+                **({"ipa": ipa[r["word"]]} if ipa[r["word"]] else {}),
                 **({"memo": memo} if memo else {}),
             }, ensure_ascii=False) + "\n")
         for form, targets in index.items():
@@ -268,6 +274,9 @@ def emit(code):
         print(f"      {line}")
     if n_memos:
         print(f"    {n_memos:,} notes pour retenir, {len(orphans):,} dont le mot n'a pas d'entrée")
+    mute = [w for w in ipa if not ipa[w]]
+    if sounds and mute:
+        print(f"    sans prononciation : {', '.join(mute)}")
     unranked = sorted(w for w in heads if not rank[w])
     if unranked:
         print(f"    sans fréquence : {', '.join(unranked)}")

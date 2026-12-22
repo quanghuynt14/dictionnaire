@@ -107,6 +107,7 @@ l'a relue. Aucun humain ne les a relues une par une.
 - `data/fr-vi.jsonl`, `data/vi-fr.jsonl` : les entrées ; le format et les
   règles sont dans `data/frvi-brief.md` ;
 - `scripts/frvi.py` : les rangs, les preuves, la fusion et le contrôle ;
+- `scripts/ipa_fr.py` : la prononciation française, tirée de Lexique et corrigée.
 - `scripts/emit_frvi.py` : ce que lisent l'app, le site, Dictionary.app et D1.
 
 | | Pháp–Việt | Việt–Pháp |
@@ -293,7 +294,7 @@ le seul endroit où les deux dictionnaires diffèrent vraiment.
 | | Source | Ce qu'elle donne |
 |---|---|---|
 | fr | [Verbiste](http://sarrazip.com/dev/verbiste.html) | 146 modèles qui **engendrent** le paradigme complet de 7 011 verbes |
-| fr | [Lexique 3.83](http://www.lexique.org) | les pluriels, les féminins, et la fréquence |
+| fr | [Lexique 3.83](http://www.lexique.org) | les pluriels, les féminins, la fréquence et la prononciation |
 | en | exceptions de **WordNet 3.0** | 5 940 irréguliers, à la main |
 | en | **des règles** | pluriels, `-s`, `-ing`, `-ed`, `-er`, `-est` |
 | en | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) | la fréquence |
