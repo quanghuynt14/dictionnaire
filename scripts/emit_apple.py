@@ -135,6 +135,8 @@ def blocks_html(entry, indent="    "):
             p.append(f'{indent}      <span class="gloss">{e(sense["gloss"])}</span>')
             for extra in sense.get("sub", []):
                 p.append(f'{indent}      <span class="sub">{e(extra)}</span>')
+            if sense.get("note"):
+                p.append(f'{indent}      <span class="sub">{e(sense["note"])}</span>')
             if sense.get("examples"):
                 p.append(f'{indent}      <ul class="examples">')
                 for ex in sense["examples"]:
@@ -364,8 +366,9 @@ def main():
         f.write(f'    <div class="about"><div>{len(seen) + len(ambiguous)} mục từ · {n_keys} khoá '
                 f'· {n_edits} sửa tay</div>\n')
         f.write(f'    <div>Dựng lúc {stamp}</div>\n')
-        f.write(f'    <div>kaikki sha256 '
-                f'{e(lock.get(f"kaikki-{code}", {}).get("sha256", "?")[:12])}</div>\n')
+        if not cfg.get("clean"):
+            f.write(f'    <div>kaikki sha256 '
+                    f'{e(lock.get(f"kaikki-{code}", {}).get("sha256", "?")[:12])}</div>\n')
         for credit in cfg["credits"]:
             f.write(f'    <div class="credit">{e(credit)}</div>\n')
         f.write('    </div></div>\n</d:entry>\n')

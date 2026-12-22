@@ -8,6 +8,10 @@ DICT_SRC_PATH       = src/$(LANG).xml
 CSS_PATH            = src/entry.css
 PLIST_PATH          = src/Info-$(LANG).plist
 
+# Pháp–Việt et Việt–Pháp ne sont faits que de nos entrées : emit_frvi.py écrit
+# d'un coup le lexique et le NDJSON, sans normalize.py ni emit_mongo.py.
+CLEAN               = $(filter fr vi,$(LANG))
+
 DDK_DIR             = tools/dictionary-development-kit
 DDK_BIN             = $(DDK_DIR)/bin
 DDK_REPO            = https://github.com/SebastianSzturo/Dictionary-Development-Kit.git
@@ -35,14 +39,14 @@ fetch:
 	python3 scripts/fetch.py
 
 normalize:
-	@python3 scripts/normalize.py --lang $(LANG) $(if $(filter all,$(TOP)),--all,--top $(TOP))
+	@$(if $(CLEAN),python3 scripts/emit_frvi.py --lang $(LANG),python3 scripts/normalize.py --lang $(LANG) $(if $(filter all,$(TOP)),--all,--top $(TOP)))
 
 xml: normalize
 	python3 scripts/emit_apple.py --lang $(LANG)
 
 # L'autre shell : le même lexique, en NDJSON, pour la base de practice.
 mongo: normalize
-	python3 scripts/emit_mongo.py --lang $(LANG)
+	$(if $(CLEAN),,python3 scripts/emit_mongo.py --lang $(LANG))
 
 # -v 10.11 : la disposition moderne du bundle — données sous Contents/Resources,
 # index trie, IDXDictionaryVersion 3. Sans elle, build_dict.sh vise 10.5 par

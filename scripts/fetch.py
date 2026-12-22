@@ -130,8 +130,14 @@ def fetch_han(force):
 
 def fetch_frvi(force):
     """frvi.py : Lexique, et les deux corpus d'OPUS dont on ne garde que les
-    deux fichiers de texte alignés."""
+    deux fichiers de texte alignés. Et Verbiste, pour emit_frvi.py."""
     lock = {}
+    known = json.loads(S.LOCK.read_text())["verbiste"]
+    for key, name, dest in (("verbs", "verbs/verbs-fr.xml", S.VERBS),
+                            ("conjugations", "conjugations/conjugations-fr.xml", S.CONJUGATIONS)):
+        download(S.VERBISTE_URL + name, dest, force)
+        if digest(dest) != known[key]:
+            sys.exit(f"{dest.name} : ce n'est pas le Verbiste de conjugaison")
     S.OPUS.mkdir(parents=True, exist_ok=True)
     download(S.LEXIQUE_URL, S.LEXIQUE, force)
     if digest(S.LEXIQUE) != S.LEXIQUE_SHA256:

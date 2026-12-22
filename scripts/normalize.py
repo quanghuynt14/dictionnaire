@@ -365,6 +365,9 @@ def main():
     argv = sys.argv[1:]
     code = argv[argv.index("--lang") + 1] if "--lang" in argv else "fr"
     cfg = S.lang(code)
+    if cfg.get("clean"):
+        raise SystemExit(f"{cfg['name']} ne vient plus du Wiktionnaire : "
+                         f"python3 scripts/emit_frvi.py --lang {code}")
     top = 3000
     if "--top" in argv:
         top = int(argv[argv.index("--top") + 1])

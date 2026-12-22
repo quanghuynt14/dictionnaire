@@ -35,6 +35,7 @@ on:
       - data/fr-vi.jsonl
       - data/vi-fr.jsonl
       - scripts/frvi.py
+      - scripts/emit_frvi.py
       - .github/workflows/frvi.yml
 
 permissions:
@@ -69,6 +70,13 @@ jobs:
       - name: check
         if: env.TASK == 'check'
         run: python3 scripts/frvi.py check
+
+      # Le NDJSON que lisent l'app iOS et le site.
+      - name: emit
+        if: env.TASK == 'check'
+        run: |
+          make mongo LANG=fr
+          make mongo LANG=vi
 
       - name: words
         if: env.TASK == 'words'

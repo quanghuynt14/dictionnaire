@@ -43,25 +43,13 @@ LANGS = {
         # « Phap-Vi.t.dictionary.zip », et l'URL de téléchargement rend 404.
         "slug": "phap-viet",
         "identifier": "fr.huy.phap-viet",
-        # La section « Tiếng Pháp » du Wiktionnaire vietnamien : des vedettes
-        # françaises glosées en vietnamien, écrites par des humains, déjà en JSON.
-        "kaikki_url": ("https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20Ph%C3%A1p/"
-                       "kaikki.org-dictionary-Ti%E1%BA%BFngPh%C3%A1p.jsonl"),
-        "kaikki": SOURCES / "kaikki-fr.jsonl",
-        # La troisième langue : les sens anglais d'un mot français. Voir
-        # scripts/foreign.py.
-        "third": {"key": "kaikki-fr-en", "gloss": "en", "attach": True,
-                  "host": "en.wiktionary.org", "section": "French",
-                  "url": ("https://kaikki.org/dictionary/French/"
-                          "kaikki.org-dictionary-French.jsonl"),
-                  "path": SOURCES / "kaikki-fr-en.jsonl",
-                  "slim": "foreign"},
+        # Nos seules entrées, rien du Wiktionnaire (emit_frvi.py).
+        "clean": True,
+        "rescue": False,
         "morphology": "morph_fr",
         "credits": [
-            "Wiktionnaire vietnamien (vi.wiktionary.org), extrait par "
-            "wiktextract / kaikki.org — CC BY-SA 4.0",
-            "Wiktionary anglais (en.wiktionary.org), extrait par "
-            "wiktextract / kaikki.org — CC BY-SA 4.0",
+            "Entrées et exemples rédigés par Claude (Anthropic), relus par un "
+            "second Claude",
             "Verbiste, Pierre Sarrazin (sarrazip.com), via verbecc de "
             "Brett Tolbert — GPL v2",
             "Lexique 3.83 (lexique.org), Boris New & Christophe Pallier — CC BY-SA 4.0",
@@ -92,41 +80,19 @@ LANGS = {
             "SUBTLEX-US, Brysbaert & New — usage libre pour la recherche",
         ],
     },
-    # Le sens inverse : des vedettes vietnamiennes, glosées en français.
-    #
-    # Deux Wiktionnaires, et l'ordre compte. Le français d'abord : c'est la
-    # langue du dictionnaire. L'anglais ensuite, tel quel et marqué EN, parce
-    # que le Wiktionnaire anglais connaît deux fois plus de mots vietnamiens
-    # (36 489 contre 15 543, mesuré le 2026-11-20) et parce que ses sens sont
-    # souvent plus actuels — « tham nhũng » y est « to be corrupt », là où le
-    # français dit « Tracassier et cupide ».
-    #
-    # On ne traduit pas l'anglais en français. Ce serait une traduction
-    # automatique, que personne n'a écrite et que personne ne peut corriger
-    # sur un wiki.
+    # Le sens inverse : des vedettes vietnamiennes, traduites en français.
     "vi": {
         "name": "Việt–Pháp",
         "bundle": "Việt-Pháp",
         "slug": "viet-phap",
         "identifier": "fr.huy.viet-phap",
-        "kaikki_sources": [
-            {"key": "kaikki-vi-fr", "gloss": "fr",
-             "host": "fr.wiktionary.org", "section": "Vietnamien",
-             "url": ("https://kaikki.org/frwiktionary/Vietnamien/"
-                     "kaikki.org-dictionary-Vietnamien.jsonl"),
-             "path": SOURCES / "kaikki-vi-fr.jsonl"},
-            VIETNAMESE_EN,
-        ],
-        # rescue.py relit le wikitexte du Wiktionnaire *vietnamien*. Ici les
-        # deux sources sont d'autres éditions : il n'a rien à y faire.
+        "clean": True,
         "rescue": False,
         "morphology": "morph_vi",
         "credits": [
-            "Wiktionnaire français (fr.wiktionary.org), extrait par "
-            "wiktextract / kaikki.org — CC BY-SA 4.0",
-            "Wiktionary anglais (en.wiktionary.org), extrait par "
-            "wiktextract / kaikki.org — CC BY-SA 4.0",
-            "FrequencyWords, Hermit Dave, d'après OpenSubtitles — CC BY-SA 4.0",
+            "Entrées et exemples rédigés par Claude (Anthropic), relus par un "
+            "second Claude",
+            "Fréquences comptées dans OpenSubtitles 2018 (OPUS)",
         ],
     },
     # Des vedettes chinoises (mandarin), glosées en vietnamien.
@@ -236,6 +202,8 @@ OPUS_ZIPS = {
     "OpenSubtitles": "https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2018/moses/fr-vi.txt.zip",
     "Tatoeba": "https://object.pouta.csc.fi/OPUS-Tatoeba/v2023-04-12/moses/fr-vi.txt.zip",
 }
+VERBISTE_URL = ("https://raw.githubusercontent.com/bretttolbert/verbecc/"
+                "8afdd68679b18e2fd58edf5324ca24ca68bfabdb/src/verbecc/data/xml/")
 VERBS = SOURCES / "verbs-fr.xml"
 CONJUGATIONS = SOURCES / "conjugations-fr.xml"
 
@@ -294,16 +262,17 @@ OPENCC_TS_URL = ("https://raw.githubusercontent.com/BYVoid/OpenCC/"
 def kaikki_sources(code):
     """Les dumps kaikki d'une langue, dans l'ordre où leurs sens s'affichent.
 
-    Pháp–Việt et Anh–Việt en ont deux : le Wiktionnaire vietnamien, puis
-    leur troisième langue (`third`, voir foreign.py). Việt–Pháp en a deux. La forme est la même pour tous, et le pipeline ne
-    connaît qu'elle.
+    Anh–Việt en a deux : le Wiktionnaire vietnamien, puis sa troisième
+    langue (`third`, voir foreign.py). Pháp–Việt et Việt–Pháp n'en ont
+    aucun : ils ne sont faits que de nos entrées (emit_frvi.py).
     """
     cfg = lang(code)
+    if cfg.get("clean"):
+        return []
     if "kaikki_sources" in cfg:
         return cfg["kaikki_sources"]
-    section = "Tiếng Pháp" if code == "fr" else "Tiếng Anh"
     base = {"key": f"kaikki-{code}", "gloss": "vi",
-            "host": "vi.wiktionary.org", "section": section,
+            "host": "vi.wiktionary.org", "section": "Tiếng Anh",
             "url": cfg["kaikki_url"], "path": cfg["kaikki"]}
     return [base] + ([cfg["third"]] if "third" in cfg else [])
 

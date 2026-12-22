@@ -97,76 +97,37 @@ autre source le pourrait.
 Ce qui reste : `make sync`, la boucle qui ramène une correction faite sur le
 site jusque dans les bundles.
 
-### Việt–Pháp, le sens inverse
+### Pháp–Việt et Việt–Pháp, nos seules entrées
 
-Un troisième dictionnaire, encore à l'essai : des mots vietnamiens, expliqués
-en français. `make mongo LANG=vi` le construit ; il tient en vingt secondes et
-500 Mo, sans morphologie à engendrer.
+Ces deux dictionnaires ne viennent plus du Wiktionnaire : ni sens, ni
+exemples, ni API, ni audio, ni liens. Claude a écrit chaque entrée à partir de
+preuves (sous-titres alignés d'OPUS, jamais recopiés), puis un second Claude
+l'a relue. Aucun humain ne les a relues une par une.
 
-Il lit deux Wiktionnaires, dans cet ordre :
+- `data/fr-vi.jsonl`, `data/vi-fr.jsonl` : les entrées ; le format et les
+  règles sont dans `data/frvi-brief.md` ;
+- `scripts/frvi.py` : les rangs, les preuves, la fusion et le contrôle ;
+- `scripts/emit_frvi.py` : ce que lisent l'app, le site, Dictionary.app et D1.
 
-1. **le français**, section « Vietnamien » — la langue du dictionnaire ;
-2. **l'anglais**, section « Vietnamese », affiché tel quel et marqué EN. Il
-   connaît deux fois plus de mots vietnamiens, et ses sens sont souvent plus
-   actuels : « tham nhũng » y est « to be corrupt », là où le français dit
-   « Tracassier et cupide ».
-
-L'anglais n'est pas traduit en français. Une traduction automatique ne serait
-écrite par personne, et personne ne pourrait la corriger sur un wiki.
-
-| | Việt–Pháp |
-|---|---|
-| vedettes | 32 717 |
-| — en français seulement | 4 470 |
-| — en anglais seulement | 18 616 |
-| — dans les deux | 9 631 |
-| sens | 61 788 |
-| — avec exemple traduit | **31 %** |
-| clés tapées (sans accents, autre place du ton, renvois) | 28 165 |
-| pages de forme ambiguë | 2 587 |
-
-Ce que le pipeline fait propre à cette langue (`morph_vi.py`) :
-
-- **sans accents** : « an » mène à ăn, án, ấn, ẩn, ân…, les plus fréquents
-  d'abord ;
-- **la place du ton** : « hoà » et « hòa » sont une seule page. 485 mots
-  étaient coupés en deux, un par Wiktionnaire ;
-- **les renvois** : « siễn » mène à « suyễn ». La phrase « alternative form
-  of » n'est pas affichée.
-
-Les sinogrammes ne sont pas repris : ils décrivent l'écriture chinoise, pas
-un mot qu'on lit en quốc ngữ.
-
-#### Les mille entrées reindoo
-
-Pour les 1 000 mots vietnamiens les plus fréquents, une entrée écrite pour
-un francophone passe **avant** les sens du Wiktionnaire. Elle donne des
-équivalents français, un sens par différence à apprendre, des étiquettes
-([familier], [Nord], [clf: con]…), des exemples traduits et une note sur
-l'erreur qu'un francophone fait. Les sens du Wiktionnaire suivent, tels quels.
-
-Ces entrées ne sont pas du Wiktionnaire. Claude Opus les a rédigées à partir
-des deux Wiktionnaires et de vraies phrases (sous-titres, TED, Tatoeba). Un
-second Opus les a ensuite relues. Aucun humain ne les a encore relues.
-
-- `data/reindoo-vi.jsonl` : les entrées, une par ligne ;
-- `scripts/import_reindoo.py` : le fichier vient du `entries.md` de l'étude ;
-- `emit_mongo.py` les place en tête, avec `"source": "reindoo"` et la note
-  dans `note`. Leur ligne courte (`translated`) remplace celle du
-  Wiktionnaire.
-
-Sur 4 922 exemples, 2 450 sont de vraies phrases, reprises ou raccourcies. Leur
-source, dans le corpus aligné français–vietnamien d'[OPUS](https://opus.nlpl.eu) :
-
-| Source | Exemples | Licence |
+| | Pháp–Việt | Việt–Pháp |
 |---|---|---|
-| [OpenSubtitles](https://www.opensubtitles.org), via OPUS (Lison et Tiedemann, 2016) | 1 408 | sous-titres d'utilisateurs ; OPUS les redistribue sans licence propre |
-| [TED](https://www.ted.com) : NeuLab-TedTalks et TED2020 | 1 038 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
-| [Tatoeba](https://tatoeba.org) | 4 | [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) |
+| vedettes | 9 713 | 9 362 |
+| clés qui mènent à une vedette | 87 007 | 7 624 |
 
-Les autres exemples sont écrits pour l'entrée. Aucun ne vient de QED : sa
-licence le réserve à la recherche. `drop_qed.py`, dans l'étude, les retire
-avant l'import.
+`make mongo LANG=fr` (ou `LANG=vi`) lance `emit_frvi.py`, pas `normalize.py`.
+
+Une ligne `skip` n'est pas une entrée. Quand elle dit de quel mot elle est la
+forme, la graphie, l'abréviation ou la faute de frappe, elle devient une clé
+qui y mène : « cet » → ce, « hi vọng » → hy vọng, « hiều » → hiểu et nhiều.
+Les autres (noms propres, éléments de composés) ne donnent rien.
+
+Ce que `morph_vi.py` ajoute aux vedettes vietnamiennes :
+
+- **sans accents** : « an » mène à ăn, án, ấn, ẩn, les plus fréquents d'abord ;
+- **la place du ton** : « hoà » mène à « hòa ».
+
+`data/reindoo-vi.jsonl` et `data/edits-fr.jsonl`, d'avant ce passage, ne sont
+plus lus.
 
 ### Trung–Việt, pour le chinois
 
@@ -314,13 +275,13 @@ viennent jamais du même endroit.
 
 | | Source | Licence |
 |---|---|---|
-| fr | [Wiktionnaire vietnamien](https://vi.wiktionary.org), section « Tiếng Pháp », extrait par [kaikki.org](https://kaikki.org/viwiktionary/) | CC BY-SA 4.0 |
-| en | idem, section « Tiếng Anh » | CC BY-SA 4.0 |
+| fr, vi | nos entrées, écrites par Claude (`data/fr-vi.jsonl`, `data/vi-fr.jsonl`) | — |
+| en | [Wiktionnaire vietnamien](https://vi.wiktionary.org), section « Tiếng Anh », extrait par [kaikki.org](https://kaikki.org/viwiktionary/) | CC BY-SA 4.0 |
 | zh | idem, sections « Tiếng Quan Thoại » et « Tiếng Trung Quốc » ; puis le [Wiktionary anglais](https://en.wiktionary.org), section « Chinese » (et « Vietnamese » pour les lectures Hán Việt) | CC BY-SA 4.0 |
 | zh | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (OpenSubtitles, zh_cn) pour le rang | CC BY-SA 4.0 |
 | zh | [OpenCC](https://github.com/BYVoid/OpenCC), table traditionnel → simplifié | Apache 2.0 |
 
-Des vedettes françaises et anglaises **glosées en vietnamien**, écrites par des
+Pour l'anglais, des vedettes **glosées en vietnamien**, écrites par des
 humains, déjà en JSON. C'est tout l'intérêt de cette édition-là du Wiktionnaire.
 
 ### La morphologie
