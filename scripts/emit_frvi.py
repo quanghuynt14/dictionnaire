@@ -55,6 +55,10 @@ SEE = re.compile(r"\bvoir ([^,;()]+)$")
 # Les raisons dont la syntaxe ne donne pas le mot visé.
 BY_HAND = {"vi": {"cái cốc": ["cốc"], "thích hợp nhất": ["thích hợp"]}, "fr": {}}
 
+# Une forme rare qui s'écrit comme un mot courant sans son accent : on tape
+# « voila » pour voilà, pas pour le passé simple de voiler.
+TYPED_BARE = {"fr": {"voila": "voilà"}, "vi": {}}
+
 
 def leading_heads(text, heads):
     """Les vedettes en tête de `text` : « voir, vivre », « « hiểu » ou « nhiều » »."""
@@ -218,6 +222,9 @@ def emit(code):
             index[form].setdefault(lemma, analysis)
             if analysis == "forme pronominale":
                 pronominal[lemma] = form
+
+    for form, target in TYPED_BARE[code].items():
+        index[form].setdefault(target, "không dấu")
 
     n_redirects, silent, unresolved = 0, 0, []
     for word, reason in skips.items():
