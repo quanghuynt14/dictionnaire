@@ -6,7 +6,10 @@ Celui-ci porte sur le bundle : la forme se retrouve-t-elle vraiment, et la page
 contient-elle ce qu'on a voulu y mettre ? Entre les deux il y a le compilateur
 d'Apple et un index trie que personne ne relit à l'œil.
 
-Usage :  python3 scripts/verify_lookup.py [forme…]
+Usage :  python3 scripts/verify_lookup.py [--lang LL] [--sans-coche] [forme…]
+
+`--sans-coche` : ne pas exiger que le dictionnaire soit coché dans les
+réglages. Une machine de build n'a personne pour cocher la case.
 """
 
 import collections
@@ -42,6 +45,8 @@ PROBES = {
     "en": ["went", "children", "feet", "mice", "was", "ran", "better",
            "stopped", "carried", "going", "left", "saw", "book", "run",
            "good", "lying"],
+    "vi": ["ăn", "an", "tham nhũng", "tham nhung", "hoà", "hòa", "khoẻ",
+           "nợ", "biết", "gởi"],
 }
 
 cf = ctypes.CDLL(ctypes.util.find_library("CoreFoundation"))
@@ -129,7 +134,7 @@ def main():
     argv = sys.argv[1:]
     code = argv[argv.index("--lang") + 1] if "--lang" in argv else "fr"
     rest = [a for i, a in enumerate(argv)
-            if a != "--lang" and (i == 0 or argv[i - 1] != "--lang")]
+            if a not in ("--lang", "--sans-coche") and (i == 0 or argv[i - 1] != "--lang")]
     cfg = S.lang(code)
 
     bundle = pathlib.Path.home() / "Library/Dictionaries" / \
@@ -162,7 +167,7 @@ def main():
     problems = []
     print(f"  {pystr(cs.DCSDictionaryGetName(dictionary))}  [{identifier}]")
 
-    if identifier not in active_identifiers():
+    if "--sans-coche" not in argv and identifier not in active_identifiers():
         problems.append("le dictionnaire est installé mais pas coché : "
                         "Dictionary.app > Réglages, puis cochez-le")
 

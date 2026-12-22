@@ -1,0 +1,69 @@
+# Les bundles de Dictionary.app, fabriqués sur un Mac de GitHub.
+#
+# Le compilateur d'Apple (le DDK) est en x86_64 : il lui faut Rosetta. Le job
+# installe chaque dictionnaire sur la machine de build, puis l'interroge par
+# l'API dont se sert Dictionary.app (verify_lookup.py) : c'est la seule preuve
+# que le bundle répond. Rien n'est publié : les archives sortent en artefact,
+# et `make release` reste un geste à part.
+name: mac
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [mac-build]
+
+permissions:
+  contents: read
+
+jobs:
+  bundles:
+    runs-on: macos-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rosetta
+        run: |
+          sw_vers
+          arch -x86_64 /usr/bin/true 2>/dev/null || softwareupdate --install-rosetta --agree-to-license
+      - name: Lexique et Verbiste
+        # fetch.py les prend dans le dépôt voisin `conjugaison`.
+        run: |
+          set -euo pipefail
+          dir=../conjugaison/data/sources
+          mkdir -p "$dir"
+          curl -fsSL -o "$dir/Lexique383.tsv" http://www.lexique.org/databases/Lexique383/Lexique383.tsv
+          base=https://raw.githubusercontent.com/bretttolbert/verbecc/8afdd68679b18e2fd58edf5324ca24ca68bfabdb/src/verbecc/data/xml
+          curl -fsSL -o "$dir/verbs-fr.xml" "$base/verbs/verbs-fr.xml"
+          curl -fsSL -o "$dir/conjugations-fr.xml" "$base/conjugations/conjugations-fr.xml"
+      - name: Sources
+        run: python3 scripts/fetch.py
+      - name: Bundles
+        run: |
+          set -euo pipefail
+          for l in fr vi en; do
+            echo "::group::$l"
+            make install LANG=$l
+            make check LANG=$l
+            echo "::endgroup::"
+          done
+          ls -la ~/Library/Dictionaries
+      - name: Le bundle répond
+        run: |
+          status=0
+          for l in fr vi en; do
+            python3 scripts/verify_lookup.py --lang $l --sans-coche || status=1
+          done
+          exit $status
+      - name: Archives
+        if: always()
+        run: make dist
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mac-dictionaries
+          path: dist
+          compression-level: 0
+          retention-days: 5

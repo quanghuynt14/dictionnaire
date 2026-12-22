@@ -1,5 +1,5 @@
-# Deux dictionnaires, un seul code. `make install` bâtit le français,
-# `make install LANG=en` l'anglais, `make both` les deux.
+# Trois dictionnaires, un seul code. `make install` bâtit Pháp–Việt,
+# `LANG=en` Anh–Việt, `LANG=vi` Việt–Pháp, et `make both` les trois.
 LANG               ?= fr
 TOP                ?= all
 
@@ -28,6 +28,7 @@ all: install
 both:
 	@$(MAKE) --no-print-directory install LANG=fr
 	@$(MAKE) --no-print-directory install LANG=en
+	@$(MAKE) --no-print-directory install LANG=vi
 
 # Les outils de compilation d'Apple sont x86_64 : sur Apple Silicon il faut
 #   softwareupdate --install-rosetta --agree-to-license
@@ -138,7 +139,7 @@ DIST = dist
 
 dist:
 	@mkdir -p $(DIST)
-	@for lang in fr en; do \
+	@for lang in fr en vi; do \
 		name=$$(python3 -c "import sys;sys.path.insert(0,'scripts');import sources;print(sources.lang('$$lang')['bundle'])"); \
 		slug=$$(python3 -c "import sys;sys.path.insert(0,'scripts');import sources;print(sources.lang('$$lang')['slug'])"); \
 		src="$(DESTINATION_FOLDER)/$$name.dictionary"; \
@@ -167,7 +168,7 @@ release: dist
 	@v=$$(date +%Y.%m.%d); \
 	notes=$$(mktemp); \
 	{ \
-		echo "Pháp–Việt et Anh–Việt pour Dictionary.app."; \
+		echo "Pháp–Việt, Anh–Việt et Việt–Pháp pour Dictionary.app."; \
 		echo; \
 		echo "## Installer"; \
 		echo; \
@@ -175,7 +176,7 @@ release: dist
 		echo "curl -fsSL https://raw.githubusercontent.com/quanghuynt14/dictionnaire/HEAD/scripts/install.sh | sh"; \
 		echo '```'; \
 		echo; \
-		echo "Puis cochez « Pháp–Việt » et « Anh–Việt » dans Dictionnaire.app > Réglages."; \
+		echo "Puis cochez « Pháp–Việt », « Anh–Việt » et « Việt–Pháp » dans Dictionnaire.app > Réglages."; \
 	} > "$$notes"; \
 	if gh release view "v$$v" >/dev/null 2>&1; then \
 		gh release upload "v$$v" $(DIST)/*.zip $(DIST)/install.sh --clobber; \
