@@ -718,6 +718,15 @@ def cmd_check(args):
                         errors.append(f"{where}: unknown register {r!r}")
                 if not equivalents(code, s) and not s.get("note"):
                     errors.append(f"{where}: no equivalent and no note to say why")
+                en = s.get("en")
+                if en is not None and (
+                        not isinstance(en, list) or not 1 <= len(en) <= 3
+                        or any(not isinstance(w, str) or not w.strip() or w != w.strip() for w in en)
+                        or len(set(en)) != len(en)):
+                    errors.append(f"{where}: sense {i}: `en` is one to three different English equivalents")
+                for w in en or []:
+                    if isinstance(w, str) and (set("(),;/") & set(w) or len(w.split()) > 7):
+                        errors.append(f"{where}: `en` is an equivalent, not an explanation: {w}")
                 for ex in s.get("examples", []):
                     src = ex.get("source")
                     pair = (nfc(ex.get("fr", "")).strip(), nfc(ex.get("vi", "")).strip())

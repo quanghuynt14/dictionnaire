@@ -32,6 +32,7 @@ import re
 import sys
 import urllib.parse
 
+import ipa_en
 import sources as S
 
 
@@ -447,6 +448,9 @@ def main():
             entries[entry["id"]] = entry
 
     n_edits = apply_edits(entries, code)
+    if code == "en":
+        new, kept, none = ipa_en.apply(entries)
+        print(f"    prononciation : {new:,} du CMUdict, {kept:,} du Wiktionnaire, {none:,} sans")
     n_stubs = add_own_stubs(entries, code, freq) if cfg.get("own_only") else 0
     n_memos, memo_orphans = apply_memos(entries, code)
 

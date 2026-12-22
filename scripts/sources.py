@@ -77,6 +77,7 @@ LANGS = {
             "Wiktionnaire français (fr.wiktionary.org), extrait par "
             "wiktextract / kaikki.org — CC BY-SA 4.0",
             "WordNet 3.0, Princeton University — licence WordNet",
+            "CMUdict, Carnegie Mellon University — licence BSD",
             "SUBTLEX-US, Brysbaert & New — usage libre pour la recherche",
         ],
     },
@@ -221,6 +222,12 @@ WORDNET_URL = ("https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/"
 SUBTLEX = SOURCES / "subtlex-us.txt"
 SUBTLEX_URL = ("https://raw.githubusercontent.com/hermitdave/FrequencyWords/"
                "master/content/2018/en/en_full.txt")
+
+# Le CMUdict : la prononciation américaine de 126 000 mots (ipa_en.py).
+# Épinglé : une version qui bouge changerait la phonétique sans qu'on le voie.
+CMUDICT = SOURCES / "cmudict.dict"
+CMUDICT_URL = ("https://raw.githubusercontent.com/cmusphinx/cmudict/"
+               "74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict")
 
 
 # --- vietnamien ---------------------------------------------------------------

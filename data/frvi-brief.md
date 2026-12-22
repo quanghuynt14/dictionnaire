@@ -78,6 +78,15 @@ français.
 - `register` (facultatif) : `["familier"]`, `["vulgaire"]`, `["soutenu"]`,
   `["vieilli"]`, `["Nord"]`, `["Sud"]`, `["Centre"]` (`mô`, `răng`, `ri`, `chi`…), `["technique"]`.
 
+### L'anglais — `en`, sur chaque sens
+
+Le lecteur apprend souvent les trois langues : chaque sens porte aussi son
+équivalent anglais, `"en": ["help", "assist"]`, du plus courant au plus rare,
+un à trois. Il traduit **ce sens-là**, pas le mot en général : `avocat` donne
+`lawyer` puis, plus bas, `avocado`. De l'anglais d'aujourd'hui, un verbe sans
+`to`, un nom sans article, sans explication ni parenthèse. Un mot de grammaire
+sans équivalent n'a pas de `en`.
+
 ## Les règles
 
 1. **Les sens dans l'ordre de l'usage d'aujourd'hui.** Pas d'ordre historique.

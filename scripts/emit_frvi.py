@@ -148,6 +148,8 @@ def explains_of(code, entry):
                                  for x in examples_of(code, sense)],
             "source": "reindoo",
             **({"note": note} if note else {}),
+            # Le même sens en anglais : l'app le montre à qui coche l'anglais.
+            **({"en": ", ".join(sense["en"])} if sense.get("en") else {}),
             "by": entry["by"],
         })
     return out
@@ -168,7 +170,8 @@ def blocks_of(code, entry):
         labels = "".join(f"[{r}] " for r in sense.get("register") or [])
         blocks[-1]["senses"].append({"gloss": labels + gloss, "sub": [], "tags": [],
                                      "examples": examples_of(code, sense),
-                                     **({"note": note} if note else {})})
+                                     **({"note": note} if note else {}),
+                                     **({"en": ", ".join(sense["en"])} if sense.get("en") else {})})
     return blocks
 
 
@@ -256,6 +259,8 @@ def emit(code):
         **({"pronominal": pronominal[r["word"]]} if r["word"] in pronominal else {}),
     } for r in written}
     n_memos, orphans = normalize.apply_memos(entries, code)
+    n_senses = sum(len(r["senses"]) for r in written)
+    n_en = sum(bool(s.get("en")) for r in written for s in r["senses"])
 
     S.BUILD.mkdir(parents=True, exist_ok=True)
     with open(S.BUILD / f"lexicon-{code}.jsonl", "w", encoding="utf-8") as f:
@@ -294,6 +299,7 @@ def emit(code):
           f"{len(unresolved):,} dont le mot visé n'a pas d'entrée")
     for line in unresolved:
         print(f"      {line}")
+    print(f"    {n_en:,} sens sur {n_senses:,} ont leur anglais")
     if n_memos:
         print(f"    {n_memos:,} notes pour retenir, {len(orphans):,} dont le mot n'a pas d'entrée")
     mute = [w for w in ipa if not ipa[w]]

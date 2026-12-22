@@ -251,6 +251,8 @@ def main():
     lock["wordnet"] = {n: digest(S.WORDNET_EXC / f"{n}.exc")
                        for n in ("noun", "verb", "adj", "adv")}
     lock["frequence-en"] = {"url": S.SUBTLEX_URL, "sha256": digest(S.SUBTLEX)}
+    download(S.CMUDICT_URL, S.CMUDICT, force)
+    lock["cmudict"] = {"url": S.CMUDICT_URL, "sha256": digest(S.CMUDICT)}
 
     # Vietnamien : la fréquence des syllabes.
     download(S.FREQ_VI_URL, S.FREQ_VI, force)
