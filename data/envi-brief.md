@@ -135,6 +135,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     courantes, elle a une entrée.
 32. **« X gives her an edge »** ne se calque pas (« X cho cô ấy lợi thế ») : on dit
     « Nhờ X, cô ấy có lợi thế ».
+33. **« X của anh ấy là + tính từ »** est presque toujours un calque (« Ý định của anh
+    ấy là tốt ») : on dit « Anh ấy có ý tốt ». Janvier est « tháng Một », pas
+    « tháng Giêng », qui est du calendrier lunaire.
 
 ## La relecture
 
