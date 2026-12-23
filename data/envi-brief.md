@@ -172,6 +172,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 46. **Lire l'équivalent seul, comme un Vietnamien d'aujourd'hui** : a-t-il un autre sens
     plus courant ? « thuê bao » est un abonnement de téléphone, pas un avion affrété ;
     « cái kéo » est une paire de ciseaux.
+47. **Avant de renvoyer une forme en -ing ou -ed**, se demander si c'est aussi un adjectif
+    courant (`grieving`, `crippled`) ou un nom courant (`vomiting`) : alors, une entrée.
 
 ## La relecture
 
