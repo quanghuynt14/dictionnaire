@@ -167,6 +167,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 43. **Les règles 24, 35 et 39 valent aussi pour la case française** : même force, même
     objet (`wail` n'est pas « gémir »).
 44. **Les planètes** s'écrivent « Sao Hỏa », « Sao Kim », « Trái Đất » : deux majuscules.
+45. **La note et l'équivalent disent la même chose** : si la note distingue X de Y
+    (`mist` et `fog`), l'équivalent de X ne peut pas être le mot de Y (« sương mù »).
 
 ## La relecture
 
