@@ -156,6 +156,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     La forme nominale seule, pas les deux : « sự vô tội », sans « vô tội » devant.
 39. **Le verbe vietnamien prend-il le même objet ?** `avenge` quelqu'un est « trả thù
     cho » : « trả thù » seul viserait l'ennemi. On vérifie avec l'exemple.
+40. **Le mot d'aujourd'hui avant le vieil emprunt français** : « đàn violin » avant
+    « vĩ cầm », « container » avant « công-ten-nơ », « quần short » avant « quần soóc ».
 
 ## La relecture
 
