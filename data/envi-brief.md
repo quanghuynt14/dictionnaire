@@ -138,6 +138,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 33. **« X của anh ấy là + tính từ »** est presque toujours un calque (« Ý định của anh
     ấy là tốt ») : on dit « Anh ấy có ý tốt ». Janvier est « tháng Một », pas
     « tháng Giêng », qui est du calendrier lunaire.
+34. **Le mot juste de la scène** : on « chia bài », on ne « đưa » pas les cartes. Si
+    l'équivalent courant ne va pas dans la scène, on change de scène ou on ajoute
+    l'équivalent qui va.
 
 ## La relecture
 
