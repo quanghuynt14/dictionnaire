@@ -123,6 +123,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 28. **Un équivalent ne vaut pas que dans une seule expression** : « ngoại ngữ » n'est
     pas `language`, « hôm sau » n'est pas `following`. Et une note vaut pour toute
     l'entrée : elle ne contredit pas un autre sens.
+29. **La note se place sous le sens dont elle parle.** Un équivalent vient du mot,
+    pas du contexte de l'exemple (`perfectly` n'est pas « rất vừa »).
 
 ## La relecture
 
