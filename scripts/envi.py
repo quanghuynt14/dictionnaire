@@ -79,6 +79,11 @@ def lire(path):
             for x in s["examples"]:
                 if x["en"] in seen: bad.append(f"{name} {e['word']}: phrase déjà prise par {seen[x['en']]}")
                 seen[x["en"]] = e["word"]
+    known = {l.split("\t")[0].strip().lower() for f in (D / "in").glob("*.txt") for l in open(f, encoding="utf-8")}
+    for e in entries:
+        m = re.search(r"dạng của (.+)$|cách viết khác của (.+)$", e.get("skip", ""))
+        if known and m and (m[1] or m[2]).strip().lower() not in known:
+            bad.append(f"{pathlib.Path(path).name} {e['word']}: le renvoi mène à {m[1] or m[2]}, qui n'est dans aucune liste : écrire une entrée")
     src = D / "in" / pathlib.Path(path).name
     if src.exists():
         want = [l.split("\t")[0].strip() for l in open(src, encoding="utf-8")]
