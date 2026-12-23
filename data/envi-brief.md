@@ -98,6 +98,17 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 19. **Pronoms et réponses** : ne pas calquer « it », « them », « for » (« thử chúng
     đi », « Bạn muốn gì cho sinh nhật? ») : le vietnamien les omet ou redit le nom.
     « có … không? » se répond « có », « … chưa? » se répond « rồi ».
+20. **« never » au passé** se rend par « chưa từng », « mãi không », pas « không
+    bao giờ ». Un adjectif composé prend son trait d'union (`ten-dollar bill`).
+    Un sens de nom n'a pas un adjectif nu pour équivalent.
+21. **Registre et équivalent vont ensemble**, en vietnamien comme en français : pas
+    de mot neutre sous `[thông tục]`. Les mots les plus crus (`địt`, `đụ`, `lồn`)
+    ne servent que dans l'entrée du mot anglais qui les veut dire, jamais comme
+    simple renforcement (`fucking` : « vãi », pas « vãi lồn »).
+22. **L'expression qui est l'emploi principal passe en premier** (`at least` pour
+    `least`). Une expression surtout négative se donne au négatif (`not give a damn`).
+23. **L'exemple montre la nature et la construction du sens** (`around` adverbe
+    n'a pas un exemple où il est préposition).
 
 ## La relecture
 
