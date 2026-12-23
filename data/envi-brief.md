@@ -143,6 +143,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     l'équivalent qui va.
 35. **Deux équivalents sûrs valent mieux que trois.** Le dernier de la liste est
     souvent celui qui est faux ou qui remplit : on l'enlève au moindre doute.
+36. **Le registre va entre crochets**, jamais dans la précision, et ne s'oublie pas
+    sur les expressions (`no sweat`). Un verbe à particule est un `Cụm từ`.
 
 ## La relecture
 
