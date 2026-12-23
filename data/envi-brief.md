@@ -100,7 +100,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     « có … không? » se répond « có », « … chưa? » se répond « rồi ».
 20. **« never » au passé** se rend par « chưa từng », « mãi không », pas « không
     bao giờ ». Un adjectif composé prend son trait d'union (`ten-dollar bill`).
-    Un sens de nom n'a pas un adjectif nu pour équivalent.
+    Un sens de nom n'a pas un adjectif ou un verbe nu pour équivalent, sauf quand le
+    vietnamien ne dit pas autrement (« chảy máu »).
 21. **Registre et équivalent vont ensemble**, en vietnamien comme en français : pas
     de mot neutre sous `[thông tục]`. Les mots les plus crus (`địt`, `đụ`, `lồn`)
     ne servent que dans l'entrée du mot anglais qui les veut dire, jamais comme
