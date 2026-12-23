@@ -194,7 +194,9 @@ def ranks(code, words):
             freq[cols[1]] = float(cols[4])
         seen = morph_en.frequency()
         rarest = lambda w: min(seen.get(p, 0) for p in re.split(r"[ -]", w))
-        return {w: freq.get(w.lower()) or rarest(w.lower()) or 1.0 for w in words}
+        # Le corpus coupe « don't » en deux : une contraction vaut son début.
+        whole = lambda w: seen.get(w.split("'")[0], 0) / 4 if "'" in w[1:] else 0
+        return {w: freq.get(w.lower()) or whole(w.lower()) or rarest(w.lower()) or 1.0 for w in words}
     for line in open(S.ROOT / "data" / f"frvi-rank-{code}.tsv", encoding="utf-8"):
         cols = line.rstrip("\n").split("\t")
         freq[cols[1]] = float(cols[3])

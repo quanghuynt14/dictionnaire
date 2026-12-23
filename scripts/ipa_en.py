@@ -42,6 +42,45 @@ BY_HAND = {
     "record": ["ˈrɛkɚd", "rəˈkɔrd"], "live": ["lɪv", "laɪv"], "to": ["tu", "tə"],
 }
 
+# Les mots que le CMUdict n'a pas, écrits à la main, dans sa notation.
+MISSING = {
+    "aah": "ɑ", "indistinctly": "ˌɪndɪˈstɪŋktli", "ahem": "əˈhɛm", "ew": "iu", "lakh": "læk", "shush": "ʃʌʃ",
+    "raja": "ˈrɑdʒə", "whinny": "ˈwɪni", "fa": "fɑ", "crore": "krɔr", "yakuza": "jəˈkuzə", "dork": "dɔrk",
+    "turd": "tɝd", "tsk": "tɪsk", "milord": "mɪˈlɔrd", "vocalizing": "ˈvoʊkəˌlaɪzɪŋ", "fatso": "ˈfætsoʊ",
+    "bleat": "blit", "mammy": "ˈmæmi", "frat": "fræt", "ladyship": "ˈleɪdiˌʃɪp", "wraith": "reɪθ",
+    "vitals": "ˈvaɪtəlz", "shite": "ʃaɪt", "retch": "rɛtʃ", "signora": "sinˈjɔrə", "geezer": "ˈɡizɚ",
+    "gramps": "ɡræmps", "jag": "dʒæɡ", "sahib": "ˈsɑˌib", "skank": "skæŋk", "lychee": "ˈlitʃi",
+    "durian": "ˈdʊriən", "lemongrass": "ˈlɛmənˌɡræs", "smoothie": "ˈsmuði", "jackfruit": "ˈdʒækˌfrut",
+    "pomelo": "ˈpɑməˌloʊ", "rambutan": "ræmˈbutən", "starfruit": "ˈstɑrˌfrut", "tamarind": "ˈtæmɚɪnd",
+    "ramen": "ˈrɑmən", "clothesline": "ˈkloʊzˌlaɪn", "dustpan": "ˈdʌstˌpæn", "flatmate": "ˈflætˌmeɪt",
+    "captcha": "ˈkæptʃə", "crowdfunding": "ˈkraʊdˌfʌndɪŋ", "smartwatch": "ˈsmɑrtˌwɑtʃ", "earbuds": "ˈɪrˌbʌdz",
+    "ebook": "ˈiˌbʊk", "audiobook": "ˈɔdioʊˌbʊk", "esports": "ˈiˌspɔrts", "covid": "ˈkoʊvɪd",
+    "preposition": "ˌprɛpəˈzɪʃən", "antonym": "ˈæntəˌnɪm", "semicolon": "ˈsɛmiˌkoʊlən",
+    "loanword": "ˈloʊnˌwɝd", "postgraduate": "ˌpoʊstˈɡrædʒuət", "payslip": "ˈpeɪˌslɪp",
+    "onboarding": "ˈɑnˌbɔrdɪŋ", "mindfulness": "ˈmaɪndfəlnəs", "clingy": "ˈklɪŋi", "overthink": "ˌoʊvɚˈθɪŋk",
+    "overthinking": "ˌoʊvɚˈθɪŋkɪŋ", "heatwave": "ˈhitˌweɪv", "skincare": "ˈskɪnˌkɛr", "toothache": "ˈtuθˌeɪk",
+    "stomachache": "ˈstʌməkˌeɪk", "earache": "ˈɪrˌeɪk", "stepbrother": "ˈstɛpˌbrʌðɚ",
+    "godparent": "ˈɡɑdˌpɛrənt", "hoodie": "ˈhʊdi", "beanie": "ˈbini", "dragonfly": "ˈdræɡənˌflaɪ",
+    "seahorse": "ˈsiˌhɔrs", "whatcha": "ˈwʌtʃə", "sorta": "ˈsɔrtə", "coulda": "ˈkʊdə", "shoulda": "ˈʃʊdə",
+    "woulda": "ˈwʊdə", "imma": "ˈaɪmə", "tryna": "ˈtraɪnə", "cuz": "kʌz", "wi-fi": "ˈwaɪˌfaɪ",
+    "emoji": "ɪˈmoʊdʒi", "influencer": "ˈɪnfluənsɚ", "chatbot": "ˈtʃætˌbɑt",
+    "cybersecurity": "ˌsaɪbɚsəˈkjʊrəti", "cryptocurrency": "ˈkrɪptoʊˌkɝənsi", "powerpoint": "ˈpaʊɚˌpɔɪnt",
+    "livestream": "ˈlaɪvˌstrim", "vlog": "vlɑɡ", "unfollow": "ˌʌnˈfɑloʊ", "unfriend": "ˌʌnˈfrɛnd",
+    "touchscreen": "ˈtʌtʃˌskrin", "webcam": "ˈwɛbˌkæm",
+}
+# Les sigles et les mots à majuscules, tels qu'on les dit.
+SPELLED = {
+    "I": "aɪ", "OK": "ˌoʊˈkeɪ", "Wi-Fi": "ˈwaɪˌfaɪ", "PowerPoint": "ˈpaʊɚˌpɔɪnt", "NASA": "ˈnæsə",
+    "AIDS": "eɪdz", "LAN": "læn", "Mr": "ˈmɪstɚ", "Ms": "mɪz", "TV": "ˌtiˈvi", "LA": "ˌɛlˈeɪ",
+    "SAT": "ˌɛsˌeɪˈti", "LED": "ˌɛlˌiˈdi", "DNA": "ˌdiˌɛnˈeɪ", "ID": "ˌaɪˈdi", "FBI": "ˌɛfˌbiˈaɪ",
+    "CIA": "ˌsiˌaɪˈeɪ", "UK": "ˌjuˈkeɪ", "USA": "ˌjuˌɛsˈeɪ", "UN": "ˌjuˈɛn", "EU": "ˌiˈju", "AI": "ˌeɪˈaɪ",
+    "CEO": "ˌsiˌiˈoʊ", "CD": "ˌsiˈdi", "DVD": "ˌdiˌviˈdi", "VIP": "ˌviˌaɪˈpi", "GPS": "ˌdʒiˌpiˈɛs",
+    "PC": "ˌpiˈsi", "IQ": "ˌaɪˈkju", "PhD": "ˌpiˌeɪtʃˈdi", "UFO": "ˌjuˌɛfˈoʊ", "ATM": "ˌeɪˌtiˈɛm",
+    "HIV": "ˌeɪtʃˌaɪˈvi", "DJ": "ˈdiˌdʒeɪ", "VR": "ˌviˈɑr", "3D": "ˌθriˈdi", "USB": "ˌjuˌɛsˈbi",
+    "ICU": "ˌaɪˌsiˈju", "SUV": "ˌɛsˌjuˈvi", "AC": "ˌeɪˈsi", "MRI": "ˌɛmˌɑrˈaɪ", "IP": "ˌaɪˈpi",
+    "KO": "ˌkeɪˈoʊ", "PR": "ˌpiˈɑr", "HQ": "ˌeɪtʃˈkju", "ISIS": "ˈaɪsɪs",
+}
+
 
 def starts(cluster):
     return len(cluster) == 0 or (len(cluster) == 1 and cluster != ("NG",)) or cluster in ONSETS
@@ -82,6 +121,8 @@ def load():
             # « goin' » n'est pas une seconde prononciation de « going ».
             if ipa not in known and not (ipa.endswith("ɪn") and known and known[0].endswith("ɪŋ")):
                 known.append(ipa)
+    for word, given in MISSING.items():
+        sounds.setdefault(word, [given])
     for word, given in BY_HAND.items():
         sounds[word] = list(given)
     return dict(sounds)
@@ -91,6 +132,8 @@ def pronounce(word, sounds):
     """Un mot, ou un composé dont chaque morceau est connu (« ice cream »).
     Un sigle ou un nom propre ne se lit pas comme le mot commun : « US » n'est
     pas « us »."""
+    if word in SPELLED:
+        return [f"/{SPELLED[word]}/"]
     if word != word.lower():
         capital = word[:1].isupper() and word[1:] == word[1:].lower() and len(word) > 2
         if not capital:
