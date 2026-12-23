@@ -150,7 +150,7 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 37. **Argot dont l'équivalent familier trompe tout seul** (`weed` : « cỏ ») : le mot
     clair d'abord, le mot familier ensuite (« cần sa, cỏ »). La règle 17 l'emporte
     alors sur la 21.
-38. **Un nom d'action garde « việc », « sự » ou « buổi »** (`storage` : « việc lưu trữ »,
+38. **Un nom d'action ou d'état garde « việc », « sự » ou « buổi »** (`storage` : « việc lưu trữ »,
     pas « lưu trữ »). Une note « Khác tiếng Pháp X » ne contredit pas la case
     française : si elle donne X, la note est à revoir.
 
