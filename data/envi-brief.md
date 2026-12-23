@@ -115,6 +115,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     peut être un sens, avec ses majuscules dans la précision.
 25. **Les couleurs se précisent** : `green` est « xanh lá », `blue` « xanh dương »,
     jamais « xanh » tout seul, sauf quand la chose le dit (« trời xanh »).
+26. **Une note qui interdit une construction** (« không phải X with ») : seulement
+    si elle est vraiment fautive partout. Et la note ne contredit pas l'exemple.
 
 ## La relecture
 
