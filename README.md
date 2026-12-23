@@ -94,6 +94,11 @@ elle vient de la source : le Wiktionnaire vietnamien documente bien mieux le
 français que l'anglais. Rien dans le pipeline ne peut la combler ; seule une
 autre source le pourrait.
 
+Ses pages anglaises donnent souvent un sens rare en premier (« lake », une
+couleur), ou des fautes de frappe. Claude a relu les 3 000 mots les plus
+fréquents et en a corrigé 1 471, dans `data/edits-en.jsonl` ; un second Claude a
+vérifié. Aucun humain ne les a tous relus.
+
 Ce qui reste : `make sync`, la boucle qui ramène une correction faite sur le
 site jusque dans les bundles.
 
