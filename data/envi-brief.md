@@ -133,6 +133,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     (« lắp » pour « lắp đạn »). Avant d'écrire `~ dạng của X`, penser aux
     expressions propres à la forme (`tied game`, `get laid`) : si elle en a de
     courantes, elle a une entrée.
+32. **« X gives her an edge »** ne se calque pas (« X cho cô ấy lợi thế ») : on dit
+    « Nhờ X, cô ấy có lợi thế ».
 
 ## La relecture
 
