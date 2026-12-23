@@ -120,6 +120,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 27. **Un sens, une idée.** Si la précision relie deux idées par « ; », ce sont deux
     sens, ou l'équivalent doit convenir aux deux. Une note sur un faux ami français
     dit aussi ce que le mot français veut dire.
+28. **Un équivalent ne vaut pas que dans une seule expression** : « ngoại ngữ » n'est
+    pas `language`, « hôm sau » n'est pas `following`. Et une note vaut pour toute
+    l'entrée : elle ne contredit pas un autre sens.
 
 ## La relecture
 
