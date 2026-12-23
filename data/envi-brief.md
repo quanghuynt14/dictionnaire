@@ -178,6 +178,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     courant (`grieving`, `crippled`) ou un nom courant (`vomiting`) : alors, une entrée.
 48. **Relire la phrase vietnamienne pour les coupures trompeuses** : « hai lọ nhỏ máu »
     se lit « nhỏ máu » (saigner goutte à goutte). On change de mot ou d'ordre.
+49. **Christianisme : « Kitô giáo »** ; catholique : « Công giáo ». « Cơ Đốc giáo »
+    seulement en deuxième équivalent de `Christian` et `Christianity`. Pas « đạo Thiên Chúa ».
+50. **Une note qui ne fait que répéter l'exemple** est à enlever.
 
 ## La relecture
 
