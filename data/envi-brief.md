@@ -78,6 +78,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     en anglais (`# Russia`, `# Wednesday`, `# Jewish`, `# I`). La note ne le répète pas.
 11. **Mots grossiers** : une entrée exacte, avec son registre, et un équivalent
     du même niveau. Une insulte contre un groupe porte `[xúc phạm]` et une note.
+    La note dit que c'est une insulte ; l'exemple rapporte ou condamne le mot, il ne
+    l'emploie pas.
 12. **Anglais américain** d'abord ; la forme britannique dans la note.
 13. **Orthographe vietnamienne** d'aujourd'hui : `hòa`, `thủy`, `khỏe`, `kỹ`, `quý`.
     « Tôi / bạn / anh / chị / nó » selon la scène, pas toujours « bạn ».
