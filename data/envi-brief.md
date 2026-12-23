@@ -169,6 +169,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 44. **Les planètes** s'écrivent « Sao Hỏa », « Sao Kim », « Trái Đất » : deux majuscules.
 45. **La note et l'équivalent disent la même chose** : si la note distingue X de Y
     (`mist` et `fog`), l'équivalent de X ne peut pas être le mot de Y (« sương mù »).
+46. **Lire l'équivalent seul, comme un Vietnamien d'aujourd'hui** : a-t-il un autre sens
+    plus courant ? « thuê bao » est un abonnement de téléphone, pas un avion affrété ;
+    « cái kéo » est une paire de ciseaux.
 
 ## La relecture
 
