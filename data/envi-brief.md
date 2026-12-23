@@ -141,6 +141,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 34. **Le mot juste de la scène** : on « chia bài », on ne « đưa » pas les cartes. Si
     l'équivalent courant ne va pas dans la scène, on change de scène ou on ajoute
     l'équivalent qui va.
+35. **Deux équivalents sûrs valent mieux que trois.** Le dernier de la liste est
+    souvent celui qui est faux ou qui remplit : on l'enlève au moindre doute.
 
 ## La relecture
 
