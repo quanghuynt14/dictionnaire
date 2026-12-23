@@ -144,6 +144,20 @@ RULES = {
 }
 
 
+# Classés adjectifs ou adverbes, mais sans comparatif : on ne dit pas « aller »
+# pour « plus all ». La règle en faisait une forme, et le français « aller »
+# proposait l'anglais « all ».
+NOT_COMPARED = frozenset("""
+    all any some no none each every both either neither such own same other another
+    this that these those what which whose whatever whichever
+    one two three four five six seven eight nine ten first last next
+    not so too very as at but else ever even just only also yet still once twice thus hence
+    here there where now then when why how again always never
+    in on off up down out over under by to through across along about around away back
+    past post per via non
+""".split())
+
+
 # Quelle case chaque fichier d'exceptions rend irrégulière. Un verbe irrégulier
 # l'est à son passé, pas à son « -ing » : « go » fait « went » mais « going »,
 # et « sleep » fait « slept » mais « sleeps ». On ne supprime donc que la case
@@ -257,6 +271,8 @@ def build(entries_by_head):
             # WordNet a déjà rempli cette case avec un irrégulier : la règle
             # n'aurait plus qu'à écrire une faute.
             if (head, slot) in irregular:
+                continue
+            if slot in ("cmp", "sup") and head in NOT_COMPARED:
                 continue
             for form in RULES[slot](head):
                 before = len(seen)
