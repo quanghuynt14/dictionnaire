@@ -145,6 +145,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     souvent celui qui est faux ou qui remplit : on l'enlève au moindre doute.
 36. **Le registre va entre crochets**, jamais dans la précision, et ne s'oublie pas
     sur les expressions (`no sweat`). Un verbe à particule est un `Cụm từ`.
+37. **Argot dont l'équivalent familier trompe tout seul** (`weed` : « cỏ ») : le mot
+    clair d'abord, le mot familier ensuite (« cần sa, cỏ »). La règle 17 l'emporte
+    alors sur la 21.
 
 ## La relecture
 
