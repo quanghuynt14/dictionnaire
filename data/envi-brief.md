@@ -161,6 +161,7 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 41. **Les calques des petits mots** : `for dinner` n'est pas « cho bữa tối » mais « ăn
     tối » ; `with a creak` n'est pas « với một tiếng » ; `have a…` n'est pas « có một… ».
     Pas de « nhận được sự… » ni de « cần có sự… » dans un exemple : un verbe suffit.
+    `by Friday` est « chậm nhất là thứ Sáu », pas « trước thứ Sáu ».
 
 ## La relecture
 
