@@ -181,6 +181,10 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 49. **Christianisme : « Kitô giáo »** ; catholique : « Công giáo ». « Cơ Đốc giáo »
     seulement en deuxième équivalent de `Christian` et `Christianity`. Pas « đạo Thiên Chúa ».
 50. **Une note qui ne fait que répéter l'exemple** est à enlever.
+51. **L'exemple ne contredit pas la note** de sa propre entrée (région, usage, emploi).
+52. **Une contraction** (`don't`, `she'd`) a une entrée : un sens par forme pleine
+    (« she would », « she had »), l'équivalent vietnamien le plus simple, et une note qui
+    donne la forme pleine. Une variante d'orthographe (`chilli`) renvoie à l'entrée.
 
 ## La relecture
 
