@@ -162,6 +162,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     tối » ; `with a creak` n'est pas « với một tiếng » ; `have a…` n'est pas « có một… ».
     Pas de « nhận được sự… » ni de « cần có sự… » dans un exemple : un verbe suffit.
     `by Friday` est « chậm nhất là thứ Sáu », pas « trước thứ Sáu ».
+42. **Une note d'orthographe ne compte pas les lettres**, elle montre les groupes :
+    `successfully` a « cc », « ss », « ll ».
 
 ## La relecture
 
