@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""Pháp–Việt et Việt–Pháp : le dictionnaire propre, nos seules entrées.
+"""Pháp–Việt, Việt–Pháp et Anh–Việt : le dictionnaire propre, nos seules entrées.
 
-    data/fr-vi.jsonl, data/vi-fr.jsonl   les entrées, et les `skip`
-    data/frvi-rank-{fr,vi}.tsv           la fréquence
+    data/fr-vi.jsonl, data/vi-fr.jsonl, data/en-vi.jsonl   les entrées, et les `skip`
+    data/frvi-rank-{fr,vi}.tsv, data/envi-rank.tsv         la fréquence
     data/memo-fr.jsonl                   les notes « pour retenir »
   -> build/lexicon-LL.jsonl, build/forms-LL.json   ce que lisent emit_apple et D1
      build/mongo-LL.ndjson                         ce que lisent l'app iOS et le site
 
 Rien du Wiktionnaire : ni sens, ni exemples, ni API, ni audio, ni lien.
-La prononciation française vient de Lexique (ipa_fr.py).
-Ce script remplace normalize.py et emit_mongo.py pour ces deux langues.
+La prononciation française vient de Lexique (ipa_fr.py), l'anglaise du CMUdict
+(ipa_en.py). Ce script remplace normalize.py et emit_mongo.py pour ces langues.
 
 Un `skip` n'est pas une entrée. S'il dit de quel mot il est la forme, la
 graphie, l'abréviation ou la faute de frappe, il devient une clé qui y mène.
 Sinon (nom propre, élément de composés, segmentation…) il ne donne rien.
 
-Usage : python3 scripts/fetch.py --lang frvi && python3 scripts/emit_frvi.py [--lang fr|vi]
+Usage : python3 scripts/fetch.py --lang frvi && python3 scripts/emit_frvi.py [--lang fr|vi|en]
 """
 
 import collections
@@ -23,28 +23,35 @@ import json
 import re
 import sys
 
+import ipa_en
 import ipa_fr
+import morph_en
 import morph_fr
 import morph_vi
 import normalize
 import sources as S
 from frvi import spelling_key
 
-FILES = {"fr": S.ROOT / "data" / "fr-vi.jsonl", "vi": S.ROOT / "data" / "vi-fr.jsonl"}
+FILES = {"fr": S.ROOT / "data" / "fr-vi.jsonl", "vi": S.ROOT / "data" / "vi-fr.jsonl",
+         "en": S.ROOT / "data" / "en-vi.jsonl"}
 # La langue des équivalents et la clé qui distingue un sens des autres.
-OTHER = {"fr": "vi", "vi": "fr"}
-ASIDE = {"fr": "hint", "vi": "sense"}
-NAMES = {"fr": "french", "vi": "vietnamese"}
+OTHER = {"fr": "vi", "vi": "fr", "en": "vi"}
+ASIDE = {"fr": "hint", "vi": "sense", "en": "hint"}
+NAMES = {"fr": "french", "vi": "vietnamese", "en": "english"}
+# La troisième langue : l'anglais d'un mot français ou vietnamien, le français
+# d'un mot anglais. L'app la lit dans la clé `en`, quelle que soit la langue.
+THIRD = {"fr": "en", "vi": "en", "en": "fr"}
 GENRE = {"m": "giống đực", "f": "giống cái", "m/f": "giống đực hoặc giống cái"}
 
 # --- les renvois ------------------------------------------------------------
 
 # Le début d'un `skip` qui nomme le mot visé -> l'analyse affichée.
 KINDS = [
-    (r"(?:forme|participe)(?: élidée)?", "dạng của từ"),
+    (r"(?:forme|participe|dạng)(?: élidée)?", "dạng của từ"),
     (r"(?:graphie|variante)(?: (?:fautive|familière|anglaise|euphémique|fantaisiste|ancienne))?",
      "cách viết khác"),
-    (r"(?:faute de frappe|erreur d'encodage|lemme tronqué)", "lỗi chính tả"),
+    (r"cách viết khác", "cách viết khác"),
+    (r"(?:faute de frappe|erreur d'encodage|lemme tronqué|lỗi chính tả)", "lỗi chính tả"),
     (r"(?:viết tắt|abréviation|ký hiệu)", "viết tắt"),
 ]
 REDIRECT = [(re.compile(rf"{kind} (?:de |d'|pour |của )(.+)"), label) for kind, label in KINDS]
@@ -53,11 +60,11 @@ END = re.compile(r"\s*(?:$|[,;:(«»]|(?:dans|ou|et|par|và) )")
 # « cái trò » -> trò : un groupe dont la raison cite le mot, contenu dans le groupe.
 SEE = re.compile(r"\bvoir ([^,;()]+)$")
 # Les raisons dont la syntaxe ne donne pas le mot visé.
-BY_HAND = {"vi": {"cái cốc": ["cốc"], "thích hợp nhất": ["thích hợp"]}, "fr": {}}
+BY_HAND = {"vi": {"cái cốc": ["cốc"], "thích hợp nhất": ["thích hợp"]}, "fr": {}, "en": {}}
 
 # Une forme rare qui s'écrit comme un mot courant sans son accent : on tape
 # « voila » pour voilà, pas pour le passé simple de voiler.
-TYPED_BARE = {"fr": {"voila": "voilà"}, "vi": {}}
+TYPED_BARE = {"fr": {"voila": "voilà"}, "vi": {}, "en": {}}
 
 
 def leading_heads(text, heads):
@@ -149,7 +156,7 @@ def explains_of(code, entry):
             "source": "reindoo",
             **({"note": note} if note else {}),
             # Le même sens en anglais : l'app le montre à qui coche l'anglais.
-            **({"en": ", ".join(sense["en"])} if sense.get("en") else {}),
+            **({"en": ", ".join(sense[THIRD[code]])} if sense.get(THIRD[code]) else {}),
             "by": entry["by"],
         })
     return out
@@ -171,7 +178,7 @@ def blocks_of(code, entry):
         blocks[-1]["senses"].append({"gloss": labels + gloss, "sub": [], "tags": [],
                                      "examples": examples_of(code, sense),
                                      **({"note": note} if note else {}),
-                                     **({"en": ", ".join(sense["en"])} if sense.get("en") else {})})
+                                     **({"en": ", ".join(sense[THIRD[code]])} if sense.get(THIRD[code]) else {})})
     return blocks
 
 
@@ -179,6 +186,15 @@ def ranks(code, words):
     """vedette -> fréquence, celle de data/frvi-rank-*.tsv. Une vedette écrite
     à l'orthographe d'aujourd'hui (hóa thạch) prend celle de l'ancienne."""
     freq = {}
+    if code == "en":
+        # La fréquence d'une vedette est celle de ses formes. Les mots ajoutés
+        # à la main (selfie) n'ont que la leur, ou celle de leur premier mot rare.
+        for line in open(S.ROOT / "data" / "envi-rank.tsv", encoding="utf-8"):
+            cols = line.rstrip("\n").split("\t")
+            freq[cols[1]] = float(cols[4])
+        seen = morph_en.frequency()
+        rarest = lambda w: min(seen.get(p, 0) for p in re.split(r"[ -]", w))
+        return {w: freq.get(w.lower()) or rarest(w.lower()) or 1.0 for w in words}
     for line in open(S.ROOT / "data" / f"frvi-rank-{code}.tsv", encoding="utf-8"):
         cols = line.rstrip("\n").split("\t")
         freq[cols[1]] = float(cols[3])
@@ -197,6 +213,8 @@ def ranks(code, words):
 def form_ranks(code, sounds):
     """forme -> sa fréquence à elle, dans l'unité des vedettes. L'app s'en sert
     pour choisir entre « cet », forme de ce, et « CET », vedette anglaise."""
+    if code == "en":
+        return morph_en.frequency()
     if code == "fr":
         return {w: sum(float(r["freqfilms2"] or 0) for r in rows) for w, rows in sounds.items()}
     out = {}
@@ -206,6 +224,28 @@ def form_ranks(code, sounds):
     return out
 
 
+KAIKKI_POS = {"Danh từ": "noun", "Động từ": "verb", "Tính từ": "adj", "Phó từ": "adv"}
+# Les noms à majuscule qui se comptent : un Américain, un lundi, un avril.
+COUNTED = re.compile(r"người|tín đồ|thứ |tháng |chủ nhật", re.I)
+
+
+def morphology(code, written):
+    """[(forme, vedette, analyse)] de toutes les vedettes."""
+    if code == "fr":
+        return morph_fr.build({r["word"]: [] for r in written})[0]
+    if code == "vi":
+        return morph_vi.build({r["word"]: [] for r in written})[0]
+    rows = {r["word"]: [{"pos": KAIKKI_POS[p]} for p in {s["pos"] for s in r["senses"]} if p in KAIKKI_POS]
+            for r in written}
+    built, _ = morph_en.build(rows)
+    # Les règles s'arrêtent aux minuscules : Americans, Mondays.
+    built += [(form, r["word"], morph_en.LABELS["pl"]) for r in written
+              if re.fullmatch(r"[A-Z][a-z]+", r["word"])
+              and any(s["pos"] == "Danh từ" and s["vi"] and COUNTED.match(s["vi"][0]["w"]) for s in r["senses"])
+              for form in morph_en.plural(r["word"])]
+    return built
+
+
 def emit(code):
     rows = [json.loads(l) for l in open(FILES[code], encoding="utf-8") if l.strip()]
     written = [r for r in rows if "senses" in r]
@@ -213,12 +253,13 @@ def emit(code):
     heads = {r["word"] for r in written}
     rank = ranks(code, heads)
 
-    sounds = ipa_fr.load() if code == "fr" else None
-    ipa = {r["word"]: ipa_fr.pronunciations(r, sounds) if sounds else [] for r in written}
+    sounds = {"fr": ipa_fr.load, "en": ipa_en.load}.get(code, lambda: None)()
+    say = ipa_en.pronounce if code == "en" else None
+    ipa = {r["word"]: [] if not sounds else say(r["word"], sounds) if say else ipa_fr.pronunciations(r, sounds)
+           for r in written}
 
     index = collections.defaultdict(dict)
-    morph = {"fr": morph_fr, "vi": morph_vi}[code]
-    built, _ = morph.build({h: [] for h in heads})
+    built = morphology(code, written)
     pronominal = {}
     for form, lemma, analysis in built:
         if form != lemma:
@@ -258,9 +299,10 @@ def emit(code):
         "forms": sorted(by_lemma[r["word"]], key=str.lower),
         **({"pronominal": pronominal[r["word"]]} if r["word"] in pronominal else {}),
     } for r in written}
-    n_memos, orphans = normalize.apply_memos(entries, code)
+    # Les notes anglaises ont été écrites sur les sens du Wiktionnaire.
+    n_memos, orphans = (0, []) if code == "en" else normalize.apply_memos(entries, code)
     n_senses = sum(len(r["senses"]) for r in written)
-    n_en = sum(bool(s.get("en")) for r in written for s in r["senses"])
+    n_en = sum(bool(s.get(THIRD[code])) for r in written for s in r["senses"])
 
     S.BUILD.mkdir(parents=True, exist_ok=True)
     with open(S.BUILD / f"lexicon-{code}.jsonl", "w", encoding="utf-8") as f:
@@ -299,7 +341,7 @@ def emit(code):
           f"{len(unresolved):,} dont le mot visé n'a pas d'entrée")
     for line in unresolved:
         print(f"      {line}")
-    print(f"    {n_en:,} sens sur {n_senses:,} ont leur anglais")
+    print(f"    {n_en:,} sens sur {n_senses:,} ont leur {'français' if code == 'en' else 'anglais'}")
     if n_memos:
         print(f"    {n_memos:,} notes pour retenir, {len(orphans):,} dont le mot n'a pas d'entrée")
     mute = [w for w in ipa if not ipa[w]]
@@ -312,7 +354,7 @@ def emit(code):
 
 def main():
     argv = sys.argv[1:]
-    codes = [argv[argv.index("--lang") + 1]] if "--lang" in argv else list(FILES)
+    codes = [argv[argv.index("--lang") + 1]] if "--lang" in argv else ["fr", "vi"]
     for code in codes:
         if code not in FILES:
             raise SystemExit(f"emit_frvi.py ne connaît que {', '.join(FILES)}, pas « {code} »")

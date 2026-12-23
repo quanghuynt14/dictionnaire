@@ -8,9 +8,9 @@ DICT_SRC_PATH       = src/$(LANG).xml
 CSS_PATH            = src/entry.css
 PLIST_PATH          = src/Info-$(LANG).plist
 
-# Pháp–Việt et Việt–Pháp ne sont faits que de nos entrées : emit_frvi.py écrit
+# Les trois dictionnaires ne sont faits que de nos entrées : emit_frvi.py écrit
 # d'un coup le lexique et le NDJSON, sans normalize.py ni emit_mongo.py.
-CLEAN               = $(filter fr vi,$(LANG))
+CLEAN               = $(filter fr vi en,$(LANG))
 
 DDK_DIR             = tools/dictionary-development-kit
 DDK_BIN             = $(DDK_DIR)/bin

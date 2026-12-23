@@ -60,22 +60,13 @@ LANGS = {
         "bundle": "Anh-Việt",
         "slug": "anh-viet",
         "identifier": "fr.huy.anh-viet",
-        "kaikki_url": ("https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20Anh/"
-                       "kaikki.org-dictionary-Ti%E1%BA%BFngAnh.jsonl"),
-        "kaikki": SOURCES / "kaikki-en.jsonl",
-        # La troisième langue : les sens français d'un mot anglais.
-        "third": {"key": "kaikki-en-fr", "gloss": "fr", "attach": True,
-                  "host": "fr.wiktionary.org", "section": "Anglais",
-                  "url": ("https://kaikki.org/frwiktionary/Anglais/"
-                          "kaikki.org-dictionary-Anglais.jsonl"),
-                  "path": SOURCES / "kaikki-en-fr.jsonl",
-                  "slim": "foreign"},
+        # Nos seules entrées, rien du Wiktionnaire (emit_frvi.py).
+        "clean": True,
+        "rescue": False,
         "morphology": "morph_en",
         "credits": [
-            "Wiktionnaire vietnamien (vi.wiktionary.org), extrait par "
-            "wiktextract / kaikki.org — CC BY-SA 4.0",
-            "Wiktionnaire français (fr.wiktionary.org), extrait par "
-            "wiktextract / kaikki.org — CC BY-SA 4.0",
+            "Entrées et exemples rédigés par Claude (Anthropic), relus par un "
+            "second Claude",
             "WordNet 3.0, Princeton University — licence WordNet",
             "CMUdict, Carnegie Mellon University — licence BSD",
             "SUBTLEX-US, Brysbaert & New — usage libre pour la recherche",
