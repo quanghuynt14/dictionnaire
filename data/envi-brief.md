@@ -154,6 +154,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     pas « lưu trữ »). Une note « Khác tiếng Pháp X » ne contredit pas la case
     française : si elle donne X, la note est à revoir.
     La forme nominale seule, pas les deux : « sự vô tội », sans « vô tội » devant.
+39. **Le verbe vietnamien prend-il le même objet ?** `avenge` quelqu'un est « trả thù
+    cho » : « trả thù » seul viserait l'ennemi. On vérifie avec l'exemple.
 
 ## La relecture
 
