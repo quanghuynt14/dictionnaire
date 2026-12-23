@@ -3,6 +3,7 @@
 
     python3 scripts/histoires.py verifier build/histoires/*.json    ne change rien
     python3 scripts/histoires.py lister                             tournures et sujets déjà pris
+    python3 scripts/histoires.py plan [id...]                       ce que le plan demande
     python3 scripts/histoires.py poser build/histoires/*.json       ajoute à data/histoires.jsonl
 
 Le script voit la forme. Que la conversation soit drôle, juste et originale,
@@ -17,6 +18,7 @@ import sys
 import sources as S
 
 FILE = S.ROOT / "data" / "histoires.jsonl"
+PLAN = S.ROOT / "data" / "histoires-plan.tsv"
 # Ce que l'app sait dessiner : `Species` et `Motif`, dans ReindooCore/Sketch.
 CAST = {"bear", "hedgehog", "rabbit", "raccoon", "owl", "fox", "koala", "dog",
         "turtle", "beaver", "cat", "panda", "seal", "penguin", "elephant", "goat"}
@@ -33,6 +35,14 @@ def written():
     if not FILE.exists():
         return []
     return [json.loads(l) for l in open(FILE, encoding="utf-8") if l.strip()]
+
+
+def plan():
+    """id -> (situation, personnages, tournure imposée, tournures réservées)."""
+    if not PLAN.exists():
+        return {}
+    rows = [l.rstrip("\n").split("\t") for l in open(PLAN, encoding="utf-8")][1:]
+    return {r[0]: (r[1], r[2].split(","), r[3], [x.strip() for x in r[4].split(";")]) for r in rows}
 
 
 def fautes(s):
@@ -90,6 +100,9 @@ def verifier(paths):
     """Les histoires lues, ou None s'il y a une faute."""
     ids = {s["id"] for s in written()}
     taken = {p["fr"]: s["id"] for s in written() for p in s["phrases"]}
+    planned = plan()
+    # Une tournure du plan n'appartient qu'à son histoire, même pas encore écrite.
+    owner = {p: i for i, (_, _, main, rest) in planned.items() for p in [main, *rest]}
     stories, bad = [], 0
     for path in map(pathlib.Path, paths):
         try:
@@ -101,6 +114,15 @@ def verifier(paths):
         found = fautes(s)
         if s.get("id") in ids:
             found.append("id déjà pris")
+        if s.get("id") in planned:
+            _, cast, main, _ = planned[s["id"]]
+            if s.get("cast") and set(s["cast"]) != set(cast):
+                found.append(f"cast : le plan demande {', '.join(cast)}")
+            if main not in [p.get("fr") for p in s.get("phrases") or []]:
+                found.append(f"il manque la tournure du plan : « {main} »")
+        for p in s.get("phrases") or []:
+            if owner.get(p.get("fr"), s.get("id")) != s.get("id"):
+                found.append(f"« {p['fr']} » est réservée à {owner[p['fr']]}")
         for p in s.get("phrases") or []:
             if p.get("fr") in taken:
                 found.append(f"« {p['fr']} » sert déjà dans {taken[p['fr']]}")
@@ -119,6 +141,10 @@ def main():
     if args[:1] == ["lister"]:
         for s in written():
             print(f"{s['id']} · {s['topic']} · {', '.join(p['fr'] for p in s['phrases'])}")
+    elif args[:1] == ["plan"]:
+        for i, (situation, cast, main, rest) in plan().items():
+            if not args[1:] or i in args[1:]:
+                print(f"{i} : {situation}. {' et '.join(cast)}. Imposée : « {main} ». Réservées : {', '.join(f'« {x} »' for x in rest)}.")
     elif args[:1] == ["verifier"] and args[1:]:
         sys.exit(0 if verifier(args[1:]) else 1)
     elif args[:1] == ["poser"] and args[1:]:

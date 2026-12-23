@@ -53,3 +53,10 @@ Une histoire par fichier de brouillon, `build/histoires/<id>.json` :
 - Une tournure ne sert qu'à une histoire.
 - `cast` et `place` : seulement ce que l'app sait dessiner. La liste est dans
   `scripts/histoires.py`.
+
+## Le plan
+
+`data/histoires-plan.tsv` donne à chaque histoire sa situation, ses deux animaux
+et une tournure imposée. Les deux tournures réservées sont une proposition : on
+les prend si elles viennent toutes seules, sinon on en choisit d'autres. Une
+tournure réservée à une autre histoire est interdite ; `verifier` le dit.
