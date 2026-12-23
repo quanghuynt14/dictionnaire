@@ -125,6 +125,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     l'entrée : elle ne contredit pas un autre sens.
 29. **La note se place sous le sens dont elle parle.** Un équivalent vient du mot,
     pas du contexte de l'exemple (`perfectly` n'est pas « rất vừa »).
+30. **Les degrés de probabilité restent justes** : `certainly` chắc chắn, `likely`
+    nhiều khả năng, `probably` chắc là, `maybe` có lẽ, `possible` có thể. Même soin
+    pour la cause et l'effet : `exciting` n'est pas `excited`.
 
 ## La relecture
 
