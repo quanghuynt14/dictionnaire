@@ -164,6 +164,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     `by Friday` est « chậm nhất là thứ Sáu », pas « trước thứ Sáu ».
 42. **Une note d'orthographe ne compte pas les lettres**, elle montre les groupes :
     `successfully` a « cc », « ss », « ll ».
+43. **Les règles 24, 35 et 39 valent aussi pour la case française** : même force, même
+    objet (`wail` n'est pas « gémir »).
+44. **Les planètes** s'écrivent « Sao Hỏa », « Sao Kim », « Trái Đất » : deux majuscules.
 
 ## La relecture
 
