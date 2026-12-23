@@ -238,7 +238,7 @@ def build(entries_by_head):
     # 1. WordNet, en premier : c'est la couche qui a raison quand elles divergent.
     n_wordnet = 0
     for form, lemmas in wordnet.items():
-        for lemma in lemmas:
+        for lemma in sorted(lemmas):
             if lemma in entries_by_head:
                 emit(form, lemma, "dạng bất quy tắc")
                 n_wordnet += 1
@@ -264,9 +264,9 @@ def build(entries_by_head):
     for head, rows in entries_by_head.items():
         if " " in head or not head.isascii() or not head.islower():
             continue
-        slots = set()
-        for row in rows:
-            slots.update(SLOTS.get(row.get("pos") or "", []))
+        # Dans l'ordre des natures, le nom ou le verbe d'abord : la première
+        # analyse d'une forme est celle qu'on garde.
+        slots = dict.fromkeys(slot for row in rows for slot in SLOTS.get(row.get("pos") or "", []))
         for slot in slots:
             # WordNet a déjà rempli cette case avec un irrégulier : la règle
             # n'aurait plus qu'à écrire une faute.
