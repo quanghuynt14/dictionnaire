@@ -109,6 +109,10 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     `least`). Une expression surtout négative se donne au négatif (`not give a damn`).
 23. **L'exemple montre la nature et la construction du sens** (`around` adverbe
     n'a pas un exemple où il est préposition).
+24. **Chaque équivalent, pas seulement le premier**, a la même étendue et la même
+    force que le mot : `chuckle` n'est pas « cười khúc khích » (`giggle`), `cop`
+    n'est pas d'abord « cớm ». Un sigle courant de même graphie (`MA` pour `ma`)
+    peut être un sens, avec ses majuscules dans la précision.
 
 ## La relecture
 
