@@ -117,6 +117,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     jamais « xanh » tout seul, sauf quand la chose le dit (« trời xanh »).
 26. **Une note qui interdit une construction** (« không phải X with ») : seulement
     si elle est vraiment fautive partout. Et la note ne contredit pas l'exemple.
+27. **Un sens, une idée.** Si la précision relie deux idées par « ; », ce sont deux
+    sens, ou l'équivalent doit convenir aux deux. Une note sur un faux ami français
+    dit aussi ce que le mot français veut dire.
 
 ## La relecture
 
