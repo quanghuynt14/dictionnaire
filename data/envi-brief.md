@@ -153,6 +153,7 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 38. **Un nom d'action ou d'état garde « việc », « sự » ou « buổi »** (`storage` : « việc lưu trữ »,
     pas « lưu trữ »). Une note « Khác tiếng Pháp X » ne contredit pas la case
     française : si elle donne X, la note est à revoir.
+    La forme nominale seule, pas les deux : « sự vô tội », sans « vô tội » devant.
 
 ## La relecture
 
