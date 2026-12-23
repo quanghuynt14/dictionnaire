@@ -176,6 +176,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     « cái kéo » est une paire de ciseaux.
 47. **Avant de renvoyer une forme en -ing ou -ed**, se demander si c'est aussi un adjectif
     courant (`grieving`, `crippled`) ou un nom courant (`vomiting`) : alors, une entrée.
+48. **Relire la phrase vietnamienne pour les coupures trompeuses** : « hai lọ nhỏ máu »
+    se lit « nhỏ máu » (saigner goutte à goutte). On change de mot ou d'ordre.
 
 ## La relecture
 
