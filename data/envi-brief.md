@@ -128,6 +128,10 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 30. **Les degrés de probabilité restent justes** : `certainly` chắc chắn, `likely`
     nhiều khả năng, `probably` chắc là, `maybe` có lẽ, `possible` có thể. Même soin
     pour la cause et l'effet : `exciting` n'est pas `excited`.
+31. **Lire chaque équivalent seul** : un bout d'expression est faux tout seul
+    (« lắp » pour « lắp đạn »). Avant d'écrire `~ dạng của X`, penser aux
+    expressions propres à la forme (`tied game`, `get laid`) : si elle en a de
+    courantes, elle a une entrée.
 
 ## La relecture
 
