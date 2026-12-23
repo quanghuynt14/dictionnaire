@@ -1,16 +1,4 @@
 {
-  "kaikki-fr": {
-    "url": "https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20Ph%C3%A1p/kaikki.org-dictionary-Ti%E1%BA%BFngPh%C3%A1p.jsonl",
-    "sha256": "59c2054a219ea303928a44bec41d12a480f3220d1243673f21c51e3a67838493",
-    "bytes": 45689340,
-    "lines": 51737
-  },
-  "kaikki-en": {
-    "url": "https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20Anh/kaikki.org-dictionary-Ti%E1%BA%BFngAnh.jsonl",
-    "sha256": "c0a4d297d3b00774840c4d081ab35a509aeb4e10ddb1487a7a7288396a2f0677",
-    "bytes": 114389902,
-    "lines": 133394
-  },
   "lexique": {
     "from": "/Users/quang-huy.tran/Documents/dev/projects/conjugaison/data/sources",
     "sha256": "637ba37a767a66679c48371d673ece50cbf541b49a4e40e598963d4f3fbce52b"
@@ -28,12 +16,6 @@
   "frequence-en": {
     "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_full.txt",
     "sha256": "7fea67ab954e2c01df6c608c9826e594cf36f8823b3243554f88245fb75dc506"
-  },
-  "kaikki-vi-fr": {
-    "url": "https://kaikki.org/frwiktionary/Vietnamien/kaikki.org-dictionary-Vietnamien.jsonl",
-    "sha256": "1703d633ca4d00962f0a8adad1043dbf8bd31e97a3c6fec5023b844d79532940",
-    "bytes": 16720315,
-    "lines": 18262
   },
   "kaikki-vi-en": {
     "url": "https://kaikki.org/dictionary/Vietnamese/kaikki.org-dictionary-Vietnamese.jsonl",

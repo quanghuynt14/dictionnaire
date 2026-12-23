@@ -23,7 +23,6 @@ import importlib
 import io
 import json
 import shutil
-import subprocess
 import sys
 import urllib.request
 import zipfile
@@ -172,7 +171,7 @@ def fetch_wordnet(force):
 
     On ne garde que les .exc — quatre-vingt-dix kilo-octets sur onze mégas. Le
     reste de WordNet est une base de synsets dont ce projet n'a pas l'usage :
-    les sens viennent du Wiktionnaire vietnamien, pas d'ici.
+    les sens sont nos entrées.
     """
     S.WORDNET_EXC.mkdir(parents=True, exist_ok=True)
     if not force and all((S.WORDNET_EXC / f"{n}.exc").exists()
@@ -213,8 +212,7 @@ def main():
         else:
             # Une autre langue : ses dumps kaikki, rien de plus (vz n'a que le
             # Wiktionnaire anglais des mots vietnamiens).
-            # --limit et --words ne touchent que les dumps filtrés (la
-            # troisième langue de fr et en, voir foreign.py).
+            # --limit et --words ne touchent que les dumps filtrés (zh).
             fresh = {s["key"]: fetch_kaikki(s, force, limit, words)
                      for s in S.kaikki_sources(only)}
         if limit or words:
@@ -257,19 +255,6 @@ def main():
     # Vietnamien : la fréquence des syllabes.
     download(S.FREQ_VI_URL, S.FREQ_VI, force)
     lock["frequence-vi"] = {"url": S.FREQ_VI_URL, "sha256": digest(S.FREQ_VI)}
-
-    # Le rattrapage, après les dumps : il a besoin d'eux pour savoir quelles
-    # vedettes sont sans glose.
-    for code, cfg in S.LANGS.items():
-        if not cfg.get("rescue", True) or cfg.get("optional"):
-            continue
-        if force or not S.rescued(code).exists():
-            print(f"  ↻ rattrapage {code}")
-            subprocess.run([sys.executable, str(S.ROOT / "scripts" / "rescue.py"),
-                            "--lang", code], check=True)
-        else:
-            print(f"  = rescued-{code}.jsonl déjà là")
-        lock[f"rescued-{code}"] = {"sha256": digest(S.rescued(code))}
 
     # Les langues optionnelles gardent leur ligne du verrou précédent.
     if S.LOCK.exists():

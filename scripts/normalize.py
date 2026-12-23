@@ -32,7 +32,6 @@ import re
 import sys
 import urllib.parse
 
-import ipa_en
 import sources as S
 
 
@@ -382,25 +381,9 @@ def main():
     by_word = load_kaikki(S.kaikki_sources(code), getattr(morph, "keep", None))
     print(f"    {len(by_word):,} vedettes")
 
-    # Les rattrapées, relues sur le wikitexte parce que wiktextract n'y voyait
-    # aucune glose : « mélancolie », « dictionnaire », « Asie » — des mots que
-    # le Wiktionnaire décrit bel et bien, mais en HTML brut. Elles complètent
-    # une vedette existante, elles ne la remplacent pas.
-    rescued_path = S.rescued(code)
-    if rescued_path.exists():
-        n_rescued = 0
-        for line in open(rescued_path, encoding="utf-8"):
-            line = line.strip()
-            if not line:
-                continue
-            row = json.loads(line)
-            by_word[row["word"]].append(row)
-            n_rescued += 1
-        print(f"    {n_rescued:,} blocs rattrapés sur le wikitexte")
-
     # La troisième langue complète une vedette, elle n'en crée pas : un mot
     # que seul le Wiktionnaire anglais connaît n'a rien à faire dans
-    # Pháp–Việt. Voir foreign.py.
+    # Pháp–Việt.
     if any(src.get("attach") for src in S.kaikki_sources(code)):
         # Le Wiktionnaire vietnamien écrit parfois « soeur », « oeuvre » sans
         # ligature ; l'anglais, « sœur ». Les lignes anglaises rejoignent la
@@ -448,9 +431,6 @@ def main():
             entries[entry["id"]] = entry
 
     n_edits = apply_edits(entries, code)
-    if code == "en":
-        new, kept, none = ipa_en.apply(entries)
-        print(f"    prononciation : {new:,} du CMUdict, {kept:,} du Wiktionnaire, {none:,} sans")
     n_stubs = add_own_stubs(entries, code, freq) if cfg.get("own_only") else 0
     n_memos, memo_orphans = apply_memos(entries, code)
 

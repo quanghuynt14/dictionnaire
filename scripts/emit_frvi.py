@@ -237,7 +237,7 @@ def morphology(code, written):
         return morph_fr.build({r["word"]: [] for r in written})[0]
     if code == "vi":
         return morph_vi.build({r["word"]: [] for r in written})[0]
-    rows = {r["word"]: [{"pos": KAIKKI_POS[p]} for p in {s["pos"] for s in r["senses"]} if p in KAIKKI_POS]
+    rows = {r["word"]: [{"pos": KAIKKI_POS[p]} for p in dict.fromkeys(s["pos"] for s in r["senses"]) if p in KAIKKI_POS]
             for r in written}
     built, _ = morph_en.build(rows)
     # Les règles s'arrêtent aux minuscules : Americans, Mondays.
@@ -257,7 +257,7 @@ def emit(code):
 
     sounds = {"fr": ipa_fr.load, "en": ipa_en.load}.get(code, lambda: None)()
     say = ipa_en.pronounce if code == "en" else None
-    ipa = {r["word"]: [] if not sounds else say(r["word"], sounds) if say else ipa_fr.pronunciations(r, sounds)
+    ipa = {r["word"]: [] if not sounds else r.get("ipa") or say(r["word"], sounds) if say else ipa_fr.pronunciations(r, sounds)
            for r in written}
 
     index = collections.defaultdict(dict)
@@ -301,8 +301,7 @@ def emit(code):
         "forms": sorted(by_lemma[r["word"]], key=str.lower),
         **({"pronominal": pronominal[r["word"]]} if r["word"] in pronominal else {}),
     } for r in written}
-    # Les notes anglaises ont été écrites sur les sens du Wiktionnaire.
-    n_memos, orphans = (0, []) if code == "en" else normalize.apply_memos(entries, code)
+    n_memos, orphans = normalize.apply_memos(entries, code)
     n_senses = sum(len(r["senses"]) for r in written)
     n_en = sum(bool(s.get(THIRD[code])) for r in written for s in r["senses"])
 

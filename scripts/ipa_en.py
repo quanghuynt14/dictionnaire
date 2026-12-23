@@ -1,12 +1,9 @@
 #!/usr/bin/env python3
 """La prononciation anglaise, tirée du CMUdict (Carnegie Mellon, licence BSD).
 
-Le Wiktionnaire vietnamien n'en donne que pour 8 800 mots, et de fausses parmi
-elles : « now » s'y lit /nɒ/. Le CMUdict couvre 9 913 des 10 000 mots les plus
-courants, d'une seule main et d'un seul accent : **l'américain**. Il passe donc
-devant ; la prononciation du Wiktionnaire reste aux mots qu'il ne connaît pas.
-
-Une retouche qui pose `ipa` (data/edits-en.jsonl) l'emporte sur les deux.
+Le CMUdict couvre presque tous les mots courants, d'une seule main et d'un seul
+accent : **l'américain**. Les mots qui lui manquent sont écrits à la main plus
+bas (MISSING, SPELLED). Une entrée qui porte `ipa` l'emporte sur les deux.
 
 Le CMUdict écrit des phonèmes ARPABET, l'accent sur la voyelle. L'API le met
 devant la syllabe : on coupe au plus long groupe de consonnes qui peut ouvrir
@@ -14,7 +11,6 @@ un mot anglais. Un mot d'une syllabe n'a pas de marque.
 """
 
 import collections
-import json
 import re
 
 import sources as S
@@ -146,26 +142,3 @@ def pronounce(word, sounds):
         return ["/" + " ".join(sounds[p][0] for p in parts) + "/"]
     return []
 
-
-def apply(entries):
-    """Pose les prononciations. Rend (posées, gardées du Wiktionnaire, sans rien)."""
-    own = set()
-    edits = S.ROOT / "data" / "edits-en.jsonl"
-    if edits.exists():
-        for line in open(edits, encoding="utf-8"):
-            if line.startswith("{"):
-                e = json.loads(line)
-                if e.get("ipa"):
-                    own.add(e["id"])
-    sounds = load()
-    new = kept = none = 0
-    for id_, entry in entries.items():
-        found = [] if id_ in own else pronounce(entry["headword"], sounds)
-        if found:
-            entry["ipa"] = found
-            new += 1
-        elif entry.get("ipa"):
-            kept += 1
-        else:
-            none += 1
-    return new, kept, none

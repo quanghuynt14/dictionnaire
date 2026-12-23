@@ -45,7 +45,6 @@ LANGS = {
         "identifier": "fr.huy.phap-viet",
         # Nos seules entrées, rien du Wiktionnaire (emit_frvi.py).
         "clean": True,
-        "rescue": False,
         "morphology": "morph_fr",
         "credits": [
             "Entrées et exemples rédigés par Claude (Anthropic), relus par un "
@@ -62,14 +61,13 @@ LANGS = {
         "identifier": "fr.huy.anh-viet",
         # Nos seules entrées, rien du Wiktionnaire (emit_frvi.py).
         "clean": True,
-        "rescue": False,
         "morphology": "morph_en",
         "credits": [
             "Entrées et exemples rédigés par Claude (Anthropic), relus par un "
             "second Claude",
             "WordNet 3.0, Princeton University — licence WordNet",
             "CMUdict, Carnegie Mellon University — licence BSD",
-            "SUBTLEX-US, Brysbaert & New — usage libre pour la recherche",
+            "FrequencyWords, Hermit Dave, d'après OpenSubtitles — CC BY-SA 4.0",
         ],
     },
     # Le sens inverse : des vedettes vietnamiennes, traduites en français.
@@ -79,7 +77,6 @@ LANGS = {
         "slug": "viet-phap",
         "identifier": "fr.huy.viet-phap",
         "clean": True,
-        "rescue": False,
         "morphology": "morph_vi",
         "credits": [
             "Entrées et exemples rédigés par Claude (Anthropic), relus par un "
@@ -133,7 +130,6 @@ LANGS = {
         # Wiktionnaire vietnamien n'a pas (voir emit_mongo.own_entries). Ils
         # passent devant les sens [EN].
         "own": ROOT / "data" / "han-zh.jsonl",
-        "rescue": False,
         "morphology": "morph_zh",
         "credits": [
             "Wiktionnaire vietnamien (vi.wiktionary.org), extrait par "
@@ -163,7 +159,6 @@ LANGS = {
         "kaikki_sources": [VIETNAMESE_EN],
         "own": ROOT / "data" / "han-vz.jsonl",
         "own_only": True,
-        "rescue": False,
         "morphology": "morph_vz",
         "credits": [
             "Entrées rédigées par Claude (Anthropic) sur preuves, puis relues "
@@ -208,7 +203,7 @@ WORDNET_EXC = SOURCES / "wordnet-exc"
 WORDNET_URL = ("https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/"
                "packages/corpora/wordnet.zip")
 
-# SUBTLEX-US : la fréquence qui ordonne le dictionnaire anglais, comme Lexique
+# FrequencyWords (d'après OpenSubtitles) : la fréquence qui ordonne le dictionnaire anglais, comme Lexique
 # ordonne le français. Même corpus de sous-titres, même idée.
 SUBTLEX = SOURCES / "subtlex-us.txt"
 SUBTLEX_URL = ("https://raw.githubusercontent.com/hermitdave/FrequencyWords/"
@@ -260,29 +255,11 @@ OPENCC_TS_URL = ("https://raw.githubusercontent.com/BYVoid/OpenCC/"
 def kaikki_sources(code):
     """Les dumps kaikki d'une langue, dans l'ordre où leurs sens s'affichent.
 
-    Anh–Việt en a deux : le Wiktionnaire vietnamien, puis sa troisième
-    langue (`third`, voir foreign.py). Pháp–Việt et Việt–Pháp n'en ont
-    aucun : ils ne sont faits que de nos entrées (emit_frvi.py).
+    Pháp–Việt, Việt–Pháp et Anh–Việt n'en ont aucun : ils ne sont faits que
+    de nos entrées (emit_frvi.py). Seuls Trung–Việt et Việt–Trung en lisent.
     """
     cfg = lang(code)
-    if cfg.get("clean"):
-        return []
-    if "kaikki_sources" in cfg:
-        return cfg["kaikki_sources"]
-    base = {"key": f"kaikki-{code}", "gloss": "vi",
-            "host": "vi.wiktionary.org", "section": "Tiếng Anh",
-            "url": cfg["kaikki_url"], "path": cfg["kaikki"]}
-    return [base] + ([cfg["third"]] if "third" in cfg else [])
-
-
-def rescued(code):
-    """Les vedettes que wiktextract rend sans glose, relues sur le wikitexte.
-
-    Une partie du Wiktionnaire vietnamien écrit ses définitions en HTML brut
-    (`<LI class=def>`) ou sur une ligne indentée après un tiret, formes que
-    wiktextract ne reconnaît pas. Voir scripts/rescue.py.
-    """
-    return SOURCES / f"rescued-{code}.jsonl"
+    return [] if cfg.get("clean") else cfg["kaikki_sources"]
 
 
 def own_path(code):

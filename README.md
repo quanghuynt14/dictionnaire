@@ -1,11 +1,15 @@
 # dictionnaire
 
-Deux dictionnaires **vers le vietnamien** — français et anglais — pour
-Dictionary.app, et pour le web.
+Trois dictionnaires pour les Vietnamiens qui apprennent l'anglais et le
+français : Anh–Việt, Pháp–Việt et Việt–Pháp. Pour Dictionary.app, et pour
+l'app et le site [Reindoo](https://github.com/quanghuynt14/reindoo).
 
 Ils ne demandent rien à personne au moment où on les consulte : pas de modèle
-de langue, pas de requête réseau, pas de clé d'API. Le contenu est écrit par
-des humains, compilé une fois, et lu depuis le disque.
+de langue, pas de requête réseau, pas de clé d'API. Le contenu est compilé une
+fois, et lu depuis le disque.
+
+**Les entrées sont écrites par une IA**, Claude, puis relues par un second
+Claude. Aucun humain ne les a toutes relues : il reste sans doute des fautes.
 
 ## Installer
 
@@ -13,13 +17,13 @@ des humains, compilé une fois, et lu depuis le disque.
 curl -fsSL https://raw.githubusercontent.com/quanghuynt14/dictionnaire/HEAD/scripts/install.sh | sh
 ```
 
-Trente-quatre mégaoctets, une dizaine de secondes. Rien à compiler : un bundle
+Une dizaine de secondes. Rien à compiler : un bundle
 `.dictionary` est un dossier de **données**, pas un programme — ni Python, ni le
-DDK, ni Rosetta, ni les 190 Mo de sources, qui ne servent qu'à le *fabriquer*.
+DDK, ni Rosetta, ni les sources, qui ne servent qu'à le *fabriquer*.
 
 Il reste **une chose, à faire une seule fois**, et qu'aucun script ne peut faire
-à votre place : ouvrez Dictionnaire.app > Réglages, cochez « Pháp–Việt » et
-« Anh–Việt », et remontez-les au-dessus des dictionnaires d'Apple. Rien ne les
+à votre place : ouvrez Dictionnaire.app > Réglages, cochez « Pháp–Việt »,
+« Anh–Việt » et « Việt–Pháp », et remontez-les au-dessus des dictionnaires d'Apple. Rien ne les
 consultera avant.
 
 Ensuite, ⌃⌘D sur n'importe quel mot, n'importe où dans macOS.
@@ -71,56 +75,29 @@ saw       →  see
 
 Une forme qui mène à plusieurs mots ouvre **une page qui les porte tous** : la
 fenêtre de survol ne rend qu'une entrée par dictionnaire, et n'en montrer qu'un
-serait une demi-réponse. Chaque mot renvoie à l'article du Wiktionnaire dont il
-sort, pour vérifier une glose.
+serait une demi-réponse.
 
-## État
+## Les entrées
 
-**Phase 0 terminée**, sur tout le dump, dans les deux langues.
+Rien n'y vient du Wiktionnaire ni d'un autre dictionnaire : ni sens, ni
+exemples, ni prononciation, ni liens. Claude a écrit chaque entrée, un second
+Claude l'a relue.
 
-| | Pháp–Việt | Anh–Việt |
-|---|---|---|
-| vedettes | 46 160 | 119 108 |
-| sens | 79 607 | 190 647 |
-| — avec exemple traduit | **34 %** | **9 %** |
-| exemples | 45 995 | 27 401 |
-| formes fléchies | 240 788 | 199 674 |
-| pages de forme ambiguë | 10 488 | 23 056 |
-| clés | 281 174 | 295 929 |
-| bundle | 55,6 Mo | 53,1 Mo |
+| | Pháp–Việt | Việt–Pháp | Anh–Việt |
+|---|---|---|---|
+| vedettes | 9 733 | 9 364 | 9 205 |
+| fichier | `data/fr-vi.jsonl` | `data/vi-fr.jsonl` | `data/en-vi.jsonl` |
+| règles d'écriture | `data/frvi-brief.md` | `data/frvi-brief.md` | `data/envi-brief.md` |
 
-Les 9 % d'exemples côté anglais sont la faiblesse connue de ce dictionnaire, et
-elle vient de la source : le Wiktionnaire vietnamien documente bien mieux le
-français que l'anglais. Rien dans le pipeline ne peut la combler ; seule une
-autre source le pourrait.
+- `scripts/frvi.py` et `scripts/envi.py` : les rangs, les lots et le contrôle ;
+- `scripts/ipa_fr.py`, `scripts/ipa_en.py` : la prononciation, tirée de Lexique
+  et du CMUdict, puis corrigée ;
+- `scripts/emit_frvi.py` : ce que lisent l'app, le site, Dictionary.app et D1 ;
+- `data/histoires.jsonl` : les conversations de l'onglet « Trò chuyện ».
 
-Ses pages anglaises donnent souvent un sens rare en premier (« lake », une
-couleur), ou des fautes de frappe. Claude a relu les 3 000 mots les plus
-fréquents et en a corrigé 1 471, dans `data/edits-en.jsonl` ; un second Claude a
-vérifié. Aucun humain ne les a tous relus.
+Il n'y a que les mots courants. Un mot rare ne s'y trouve pas.
 
-Ce qui reste : `make sync`, la boucle qui ramène une correction faite sur le
-site jusque dans les bundles.
-
-### Pháp–Việt et Việt–Pháp, nos seules entrées
-
-Ces deux dictionnaires ne viennent plus du Wiktionnaire : ni sens, ni
-exemples, ni API, ni audio, ni liens. Claude a écrit chaque entrée à partir de
-preuves (sous-titres alignés d'OPUS, jamais recopiés), puis un second Claude
-l'a relue. Aucun humain ne les a relues une par une.
-
-- `data/fr-vi.jsonl`, `data/vi-fr.jsonl` : les entrées ; le format et les
-  règles sont dans `data/frvi-brief.md` ;
-- `scripts/frvi.py` : les rangs, les preuves, la fusion et le contrôle ;
-- `scripts/ipa_fr.py` : la prononciation française, tirée de Lexique et corrigée.
-- `scripts/emit_frvi.py` : ce que lisent l'app, le site, Dictionary.app et D1.
-
-| | Pháp–Việt | Việt–Pháp |
-|---|---|---|
-| vedettes | 9 713 | 9 362 |
-| clés qui mènent à une vedette | 87 007 | 7 624 |
-
-`make mongo LANG=fr` (ou `LANG=vi`) lance `emit_frvi.py`, pas `normalize.py`.
+`make mongo LANG=fr` (ou `vi`, `en`) lance `emit_frvi.py`, pas `normalize.py`.
 
 Une ligne `skip` n'est pas une entrée. Quand elle dit de quel mot elle est la
 forme, la graphie, l'abréviation ou la faute de frappe, elle devient une clé
@@ -224,8 +201,7 @@ pour le refaire, ou pour le modifier.
 make fetch                 # les sources, et data/sources.lock qui dit lesquelles
 make install               # → Pháp-Việt.dictionary
 make install LANG=en       # → Anh-Việt.dictionary
-make both                  # les deux
-make install TOP=3000      # une coupe, pour essayer
+make both                  # les trois
 ```
 
 Sur Apple Silicon, les binaires du DDK sont x86_64 :
@@ -239,7 +215,7 @@ make verify LANG=en   # le bundle installé sait-il y répondre ?  ← celui qui
 ## Fabriquer les archives
 
 ```bash
-make dist        # → dist/ : les deux .zip en ASCII, et install.sh
+make dist        # → dist/ : les trois .zip en ASCII, et install.sh
 make release     # publie une version datée sur GitHub
 ```
 
@@ -281,20 +257,16 @@ viennent jamais du même endroit.
 
 | | Source | Licence |
 |---|---|---|
-| fr, vi | nos entrées, écrites par Claude (`data/fr-vi.jsonl`, `data/vi-fr.jsonl`) | — |
-| en | [Wiktionnaire vietnamien](https://vi.wiktionary.org), section « Tiếng Anh », extrait par [kaikki.org](https://kaikki.org/viwiktionary/) | CC BY-SA 4.0 |
-| zh | idem, sections « Tiếng Quan Thoại » et « Tiếng Trung Quốc » ; puis le [Wiktionary anglais](https://en.wiktionary.org), section « Chinese » (et « Vietnamese » pour les lectures Hán Việt) | CC BY-SA 4.0 |
+| fr, vi, en | nos entrées, écrites par Claude | — |
+| fr | les notes « pour retenir » (`data/memo-fr.jsonl`), écrites d'après les étymologies des Wiktionnaires [français](https://fr.wiktionary.org) et [anglais](https://en.wiktionary.org) | CC BY-SA 4.0 |
+| zh | [Wiktionnaire vietnamien](https://vi.wiktionary.org), extrait par [kaikki.org](https://kaikki.org/viwiktionary/), sections « Tiếng Quan Thoại » et « Tiếng Trung Quốc » ; puis le [Wiktionary anglais](https://en.wiktionary.org), section « Chinese » (et « Vietnamese » pour les lectures Hán Việt) | CC BY-SA 4.0 |
 | zh | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (OpenSubtitles, zh_cn) pour le rang | CC BY-SA 4.0 |
 | zh | [OpenCC](https://github.com/BYVoid/OpenCC), table traditionnel → simplifié | Apache 2.0 |
 
-Pour l'anglais, des vedettes **glosées en vietnamien**, écrites par des
-humains, déjà en JSON. C'est tout l'intérêt de cette édition-là du Wiktionnaire.
-
 ### La morphologie
 
-kaikki n'en donne pas : **600 formes fléchies** dans le dump français, **8 014**
-dans l'anglais pour 119 166 vedettes. Chaque langue a donc son module, et c'est
-le seul endroit où les deux dictionnaires diffèrent vraiment.
+Les entrées ne donnent pas leurs formes fléchies. Chaque langue a donc son module, et c'est
+le seul endroit où les dictionnaires diffèrent vraiment.
 
 | | Source | Ce qu'elle donne |
 |---|---|---|
@@ -303,34 +275,7 @@ le seul endroit où les deux dictionnaires diffèrent vraiment.
 | en | exceptions de **WordNet 3.0** | 5 940 irréguliers, à la main |
 | en | **des règles** | pluriels, `-s`, `-ing`, `-ed`, `-er`, `-est` |
 | en | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) | la fréquence |
-
-### Les vedettes que wiktextract ne voit pas
-
-kaikki lit les définitions écrites en syntaxe MediaWiki — les lignes qui
-commencent par `#`. Une partie du Wiktionnaire vietnamien ne les écrit pas
-ainsi. L'import du *Free Vietnamese Dictionary Project* (`{{R:FVDP}}`) a posé
-des `<LI class=def>` en HTML brut, et d'autres pages mettent la définition sur
-une ligne indentée après un tiret. wiktextract n'y voit aucune glose et rend un
-sens vide.
-
-`normalize.py` écarte une entrée sans glose — à raison. Mais ces pages-là ne
-sont pas vides : elles sont mal balisées. Mesuré, **197 vedettes françaises
-(0,43 %) et 75 anglaises (0,06 %)**, dont « mélancolie », « dictionnaire »,
-« Asie », « français ».
-
-`scripts/rescue.py` relit leur wikitexte par l'API MediaWiki, quarante titres
-par requête, et en tire les gloses selon quatre formes rencontrées. **173 des
-197 françaises et 17 des 75 anglaises** rentrent ainsi.
-
-Ce qui reste dehors le mérite : « cocagne » n'a réellement que des exemples et
-aucune définition, et la page « appogiature » a été vandalisée — son titre de
-section est une obscénité vietnamienne, et il n'y a pas de définition dessous.
-
-Une règle en est sortie, et elle vaut au-delà de ce script : **une glose fausse
-est pire qu'une glose absente**. Le repli par puces rendait « IMNSHO, IMAO »
-comme sens de « IMHO » — c'étaient ses synonymes. Les puces ne sont donc lues
-que dans un bloc dont on sait qu'il porte une définition, alors qu'un `#`, qui
-n'est jamais une liste de synonymes, se lit partout.
+| en | [CMUdict](https://github.com/cmusphinx/cmudict) | la prononciation américaine |
 
 ### La même leçon, deux fois
 
@@ -357,26 +302,12 @@ redoublement de consonne ne s'applique qu'aux monosyllabes — « stop » →
 « stopped » se décide sur l'accent tonique, que rien ici ne connaît, et
 « visitted » serait une clé fausse.
 
-## base ⊕ edits
+## Corriger une entrée
 
-Un bundle `.dictionary` est compilé et en lecture seule : il n'existe pas de
-mise à jour incrémentale. Toute correction veut dire recompiler. D'où le
-découpage :
-
-```
-data/sources/     retéléchargeable, jamais dans git, épinglé par sources.lock
-data/edits-fr.jsonl  vos corrections, dans git, une ligne par entrée touchée
-build/lexicon-LL.jsonl base ⊕ edits — ce que lisent les deux émetteurs
-```
-
-Une retouche est un patch de fusion par `id`. Une ligne dont l'`id` n'existe pas
-crée l'entrée : c'est ainsi que `faire` est entré. **On n'y écrit que le sens** —
-`fît`, `ferions`, `faisions` sont arrivées seules, par Lexique.
-
-Les corrections faites depuis le site atterriront dans Mongo, et `make sync` les
-rapatriera ici avant de reconstruire. La conséquence à accepter : une correction
-est immédiate sur le site, et n'arrive dans Dictionary.app qu'au `sync` suivant.
-Aucun découpage ne change ça — le bundle est compilé.
+Un bundle `.dictionary` est compilé et en lecture seule : toute correction veut
+dire recompiler. On corrige la ligne du mot dans `data/fr-vi.jsonl`,
+`data/vi-fr.jsonl` ou `data/en-vi.jsonl`. L'app, le site et Dictionary.app la
+prennent à leur prochaine construction.
 
 ## Le découpage des entrées
 
@@ -388,7 +319,7 @@ Apple sait faire, et `d:title` décide de l'étiquette dans la liste de résulta
 « allions (aller) ».
 
 Ce que ça coûte : conjugaison produit 580 Mo de XML pour 2 000 verbes, parce que
-chaque forme réémet le paradigme. Ici, 70 Mo pour 46 000 vedettes.
+chaque forme réémet le paradigme.
 
 ### Sauf pour les formes ambiguës, qui ont leur page
 
