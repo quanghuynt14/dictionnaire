@@ -113,6 +113,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     force que le mot : `chuckle` n'est pas « cười khúc khích » (`giggle`), `cop`
     n'est pas d'abord « cớm ». Un sigle courant de même graphie (`MA` pour `ma`)
     peut être un sens, avec ses majuscules dans la précision.
+25. **Les couleurs se précisent** : `green` est « xanh lá », `blue` « xanh dương »,
+    jamais « xanh » tout seul, sauf quand la chose le dit (« trời xanh »).
 
 ## La relecture
 
