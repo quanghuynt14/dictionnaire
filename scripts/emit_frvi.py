@@ -2,7 +2,7 @@
 """Pháp–Việt, Việt–Pháp et Anh–Việt : le dictionnaire propre, nos seules entrées.
 
     data/fr-vi.jsonl, data/vi-fr.jsonl, data/en-vi.jsonl   les entrées, et les `skip`
-    data/frvi-rank-{fr,vi}.tsv, data/envi-rank.tsv         la fréquence
+    data/frvi-rank-{fr,vi}.tsv, data/envi-rank*.tsv        la fréquence
   -> build/lexicon-LL.jsonl, build/forms-LL.json   ce que lisent emit_apple et D1
      build/mongo-LL.ndjson                         ce que lisent l'app iOS et le site
 
@@ -191,7 +191,11 @@ def ranks(code, words):
             cols = line.rstrip("\n").split("\t")
             freq[cols[1]] = float(cols[4])
         seen = morph_en.frequency()
-        rarest = lambda w: min(seen.get(p, 0) for p in re.split(r"[ -]", w))
+        # Un composé vaut bien moins que ses morceaux : « know-how » n'est pas
+        # aussi courant que « how ».
+        def rarest(w):
+            parts = re.split(r"[ -]", w)
+            return min(seen.get(p, 0) for p in parts) / (100 if len(parts) > 1 else 1)
         # Le corpus coupe « don't » en deux : une contraction vaut son début.
         whole = lambda w: seen.get(w.split("'")[0], 0) / 4 if "'" in w[1:] else 0
         return {w: freq.get(w.lower()) or whole(w.lower()) or rarest(w.lower()) or 1.0 for w in words}
@@ -282,6 +286,14 @@ def emit(code):
         if names_one and not targets:
             unresolved.append(f"{word} ({reason})")
         silent += not names_one
+
+    # « short-term » se tape aussi « short term », et « long-standing » « longstanding ».
+    if code == "en":
+        lower = {w.lower() for w in heads | set(index)}
+        for word in sorted(w for w in heads if "-" in w):
+            for form in (word.replace("-", " "), word.replace("-", "")):
+                if form.lower() not in lower:
+                    index[form].setdefault(word, "cách viết khác")
 
     index = {form: [{"lemma": l, "analysis": a} for l, a in
                     sorted(targets.items(), key=lambda t: (-rank[t[0]], t[0]))]

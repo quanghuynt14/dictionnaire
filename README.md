@@ -85,7 +85,7 @@ Claude l'a relue.
 
 | | Pháp–Việt | Việt–Pháp | Anh–Việt |
 |---|---|---|---|
-| vedettes | 9 733 | 9 364 | 9 205 |
+| vedettes | 9 733 | 9 364 | 14 211 |
 | fichier | `data/fr-vi.jsonl` | `data/vi-fr.jsonl` | `data/en-vi.jsonl` |
 | règles d'écriture | `data/frvi-brief.md` | `data/frvi-brief.md` | `data/envi-brief.md` |
 
@@ -274,6 +274,7 @@ le seul endroit où les dictionnaires diffèrent vraiment.
 | en | exceptions de **WordNet 3.0** | 5 940 irréguliers, à la main |
 | en | **des règles** | pluriels, `-s`, `-ing`, `-ed`, `-er`, `-est` |
 | en | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) | la fréquence |
+| en | [wikipedia-word-frequency](https://github.com/IlyaSemenov/wikipedia-word-frequency) et les [listes de Peter Norvig](https://norvig.com/ngrams/) (Google Web 1T) | choisir les mots de l'écrit à ajouter ; rien n'en est copié |
 | en | [CMUdict](https://github.com/cmusphinx/cmudict) | la prononciation américaine |
 
 ### La même leçon, deux fois

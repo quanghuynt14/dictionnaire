@@ -63,6 +63,14 @@ MISSING = {
     "cybersecurity": "ˌsaɪbɚsəˈkjʊrəti", "cryptocurrency": "ˈkrɪptoʊˌkɝənsi", "powerpoint": "ˈpaʊɚˌpɔɪnt",
     "livestream": "ˈlaɪvˌstrim", "vlog": "vlɑɡ", "unfollow": "ˌʌnˈfɑloʊ", "unfriend": "ˌʌnˈfrɛnd",
     "touchscreen": "ˈtʌtʃˌskrin", "webcam": "ˈwɛbˌkæm",
+    "councillor": "ˈkaʊnsəlɚ", "honours": "ˈɑnɚz", "col": "kɑl", "footballer": "ˈfʊtˌbɔlɚ", "alp": "ælp",
+    "fundraise": "ˈfʌndˌreɪz", "prof": "prɑf", "motorway": "ˈmoʊtɚˌweɪ", "torus": "ˈtɔrəs", "tau": "taʊ",
+    "specialised": "ˈspɛʃəˌlaɪzd", "cricketer": "ˈkrɪkɪtɚ", "codex": "ˈkoʊˌdɛks", "sutra": "ˈsutrə", "sou": "su",
+    "shoal": "ʃoʊl", "cheerlead": "ˈtʃɪrˌlid", "shortlist": "ˈʃɔrtˌlɪst", "selector": "səˈlɛktɚ", "perm": "pɝm",
+    "metadata": "ˈmɛtəˌdeɪtə", "kink": "kɪŋk", "untitled": "ənˈtaɪtəld", "artiste": "ɑrˈtist", "vas": "væs",
+    "spitfire": "ˈspɪtˌfaɪɚ", "tun": "tʌn", "quarterfinal": "ˌkwɔrtɚˈfaɪnəl", "eff": "ɛf",
+    "disambiguation": "ˌdɪsæmˌbɪɡjuˈeɪʃən", "dragoon": "drəˈɡun", "smite": "smaɪt", "subspecies": "ˈsʌbˌspiʃiz",
+    "shrew": "ʃru", "rend": "rɛnd", "specie": "ˈspiʃi", "stamen": "ˈsteɪmən", "vend": "vɛnd", "whir": "wɝ",
 }
 # Les sigles et les mots à majuscules, tels qu'on les dit.
 SPELLED = {
@@ -75,6 +83,11 @@ SPELLED = {
     "HIV": "ˌeɪtʃˌaɪˈvi", "DJ": "ˈdiˌdʒeɪ", "VR": "ˌviˈɑr", "3D": "ˌθriˈdi", "USB": "ˌjuˌɛsˈbi",
     "ICU": "ˌaɪˌsiˈju", "SUV": "ˌɛsˌjuˈvi", "AC": "ˌeɪˈsi", "MRI": "ˌɛmˌɑrˈaɪ", "IP": "ˌaɪˈpi",
     "KO": "ˌkeɪˈoʊ", "PR": "ˌpiˈɑr", "HQ": "ˌeɪtʃˈkju", "ISIS": "ˈaɪsɪs",
+    "DC": "ˌdiˈsi", "BA": "ˌbiˈeɪ", "DA": "ˌdiˈeɪ", "NSA": "ˌɛnˌɛsˈeɪ", "DEA": "ˌdiˌiˈeɪ", "KGB": "ˌkeɪˌdʒiˈbi",
+    "PD": "ˌpiˈdi", "GI": "ˌdʒiˈaɪ", "MP": "ˌɛmˈpi", "MC": "ˌɛmˈsi", "AA": "ˌeɪˈeɪ", "CID": "ˌsiˌaɪˈdi",
+    "ETA": "ˌiˌtiˈeɪ", "BC": "ˌbiˈsi", "OS": "ˌoʊˈɛs", "CPS": "ˌsiˌpiˈɛs", "VAR": "ˌviˌeɪˈɑr", "SS": "ˌɛsˈɛs",
+    "II": "tu", "III": "θri", "IV": "fɔr", "VI": "sɪks", "VII": "ˈsɛvən", "VIII": "eɪt", "XII": "twɛlv",
+    "XIII": "ˌθɝˈtin", "XVI": "ˌsɪksˈtin",
 }
 
 
