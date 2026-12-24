@@ -191,6 +191,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     `honorary`), et le dire en note. Pas la paire « sự X, việc X » (règle 35).
 56. **« London »**, pas « Luân Đôn », dans les exemples. Et avant de donner à un singulier le sens
     de son pluriel (`premise` / `premises`), voir si le pluriel a déjà son entrée.
+57. **Les faits d'un exemple sont vrais** (dates, histoire, sciences), ou l'exemple n'en
+    affirme pas. Un étage se dit « tầng mười một », sans « thứ ».
 
 ## La relecture
 

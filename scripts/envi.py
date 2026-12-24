@@ -58,6 +58,9 @@ def lire(path):
             if len(s["vi"]) > 4 or len(s.get("fr", [])) > 3: fault("trop d'équivalents")
             if any(set("()/;") & set(x["w"]) for x in s["vi"]) or any(set("()/;") & set(x) for x in s.get("fr", [])):
                 fault("un équivalent n'a ni parenthèse, ni barre, ni point-virgule")
+            # « bão tuyết, trận bão tuyết » : le même mot, avec son classificateur (règle 35).
+            nu = [re.sub(r"^(con|cái|chiếc|cây|quả|trận|cơn|cuộc|câu|bệnh|sự|việc) (?=.)", "", x["w"]) for x in s["vi"]]
+            if len(set(nu)) < len(nu): fault(f"deux fois le même équivalent : {c[1]}")
             if not c[2] and any(x["pos"] == m[1] for x in e["senses"]): fault("deuxième sens de même nature sans précision")
             e["senses"].append(s)
         elif k == ">" and e["senses"]:
@@ -107,7 +110,11 @@ def main():
     if cmd == "poser":
         if faults: raise SystemExit("des fautes : rien n'est écrit")
         old = [json.loads(l) for l in open(OUT, encoding="utf-8")] if OUT.exists() else []
-        d = {e["word"]: e for e in old}; d.update({e["word"]: e for e in everything})
+        d = {e["word"]: e for e in old}
+        for e in everything:
+            # Reposer un lot ne change pas le jour où le mot est entré.
+            if d.get(e["word"], {}).get("added") and "added" in e: e["added"] = d[e["word"]]["added"]
+            d[e["word"]] = e
         order = {r[1]: int(r[0]) for r in rangs()}
         with open(OUT, "w", encoding="utf-8") as f:
             for e in sorted(d.values(), key=lambda e: order.get(e["word"].lower(), 10**9)): f.write(json.dumps(e, ensure_ascii=False) + "\n")
