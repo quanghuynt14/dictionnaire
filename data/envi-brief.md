@@ -189,6 +189,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     abstrait anglais devient un verbe (`the acquisition of…` : « mua lại… »), pas « việc… của… ».
 55. **Un mot qui ressemble au français : vérifier s'il est un faux ami** (`tract`, `partition`,
     `honorary`), et le dire en note. Pas la paire « sự X, việc X » (règle 35).
+56. **« London »**, pas « Luân Đôn », dans les exemples. Et avant de donner à un singulier le sens
+    de son pluriel (`premise` / `premises`), voir si le pluriel a déjà son entrée.
 
 ## La relecture
 
