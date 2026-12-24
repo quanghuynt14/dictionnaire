@@ -7,9 +7,7 @@ le français.
 ## Ce qu'on n'utilise pas
 
 **Aucun Wiktionnaire**, aucun autre dictionnaire, aucune recherche web, aucun
-sous-titre, aucune phrase de Tatoeba. Ne pas ouvrir `data/edits-en.jsonl`,
-`data/memo-*.jsonl`, ni `build/sens/` : ils contiennent du texte du
-Wiktionnaire. On écrit avec ce qu'on sait des langues.
+sous-titre, aucune phrase de Tatoeba. On écrit avec ce qu'on sait des langues.
 
 ## Le format d'un lot
 

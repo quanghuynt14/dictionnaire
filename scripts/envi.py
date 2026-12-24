@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Anh–Việt, nos seules entrées (data/envi-brief.md).
 
-  lots [taille]          coupe data/envi-rank.tsv en build/envi/in/NNN.txt
+  lots [taille]          coupe data/envi-rank.tsv et envi-rank-ecrit.tsv en build/envi/in/NNN.txt
   verifier <lot...>      contrôle des lots écrits (build/envi/NNN.txt)
   poser <lot...>         les ajoute à data/en-vi.jsonl, dans l'ordre des rangs
 """
@@ -17,7 +17,8 @@ WORD = re.compile(r"[^\W\d_]+(?:['’-][^\W\d_]+)*")
 
 
 def rangs():
-    return [l.rstrip("\n").split("\t") for l in open(ROOT / "data" / "envi-rank.tsv", encoding="utf-8")]
+    return [l.rstrip("\n").split("\t") for name in ("envi-rank.tsv", "envi-rank-ecrit.tsv")
+            for l in open(ROOT / "data" / name, encoding="utf-8")]
 
 
 def lots(size):
