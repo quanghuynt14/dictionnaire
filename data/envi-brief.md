@@ -183,6 +183,12 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
 52. **Une contraction** (`don't`, `she'd`) a une entrée : un sens par forme pleine
     (« she would », « she had »), l'équivalent vietnamien le plus simple, et une note qui
     donne la forme pleine. Une variante d'orthographe (`chilli`) renvoie à l'entrée.
+53. **« không chỉ » est ambigu dans une note** (« pas seulement » ou « ne désigne pas ») :
+    écrire « không có nghĩa là ». Et « tiểu sử của X » se lit « écrite par X » : « về X ».
+54. **Un mot de l'écrit se traduit par une phrase qu'un journal vietnamien écrirait.** Le nom
+    abstrait anglais devient un verbe (`the acquisition of…` : « mua lại… »), pas « việc… của… ».
+55. **Un mot qui ressemble au français : vérifier s'il est un faux ami** (`tract`, `partition`,
+    `honorary`), et le dire en note. Pas la paire « sự X, việc X » (règle 35).
 
 ## La relecture
 
