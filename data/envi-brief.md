@@ -195,6 +195,9 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     affirme pas. Un étage se dit « tầng mười một », sans « thứ ».
 58. **Le terme exact, pas le voisin** : `secretion` est « sự tiết », pas « sự bài tiết » ;
     `carbohydrate` n'est pas « tinh bột ». Un poste de joueur dit son sport (`linebacker`).
+59. **Trois pièges de lecture** : « nghi ngờ » suivi d'une phrase se lit « soupçonner que » : pour
+    `doubt that`, écrire « không tin rằng ». « sau khi sinh » se lit aussi « après avoir
+    accouché » : « khi mới chào đời ». « cứu cánh » n'est pas un secours, c'est un but.
 
 ## La relecture
 
