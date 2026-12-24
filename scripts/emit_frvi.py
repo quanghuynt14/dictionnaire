@@ -3,7 +3,6 @@
 
     data/fr-vi.jsonl, data/vi-fr.jsonl, data/en-vi.jsonl   les entrées, et les `skip`
     data/frvi-rank-{fr,vi}.tsv, data/envi-rank.tsv         la fréquence
-    data/memo-fr.jsonl                   les notes « pour retenir »
   -> build/lexicon-LL.jsonl, build/forms-LL.json   ce que lisent emit_apple et D1
      build/mongo-LL.ndjson                         ce que lisent l'app iOS et le site
 
@@ -28,7 +27,6 @@ import ipa_fr
 import morph_en
 import morph_fr
 import morph_vi
-import normalize
 import sources as S
 from frvi import spelling_key
 
@@ -301,7 +299,6 @@ def emit(code):
         "forms": sorted(by_lemma[r["word"]], key=str.lower),
         **({"pronominal": pronominal[r["word"]]} if r["word"] in pronominal else {}),
     } for r in written}
-    n_memos, orphans = normalize.apply_memos(entries, code)
     n_senses = sum(len(r["senses"]) for r in written)
     n_en = sum(bool(s.get(THIRD[code])) for r in written for s in r["senses"])
 
@@ -317,14 +314,12 @@ def emit(code):
     n_forms = 0
     with open(out, "w", encoding="utf-8") as f:
         for r in written:
-            memo = entries[f"{code}:{r['word']}"].get("memo")
             f.write(json.dumps({
                 "_collection": "dictionary", "word": r["word"],
                 "sourceLanguage": NAMES[code], "targetLanguage": NAMES[OTHER[code]],
                 "translated": translated_of(code, r), "explains": explains_of(code, r),
                 "rank": rank[r["word"]], "by": r["by"],
                 **({"ipa": ipa[r["word"]]} if ipa[r["word"]] else {}),
-                **({"memo": memo} if memo else {}),
             }, ensure_ascii=False) + "\n")
         for form, targets in index.items():
             n_forms += 1
@@ -343,8 +338,6 @@ def emit(code):
     for line in unresolved:
         print(f"      {line}")
     print(f"    {n_en:,} sens sur {n_senses:,} ont leur {'français' if code == 'en' else 'anglais'}")
-    if n_memos:
-        print(f"    {n_memos:,} notes pour retenir, {len(orphans):,} dont le mot n'a pas d'entrée")
     mute = [w for w in ipa if not ipa[w]]
     if sounds and mute:
         print(f"    sans prononciation : {', '.join(mute)}")

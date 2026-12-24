@@ -330,7 +330,6 @@ def main():
                 "rank": entry.get("rank", 0.0),
                 "edited": bool(entry.get("edited")),
                 # Ce qui aide à retenir le mot, quand quelqu'un l'a écrit.
-                **({"memo": entry["memo"]} if entry.get("memo") else {}),
                 # Trung–Việt : la lecture Hán Việt, la graphie traditionnelle
                 # et les autres graphies. `ipa` y porte le pinyin.
                 **{k: entry[k] for k in ("hanviet", "traditional", "variants")

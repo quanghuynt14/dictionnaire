@@ -258,7 +258,6 @@ viennent jamais du même endroit.
 | | Source | Licence |
 |---|---|---|
 | fr, vi, en | nos entrées, écrites par Claude | — |
-| fr | les notes « pour retenir » (`data/memo-fr.jsonl`), écrites d'après les étymologies des Wiktionnaires [français](https://fr.wiktionary.org) et [anglais](https://en.wiktionary.org) | CC BY-SA 4.0 |
 | zh | [Wiktionnaire vietnamien](https://vi.wiktionary.org), extrait par [kaikki.org](https://kaikki.org/viwiktionary/), sections « Tiếng Quan Thoại » et « Tiếng Trung Quốc » ; puis le [Wiktionary anglais](https://en.wiktionary.org), section « Chinese » (et « Vietnamese » pour les lectures Hán Việt) | CC BY-SA 4.0 |
 | zh | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (OpenSubtitles, zh_cn) pour le rang | CC BY-SA 4.0 |
 | zh | [OpenCC](https://github.com/BYVoid/OpenCC), table traditionnel → simplifié | Apache 2.0 |
