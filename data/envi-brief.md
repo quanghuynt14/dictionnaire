@@ -193,6 +193,8 @@ Registres : thân mật, thông tục, trang trọng, cổ, chuyên ngành, xúc
     de son pluriel (`premise` / `premises`), voir si le pluriel a déjà son entrée.
 57. **Les faits d'un exemple sont vrais** (dates, histoire, sciences), ou l'exemple n'en
     affirme pas. Un étage se dit « tầng mười một », sans « thứ ».
+58. **Le terme exact, pas le voisin** : `secretion` est « sự tiết », pas « sự bài tiết » ;
+    `carbohydrate` n'est pas « tinh bột ». Un poste de joueur dit son sport (`linebacker`).
 
 ## La relecture
 
