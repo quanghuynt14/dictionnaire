@@ -109,7 +109,10 @@ def poser(paths):
             out.append(line)
         if words:
             sys.exit(f"{code} : pas d'entrée pour {', '.join(list(words)[:9])}. Rien n'est écrit.")
-        FILES[code].write_text("".join(out), encoding="utf-8")
+        # D'un seul geste : un relecteur peut lire le fichier au même moment.
+        temp = FILES[code].with_suffix(".tmp")
+        temp.write_text("".join(out), encoding="utf-8")
+        temp.replace(FILES[code])
         print(f"{code} : {n:,} sens ont leur anglais")
 
 
