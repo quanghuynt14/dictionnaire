@@ -40,6 +40,19 @@ BY_HAND = {
 
 # Les mots que le CMUdict n'a pas, écrits à la main, dans sa notation.
 MISSING = {
+    "titty": "ˈtɪti", "racecourse": "ˈreɪsˌkɔrs", "postcode": "ˈpoʊstˌkoʊd", "plat": "plæt",
+    "paparazzo": "ˌpɑpəˈrɑtsoʊ", "papyrus": "pəˈpaɪrəs", "decal": "ˈdiˌkæl", "batsman": "ˈbætsmən",
+    "midfield": "ˈmɪdˌfild", "cookery": "ˈkʊkɚi", "dismount": "dɪsˈmaʊnt", "stingray": "ˈstɪŋˌreɪ",
+    "netball": "ˈnɛtˌbɔl", "decrypt": "dɪˈkrɪpt", "mahjong": "ˌmɑˈʒɔŋ", "prophesy": "ˈprɑfəˌsaɪ",
+    "windscreen": "ˈwɪndˌskrin", "coursework": "ˈkɔrsˌwɝk", "tangy": "ˈtæŋi", "bachelorette": "ˌbætʃələˈrɛt",
+    "trawl": "trɔl", "bodybuilding": "ˈbɑdiˌbɪldɪŋ", "subtropical": "ˌsʌbˈtrɑpɪkəl", "confessor": "kənˈfɛsɚ",
+    "hairpin": "ˈhɛrˌpɪn", "worshipper": "ˈwɝʃəpɚ", "sentient": "ˈsɛnʃənt", "cryptography": "krɪpˈtɑɡrəfi",
+    "housemate": "ˈhaʊsˌmeɪt", "watchtower": "ˈwɑtʃˌtaʊɚ", "neurotransmitter": "ˌnʊroʊˈtrænzmɪtɚ",
+    "tramway": "ˈtræmˌweɪ", "cuckold": "ˈkʌkəld", "rickshaw": "ˈrɪkˌʃɔ", "gramophone": "ˈɡræməˌfoʊn",
+    "lodger": "ˈlɑdʒɚ", "glyph": "ɡlɪf", "elliptic": "ɪˈlɪptɪk", "testis": "ˈtɛstɪs", "swordsman": "ˈsɔrdzmən",
+    "fascia": "ˈfæʃə", "outcrop": "ˈaʊtˌkrɑp", "redeemer": "rɪˈdimɚ", "jamboree": "ˌdʒæmbəˈri",
+    "atelier": "ˌætəlˈjeɪ", "vizier": "vəˈzɪr", "expat": "ˈɛksˌpæt", "luminosity": "ˌluməˈnɑsəti",
+    "bodywork": "ˈbɑdiˌwɝk",
     "aah": "ɑ", "indistinctly": "ˌɪndɪˈstɪŋktli", "ahem": "əˈhɛm", "ew": "iu", "lakh": "læk", "shush": "ʃʌʃ",
     "raja": "ˈrɑdʒə", "whinny": "ˈwɪni", "fa": "fɑ", "crore": "krɔr", "yakuza": "jəˈkuzə", "dork": "dɔrk",
     "turd": "tɝd", "tsk": "tɪsk", "milord": "mɪˈlɔrd", "vocalizing": "ˈvoʊkəˌlaɪzɪŋ", "fatso": "ˈfætsoʊ",

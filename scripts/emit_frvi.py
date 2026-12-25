@@ -3,6 +3,7 @@
 
     data/fr-vi.jsonl, data/vi-fr.jsonl, data/en-vi.jsonl   les entrées, et les `skip`
     data/frvi-rank-{fr,vi}.tsv, data/envi-rank*.tsv        la fréquence
+    data/frvi-rank-ecrit-{fr,vi}.tsv                       celle qu'on estime (rangs.py)
   -> build/lexicon-LL.jsonl, build/forms-LL.json   ce que lisent emit_apple et D1
      build/mongo-LL.ndjson                         ce que lisent l'app iOS et le site
 
@@ -202,6 +203,11 @@ def ranks(code, words):
     for line in open(S.ROOT / "data" / f"frvi-rank-{code}.tsv", encoding="utf-8"):
         cols = line.rstrip("\n").split("\t")
         freq[cols[1]] = float(cols[3])
+    # Les vedettes que les sous-titres n'ont pas (bún, smartphone) : une
+    # fréquence estimée par scripts/rangs.py, sur celle de leurs traductions.
+    for line in open(S.ROOT / "data" / f"frvi-rank-ecrit-{code}.tsv", encoding="utf-8"):
+        w, n = line.rstrip("\n").split("\t")
+        freq.setdefault(w, float(n))
     if code == "vi":
         spelled = {}
         for w, n in freq.items():
