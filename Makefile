@@ -1,5 +1,6 @@
-# Trois dictionnaires, un seul code. `make install` bâtit Pháp–Việt,
-# `LANG=en` Anh–Việt, `LANG=vi` Việt–Pháp, et `make both` les trois.
+# Quatre dictionnaires, un seul code. `make install` bâtit Pháp–Việt,
+# `LANG=en` Anh–Việt, `LANG=vi` Việt–Pháp, `LANG=va` Việt–Anh, et
+# `make both` les quatre.
 LANG               ?= fr
 TOP                ?= all
 
@@ -8,7 +9,7 @@ DICT_SRC_PATH       = src/$(LANG).xml
 CSS_PATH            = src/entry.css
 PLIST_PATH          = src/Info-$(LANG).plist
 
-# Les trois dictionnaires ne sont faits que de nos entrées : emit_frvi.py écrit
+# Ces dictionnaires ne sont faits que de nos entrées : emit_frvi.py écrit
 # d'un coup le lexique et le NDJSON, sans normalize.py ni emit_mongo.py.
 CLEAN               = $(filter fr vi en,$(LANG))
 
@@ -29,6 +30,7 @@ both:
 	@$(MAKE) --no-print-directory install LANG=fr
 	@$(MAKE) --no-print-directory install LANG=en
 	@$(MAKE) --no-print-directory install LANG=vi
+	@$(MAKE) --no-print-directory install LANG=va
 
 # Les outils de compilation d'Apple sont x86_64 : sur Apple Silicon il faut
 #   softwareupdate --install-rosetta --agree-to-license
@@ -40,7 +42,12 @@ fetch:
 	python3 scripts/fetch.py
 
 normalize:
+ifeq ($(LANG),va)
+	@python3 scripts/emit_frvi.py --lang vi
+	@python3 scripts/emit_va.py
+else
 	@$(if $(CLEAN),python3 scripts/emit_frvi.py --lang $(LANG),python3 scripts/normalize.py --lang $(LANG) $(if $(filter all,$(TOP)),--all,--top $(TOP)))
+endif
 
 xml: normalize
 	python3 scripts/emit_apple.py --lang $(LANG)
@@ -139,7 +146,7 @@ DIST = dist
 
 dist:
 	@mkdir -p $(DIST)
-	@for lang in fr en vi; do \
+	@for lang in fr en vi va; do \
 		name=$$(python3 -c "import sys;sys.path.insert(0,'scripts');import sources;print(sources.lang('$$lang')['bundle'])"); \
 		slug=$$(python3 -c "import sys;sys.path.insert(0,'scripts');import sources;print(sources.lang('$$lang')['slug'])"); \
 		src="$(DESTINATION_FOLDER)/$$name.dictionary"; \
@@ -168,7 +175,7 @@ release: dist
 	@v=$$(date +%Y.%m.%d); \
 	notes=$$(mktemp); \
 	{ \
-		echo "Pháp–Việt, Anh–Việt et Việt–Pháp pour Dictionary.app."; \
+		echo "Pháp–Việt, Anh–Việt, Việt–Pháp et Việt–Anh pour Dictionary.app."; \
 		echo; \
 		echo "## Installer"; \
 		echo; \
@@ -176,7 +183,7 @@ release: dist
 		echo "curl -fsSL https://raw.githubusercontent.com/quanghuynt14/dictionnaire/HEAD/scripts/install.sh | sh"; \
 		echo '```'; \
 		echo; \
-		echo "Puis cochez « Pháp–Việt », « Anh–Việt » et « Việt–Pháp » dans Dictionnaire.app > Réglages."; \
+		echo "Puis cochez « Pháp–Việt », « Anh–Việt », « Việt–Pháp » et « Việt–Anh » dans Dictionnaire.app > Réglages."; \
 	} > "$$notes"; \
 	if gh release view "v$$v" >/dev/null 2>&1; then \
 		gh release upload "v$$v" $(DIST)/*.zip $(DIST)/install.sh --clobber; \

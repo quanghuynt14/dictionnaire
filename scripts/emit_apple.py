@@ -117,7 +117,7 @@ def blocks_html(entry, indent="    "):
         # Un bloc qui n'est pas dans la langue du dictionnaire le dit : un
         # bloc anglais dans Việt–Pháp ou Pháp–Việt, français dans Anh–Việt.
         mark = {"en": "EN", "fr": "FR"}.get(block.get("gloss_lang"))
-        if mark and block.get("gloss_lang") != {"vi": "fr"}.get(entry.get("lang")):
+        if mark and block.get("gloss_lang") != {"vi": "fr", "va": "en"}.get(entry.get("lang")):
             label = f"{label} · {mark}" if label else mark
         p.append(f'{indent}<div class="block">')
         if label:
@@ -223,9 +223,10 @@ def merged_body(form, members):
     viens de lire », et deux vedettes y répondent. *Quelle case* de quel verbe
     est une autre question, et elle a déjà son dictionnaire sur la même machine.
     """
+    count = "words" if members[0].get("lang") == "va" else "mots"
     p = ['  <div class="entry">',
          f'    <h1 class="headword">{e(form)}</h1>',
-         f'    <div class="ambig">{len(members)} mots</div>']
+         f'    <div class="ambig">{len(members)} {count}</div>']
     for entry in members:
         p.append('    <div class="member">')
         p.append(f'      <h2 class="member-head">{e(entry["headword"])}</h2>')

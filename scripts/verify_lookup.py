@@ -48,6 +48,8 @@ PROBES = {
     "vi": ["ăn", "an", "tham nhũng", "tham nhung", "hoà", "hòa", "khoẻ",
            "nợ", "biết", "gởi"],
 }
+# Việt–Anh a les vedettes de Việt–Pháp.
+PROBES["va"] = PROBES["vi"]
 
 cf = ctypes.CDLL(ctypes.util.find_library("CoreFoundation"))
 cs = ctypes.CDLL(ctypes.util.find_library("CoreServices"))

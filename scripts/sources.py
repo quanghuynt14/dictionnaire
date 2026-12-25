@@ -84,6 +84,23 @@ LANGS = {
             "Fréquences comptées dans OpenSubtitles 2018 (OPUS)",
         ],
     },
+    # Les mêmes vedettes, traduites en anglais (emit_va.py). Pour Dictionary.app
+    # seulement : l'app et la base lisent l'anglais dans le lexique de « vi ».
+    "va": {
+        "name": "Việt–Anh",
+        "bundle": "Việt-Anh",
+        "slug": "viet-anh",
+        "identifier": "fr.huy.viet-anh",
+        "clean": True,
+        # Rien à télécharger ni à compiler par emit_lexicon : voir emit_va.py.
+        "optional": True,
+        "morphology": "morph_vi",
+        "credits": [
+            "Entries and examples written by Claude (Anthropic), reviewed by a "
+            "second Claude",
+            "Frequencies counted in OpenSubtitles 2018 (OPUS)",
+        ],
+    },
     # Des vedettes chinoises (mandarin), glosées en vietnamien.
     #
     # Même méthode que Việt–Pháp : le Wiktionnaire vietnamien d'abord, c'est

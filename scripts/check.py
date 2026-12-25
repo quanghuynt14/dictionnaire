@@ -45,6 +45,8 @@ PROBES = {
     "vi": ["ăn", "an", "tham nhũng", "tham nhung", "hoà", "hòa", "khoẻ",
            "nợ", "biết", "gởi"],
 }
+# Việt–Anh a les vedettes de Việt–Pháp.
+PROBES["va"] = PROBES["vi"]
 
 
 def entries_of(xml):

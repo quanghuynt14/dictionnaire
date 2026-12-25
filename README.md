@@ -1,7 +1,7 @@
 # dictionnaire
 
-Trois dictionnaires pour les Vietnamiens qui apprennent l'anglais et le
-français : Anh–Việt, Pháp–Việt et Việt–Pháp. Pour Dictionary.app, et pour
+Quatre dictionnaires pour les Vietnamiens qui apprennent l'anglais et le
+français : Anh–Việt, Pháp–Việt, Việt–Anh et Việt–Pháp. Pour Dictionary.app, et pour
 l'app et le site [Reindoo](https://github.com/quanghuynt14/reindoo).
 
 Ils ne demandent rien à personne au moment où on les consulte : pas de modèle
@@ -23,7 +23,8 @@ DDK, ni Rosetta, ni les sources, qui ne servent qu'à le *fabriquer*.
 
 Il reste **une chose, à faire une seule fois**, et qu'aucun script ne peut faire
 à votre place : ouvrez Dictionnaire.app > Réglages, cochez « Pháp–Việt »,
-« Anh–Việt » et « Việt–Pháp », et remontez-les au-dessus des dictionnaires d'Apple. Rien ne les
+« Anh–Việt », « Việt–Pháp » et « Việt–Anh », ou seulement ceux qui vous servent,
+et remontez-les au-dessus des dictionnaires d'Apple. Rien ne les
 consultera avant.
 
 Ensuite, ⌃⌘D sur n'importe quel mot, n'importe où dans macOS.
@@ -93,6 +94,8 @@ Claude l'a relue.
 - `scripts/ipa_fr.py`, `scripts/ipa_en.py` : la prononciation, tirée de Lexique
   et du CMUdict, puis corrigée ;
 - `scripts/emit_frvi.py` : ce que lisent l'app, le site, Dictionary.app et D1 ;
+- `scripts/emit_va.py` : Việt–Anh pour Dictionary.app, tiré de l'anglais que
+  porte déjà `data/vi-fr.jsonl` ;
 - `data/histoires.jsonl` : les conversations de l'onglet « Trò chuyện ».
 
 Il n'y a que les mots courants. Un mot rare ne s'y trouve pas.

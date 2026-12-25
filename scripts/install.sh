@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# Installe les dictionnaires Pháp–Việt, Anh–Việt et Việt–Pháp sur ce Mac.
+# Installe les dictionnaires Pháp–Việt, Anh–Việt, Việt–Pháp et Việt–Anh sur ce Mac.
 #
 #   curl -fsSL https://raw.githubusercontent.com/quanghuynt14/dictionnaire/HEAD/scripts/install.sh | sh
 #
@@ -50,7 +50,7 @@ if [ -z "$SOURCE_DIR" ]; then
   # Noms ASCII : GitHub remplace tout caractère non-ASCII du nom d'un fichier
   # de version par un point — « Pháp-Việt.dictionary.zip » y est stocké
   # « Phap-Vi.t.dictionary.zip » — et l'URL accentuée rend alors 404.
-  for slug in phap-viet anh-viet viet-phap; do
+  for slug in phap-viet anh-viet viet-phap viet-anh; do
     echo "    ↓ $slug"
     if ! curl -fsSL -o "$SOURCE_DIR/$slug.dictionary.zip" \
         "https://github.com/$REPO/releases/latest/download/$slug.dictionary.zip"; then
@@ -121,8 +121,8 @@ cat <<'MSG'
   Installé dans ~/Library/Dictionaries.
 
   Il reste une chose, et aucun script ne peut la faire à votre place :
-  ouvrez Dictionnaire.app > Réglages, cochez « Pháp–Việt », « Anh–Việt » et « Việt–Pháp »,
-  puis remontez-les au-dessus des dictionnaires d'Apple.
+  ouvrez Dictionnaire.app > Réglages, cochez « Pháp–Việt », « Anh–Việt », « Việt–Pháp »
+  et « Việt–Anh » — ou seulement ceux qui vous servent —, puis remontez-les au-dessus des dictionnaires d'Apple.
 
   Ensuite, ⌃⌘D sur n'importe quel mot, n'importe où.
 MSG
