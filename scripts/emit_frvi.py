@@ -119,7 +119,9 @@ def gloss_of(code, sense):
 
 
 def examples_of(code, sense):
-    return [{"src": x[code], "tr": x[OTHER[code]]} for x in sense.get("examples") or []]
+    """Les phrases ; `en`, la même en anglais, n'existe que côté vietnamien."""
+    return [{"src": x[code], "tr": x[OTHER[code]], **({"en": x["en"]} if code == "vi" and x.get("en") else {})}
+            for x in sense.get("examples") or []]
 
 
 def translated_of(code, entry):
@@ -150,7 +152,8 @@ def explains_of(code, entry):
         out.append({
             "explain": f"({sense['pos']}) {labels}{gloss}",
             "synonyms": [], "antonyms": [],
-            "exampleSentences": [{"sourceSentence": x["src"], "targetTranslation": x["tr"]}
+            "exampleSentences": [{"sourceSentence": x["src"], "targetTranslation": x["tr"],
+                                  **({"also": x["en"]} if "en" in x else {})}
                                  for x in examples_of(code, sense)],
             "source": "reindoo",
             **({"note": note} if note else {}),
