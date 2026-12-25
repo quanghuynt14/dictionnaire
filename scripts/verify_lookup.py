@@ -279,6 +279,15 @@ def main():
                 f"d'aucune des vedettes atteintes ({', '.join(candidates)})")
             mark = "✗"
 
+        # Việt–Pháp montre aussi l'anglais : le sens, et la phrase d'exemple.
+        if code == "vi" and hit:
+            sense = lexicon[hit]["blocks"][0]["senses"][0]
+            wanted = [sense.get("en")] + [x.get("en") for x in sense["examples"]]
+            absent = [w for w in wanted if w and w not in text]
+            if absent:
+                problems.append(f"« {form} » : l'anglais manque dans la page ({absent[0]})")
+                mark = "✗"
+
         for head in sorted(expected):
             how = next((x["analysis"] for x in forms_index.get(form, [])
                         if x["lemma"] == head), None)

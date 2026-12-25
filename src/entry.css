@@ -101,6 +101,22 @@
   color: #4a4a4a;
 }
 
+/* L'anglais, dans Việt–Pháp : sous le français, dans une autre teinte, pour
+   qu'on ne lise pas les deux langues comme une seule phrase. */
+.en, .ex-en {
+  display: block;
+  color: #3f6480;
+}
+
+.en { font-size: 0.95em; }
+.ex-en { font-size: 0.88em; }
+
+.en-mark {
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
 /* --- la page d'une forme ambiguë ---------------------------------------- */
 
 /* « allions » est nous-allions d'aller et nous-allions d'allier. La fenêtre de
@@ -216,6 +232,7 @@
 @media (prefers-color-scheme: dark) {
   .ipa, .forms-ref, .about { color: #9a9a9a; }
   .sub { color: #b0b0b0; }
+  .en, .ex-en { color: #8fb8d6; }
   .ex-vi { color: #b8b8b8; }
   .pos, .rel-label, .edited, .ambig { color: #d0a85f; }
   .source a { color: #d0a85f; }

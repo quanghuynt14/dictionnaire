@@ -135,6 +135,12 @@ def blocks_html(entry, indent="    "):
             p.append(f'{indent}      <span class="gloss">{e(sense["gloss"])}</span>')
             for extra in sense.get("sub", []):
                 p.append(f'{indent}      <span class="sub">{e(extra)}</span>')
+            # Le même sens en anglais, dans Việt–Pháp seulement : ailleurs, `en`
+            # n'est pas la langue qu'on vient chercher (dans Anh–Việt, c'est
+            # même du français).
+            english = entry.get("lang") == "vi"
+            if english and sense.get("en"):
+                p.append(f'{indent}      <span class="en"><span class="en-mark">EN</span> {e(sense["en"])}</span>')
             if sense.get("note"):
                 p.append(f'{indent}      <span class="sub">{e(sense["note"])}</span>')
             if sense.get("examples"):
@@ -142,6 +148,8 @@ def blocks_html(entry, indent="    "):
                 for ex in sense["examples"]:
                     tr = (f'<span class="ex-vi">{e(ex["tr"])}</span>'
                           if ex.get("tr") else "")
+                    if english and ex.get("en"):
+                        tr += f'<span class="ex-en">{e(ex["en"])}</span>'
                     p.append(f'{indent}        <li><span class="ex-src">{e(ex["src"])}</span>{tr}</li>')
                 p.append(f'{indent}      </ul>')
             p.append(f'{indent}    </li>')

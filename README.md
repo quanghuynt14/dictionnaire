@@ -85,7 +85,7 @@ Claude l'a relue.
 
 | | Pháp–Việt | Việt–Pháp | Anh–Việt |
 |---|---|---|---|
-| vedettes | 9 733 | 9 364 | 14 211 |
+| vedettes | 10 182 | 9 805 | 15 850 |
 | fichier | `data/fr-vi.jsonl` | `data/vi-fr.jsonl` | `data/en-vi.jsonl` |
 | règles d'écriture | `data/frvi-brief.md` | `data/frvi-brief.md` | `data/envi-brief.md` |
 
