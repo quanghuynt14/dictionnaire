@@ -13,7 +13,7 @@ La liste d'un lot est build/nouveaux/in/<lot>.txt. Le format d'une entrée :
   # mot ~ raison
 
 Côté Việt–Pháp, la nature est en français et sans genre : « - Nom | canicule | | heat wave »,
-« > vietnamien = français ».
+« > vietnamien = français = anglais ».
 """
 import datetime, json, os, pathlib, re, sys, unicodedata
 
@@ -73,8 +73,12 @@ def lire(path):
         elif k == ">" and e["senses"]:
             a, sep, b = rest.partition(" = ")
             if not sep or not b.strip(): fault("exemple sans traduction", n); continue
+            b, _, anglais = b.partition(" = ")
+            if (code == "vi") != bool(anglais.strip()): fault("la phrase anglaise va avec chaque exemple Việt–Pháp, et là seulement", n)
             if len(WORD.findall(a if code == "fr" else b)) > 12: fault("exemple de plus de douze mots", n)
-            e["senses"][-1]["examples"].append({code: a.strip(), OTHER[code]: b.strip(), "source": "claude"})
+            x = {code: a.strip(), OTHER[code]: b.strip(), "source": "claude"}
+            if anglais: x["en"] = anglais.strip()
+            e["senses"][-1]["examples"].append(x)
         elif k == "!" and e["senses"]:
             if e["senses"][-1]["note"]: fault("deux notes", n)
             e["senses"][-1]["note"] = rest
