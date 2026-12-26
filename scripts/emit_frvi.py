@@ -251,6 +251,13 @@ def morphology(code, written):
     rows = {r["word"]: [{"pos": KAIKKI_POS[p]} for p in dict.fromkeys(s["pos"] for s in r["senses"]) if p in KAIKKI_POS]
             for r in written}
     built, _ = morph_en.build(rows)
+    # « freaked », « consisted » : le verbe ne vit que dans sa locution (freak out).
+    seen, known = morph_en.frequency(), {form for form, _, _ in built} | set(rows)
+    built += [(form, r["word"], morph_en.LABELS[slot]) for r in written
+              if {"pos": "verb"} not in rows[r["word"]]
+              and any(s["pos"] == "Cụm từ" and (s.get("hint") or "").startswith(r["word"] + " ") for s in r["senses"])
+              for slot in ("3sg", "ed", "ing") for form in morph_en.RULES[slot](r["word"])
+              if form not in known and seen.get(form, 0) >= 100]
     # Les règles s'arrêtent aux minuscules : Americans, Mondays.
     built += [(form, r["word"], morph_en.LABELS["pl"]) for r in written
               if re.fullmatch(r"[A-Z][a-z]+", r["word"])

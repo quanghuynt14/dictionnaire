@@ -186,7 +186,7 @@ INVARIANT = set("""let hit shut set cut split upset offset put cast cost hurt bu
 # Ce que WordNet oublie, et qu'on tape tous les jours.
 MISSING = [
     ("women", "woman", "pl"),
-    ("does", "do", "s"),
+    ("does", "do", "3sg"),
     ("ones", "one", "pl"), ("tens", "ten", "pl"), ("hundreds", "hundred", "pl"),
     ("thousands", "thousand", "pl"), ("millions", "million", "pl"),
     ("billions", "billion", "pl"), ("trillions", "trillion", "pl"),
