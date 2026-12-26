@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""L'anglais des phrases d'exemple de Việt–Pháp, écrit par lots.
+"""L'anglais des phrases d'exemple de Việt–Pháp et de Pháp–Việt, écrit par lots.
 
     python3 scripts/exemples.py couper 5              les cinq lots suivants, dans build/exemples/in/
     python3 scripts/exemples.py verifier 001 002      ne change rien
     python3 scripts/exemples.py poser 001 002
+    python3 scripts/exemples.py fr couper 5           de même pour Pháp–Việt, dans build/exemples-fr/
 
 Un lot tient 300 phrases, dans l'ordre du fichier : les mots courants d'abord.
-Ligne donnée : clé, phrase vietnamienne, phrase française, sens du mot en anglais, séparés
+Ligne donnée : clé, phrase à traduire, sa traduction (française ou vietnamienne), sens du mot en anglais, séparés
 par des tabulations. Ligne rendue, dans build/exemples/NNN.txt : la clé, une
 tabulation, la phrase anglaise. La clé est « mot·sens·exemple ».
 """
@@ -17,8 +18,10 @@ import sys
 
 import sources as S
 
-FILE = S.ROOT / "data" / "vi-fr.jsonl"
-DIR = S.ROOT / "build" / "exemples"
+SIDE = "fr" if sys.argv[1:2] == ["fr"] else "vi"
+OTHER = {"vi": "fr", "fr": "vi"}[SIDE]
+FILE = S.ROOT / "data" / f"{SIDE}-{OTHER}.jsonl"
+DIR = S.ROOT / "build" / ("exemples" if SIDE == "vi" else "exemples-fr")
 SIZE = 300
 VIETNAMESE = re.compile(r"[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]", re.I)
 
@@ -49,7 +52,7 @@ def couper(n):
             break
         name = f"{len(cut) + i + 1:03d}"
         (DIR / "in" / f"{name}.txt").write_text("".join(
-            "\t".join([k, x["vi"], x["fr"], ", ".join(s.get("en", []))]) + "\n" for k, s, x in lot), encoding="utf-8")
+            "\t".join([k, x[SIDE], x[OTHER], ", ".join(s.get("en", []))]) + "\n" for k, s, x in lot), encoding="utf-8")
         print(name, len(lot), "phrases, de", lot[0][0], "à", lot[-1][0])
     print(max(0, len(left) - n * SIZE), "phrases restent à couper")
 
@@ -71,7 +74,8 @@ def verifier(names):
             given[r[0]] = en
             if r[0] not in source:
                 continue
-            vi, fr = source[r[0]][1:3]
+            src, tr = source[r[0]][1:3]
+            vi, fr = (src, tr) if SIDE == "vi" else (tr, src)
             if len(en.split()) > 22:
                 fault("phrase trop longue")
             if en == fr and len(en.split()) > 2:
@@ -81,8 +85,8 @@ def verifier(names):
                 fault("du vietnamien dans l'anglais")
             if re.search("[«»]", en):
                 fault("guillemets anglais : \" \"")
-            if (vi[-1] == "?") != (en.rstrip("\"")[-1] == "?"):
-                print(f"  à revoir  {r[0]} : question d'un seul côté : {vi} / {en}")
+            if (src[-1] == "?") != (en.rstrip("\"")[-1] == "?"):
+                print(f"  à revoir  {r[0]} : question d'un seul côté : {src} / {en}")
         print(name, len(got), "phrases")
     print("\n".join(bad[:60]))
     print(len(bad), "faute(s)")
@@ -97,7 +101,7 @@ def poser(names):
     # Une entrée corrigée depuis la coupe peut avoir changé de phrase.
     asked = {r[0]: r[1] for name in names for r in read(DIR / "in" / f"{name}.txt")}
     for key, _, x in sentences(entries):
-        if key in given and asked[key] == x["vi"]:
+        if key in given and asked[key] == x[SIDE]:
             x["en"] = given.pop(key)
             n += 1
     for key in given:
@@ -109,7 +113,8 @@ def poser(names):
 
 
 if __name__ == "__main__":
-    cmd, args = (sys.argv + [""])[1], sys.argv[2:]
+    argv = sys.argv[2 if SIDE == "fr" else 1:] + [""]
+    cmd, args = argv[0], argv[1:-1]
     if cmd == "couper" and len(args) == 1:
         couper(int(args[0]))
     elif cmd == "verifier" and args:
