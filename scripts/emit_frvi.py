@@ -296,6 +296,15 @@ def emit(code):
             unresolved.append(f"{word} ({reason})")
         silent += not names_one
 
+    # « neighbours », « realised » : les formes d'une graphie qui n'a pas d'entrée.
+    if code == "en":
+        rows_of = {r["word"]: r for r in written}
+        spelled = {word: next(iter(index[word])) for word in skips
+                   if list(index.get(word, {}).values()) == ["cách viết khác"]}
+        for form, word, analysis in morphology("en", [{**rows_of[t], "word": w} for w, t in spelled.items()]):
+            if form not in heads and form not in index and not analysis.startswith("so sánh"):
+                index[form].setdefault(spelled[word], analysis)
+
     # « short-term » se tape aussi « short term », et « long-standing » « longstanding ».
     if code == "en":
         lower = {w.lower() for w in heads | set(index)}

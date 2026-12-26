@@ -280,6 +280,12 @@ GRAMMAR = {
     "sienne": ("sien", FS), "siens": ("sien", MP), "siennes": ("sien", FP),
     "nôtres": ("nôtre", PL), "vôtres": ("vôtre", PL), "chacune": ("chacun", FS),
     "nulle": ("nul", FS),
+    "ils": ("il", MP), "elles": ("elle", FP),
+    "j'": ("je", "rút gọn"), "m'": ("me", "rút gọn"), "t'": ("te", "rút gọn"),
+    "s'": ("se", "rút gọn"), "c'": ("ce", "rút gọn"), "qu'": ("que", "rút gọn"),
+    "jusqu'": ("jusque", "rút gọn"), "lorsqu'": ("lorsque", "rút gọn"),
+    "puisqu'": ("puisque", "rút gọn"), "quoiqu'": ("quoique", "rút gọn"),
+    "desquels": ("lequel", "de + lesquels"), "desquelles": ("lequel", "de + lesquelles"),
     "d'autres": ("autre", "de + autres"), "l'une": ("l'un", FS), "uns": ("un", MP),
     "unes": ("un", FP),
 }

@@ -170,6 +170,32 @@ IRREGULAR_SLOTS = {
 }
 
 
+# Une forme régulière qui double un irrégulier est gardée si les sous-titres la
+# disent au moins ce nombre de fois pour une fois l'irrégulier (« leaned »,
+# « leant ») : « knowed » et « childs » restent dehors.
+SPOKEN = 0.05
+MIN_SEEN = 400
+
+# Ils finissent en « man » et font leur pluriel en « s ».
+PLAIN_MAN = set("human superhuman german roman norman shaman talisman ottoman caiman cayman batman pacman".split())
+
+# Le passé est le verbe lui-même : ni « letted » ni « cutted ».
+INVARIANT = set("""let hit shut set cut split upset offset put cast cost hurt burst spread quit rid shed
+    slit thrust bid beset recast reset broadcast forecast sublet""".split())
+
+# Ce que WordNet oublie, et qu'on tape tous les jours.
+MISSING = [
+    ("women", "woman", "pl"),
+    ("does", "do", "s"),
+    ("ones", "one", "pl"), ("tens", "ten", "pl"), ("hundreds", "hundred", "pl"),
+    ("thousands", "thousand", "pl"), ("millions", "million", "pl"),
+    ("billions", "billion", "pl"), ("trillions", "trillion", "pl"),
+    ("twenties", "twenty", "pl"), ("thirties", "thirty", "pl"),
+    ("forties", "forty", "pl"), ("fifties", "fifty", "pl"), ("sixties", "sixty", "pl"),
+    ("seventies", "seventy", "pl"), ("eighties", "eighty", "pl"), ("nineties", "ninety", "pl"),
+]
+
+
 def frequency():
     """lemme -> fréquence. Le classement qui ordonne le dictionnaire.
 
@@ -212,8 +238,15 @@ def load_wordnet():
                 continue
             for lemma in parts[1:]:
                 forms[parts[0]].add(lemma)
+                # « dying » ne dit rien du passé de « die » : sans ce test, la
+                # règle se taisait et « died » ne menait nulle part.
+                if name == "verb" and parts[0].endswith("ing") and not lemma.endswith("ing"):
+                    continue
                 for slot in IRREGULAR_SLOTS[name]:
                     filled.add((lemma, slot))
+    for form, lemma, slot in MISSING:
+        forms[form].add(lemma)
+        filled.add((lemma, slot))
     return forms, filled
 
 
@@ -224,6 +257,13 @@ def build(entries_by_head):
     dictionnaire produirait une clé vers une page qui n'existe pas.
     """
     wordnet, irregular = load_wordnet()
+    freq = frequency()
+    strongest = collections.defaultdict(lambda: MIN_SEEN)
+    for form, lemmas in wordnet.items():
+        for lemma in lemmas:
+            for slot in ("pl", "ed", "cmp", "sup"):
+                if (lemma, slot) in irregular and not form.endswith("ing"):
+                    strongest[lemma, slot] = max(strongest[lemma, slot], freq.get(form, 0))
     out = []
     seen = set()
 
@@ -242,6 +282,12 @@ def build(entries_by_head):
             if lemma in entries_by_head:
                 emit(form, lemma, "dạng bất quy tắc")
                 n_wordnet += 1
+
+    # « policemen », « firemen » : WordNet n'a que les plus courants.
+    for head, rows in entries_by_head.items():
+        if head.endswith("man") and head.lower() not in PLAIN_MAN and len(head) > 4 and any(r.get("pos") == "noun" for r in rows):
+            emit(head[:-3] + "men", head, LABELS["pl"])
+            irregular.add((head, "pl"))
 
     # 2. Ce que l'entrée elle-même déclare.
     n_stated = 0
@@ -270,11 +316,16 @@ def build(entries_by_head):
         for slot in slots:
             # WordNet a déjà rempli cette case avec un irrégulier : la règle
             # n'aurait plus qu'à écrire une faute.
-            if (head, slot) in irregular:
+            # Sauf si la forme régulière se dit vraiment : « worked » à côté de
+            # « wrought », « brothers » à côté de « brethren ».
+            if slot == "ed" and head in INVARIANT:
                 continue
+            silenced = (head, slot) in irregular
             if slot in ("cmp", "sup") and head in NOT_COMPARED:
                 continue
             for form in RULES[slot](head):
+                if silenced and freq.get(form, 0) < SPOKEN * strongest[head, slot]:
+                    continue
                 before = len(seen)
                 emit(form, head, LABELS[slot])
                 n_rules += len(seen) - before
