@@ -49,6 +49,51 @@ BY_HAND = {
     "doctorant": ["dɔktɔʁɑ̃"], "végan": ["veɡan"], "péremption": ["peʁɑ̃psjɔ̃"], "horodateur": ["ɔʁɔdatœʁ"],
     "incivilité": ["ɛ̃sivilite"], "cybersécurité": ["sibɛʁsekyʁite"], "cyberharcèlement": ["sibɛʁaʁsɛlmɑ̃"],
     "automatiser": ["otɔmatize"], "tartiflette": ["taʁtiflɛt"],
+    # Des sigles, et des composés où une liaison se fait (ou justement pas).
+    "IRM": ["iɛʁɛm"], "AVC": ["avese"], "EHPAD": ["epad"], "malvoyant": ["malvwajɑ̃"], "SDF": ["ɛsdeɛf"],
+    "féminicide": ["feminisid"], "RIB": ["ʁib"], "CV": ["seve"], "pénibilité": ["penibilite"],
+    "RTT": ["ɛʁtete"], "salarial": ["salaʁjal"], "GPS": ["ʒepeɛs"], "TGV": ["teʒeve"], "RER": ["ɛʁəɛʁ"],
+    "RSA": ["ɛʁɛsa"], "CAF": ["kaf"], "CPAM": ["sepeaɛm"], "Urssaf": ["yʁsaf"], "SIRET": ["siʁɛt"],
+    "APL": ["apeɛl"], "IVG": ["iveʒe"], "infox": ["ɛ̃fɔks"], "spam": ["spam"], "scroller": ["skʁɔle"],
+    "pacser": ["pakse"], "Sénat": ["sena"], "sans-abri": ["sɑ̃zabʁi"],
+    "crédit immobilier": ["kʁedi imɔbilje"], "pain au chocolat": ["pɛ̃ o ʃɔkɔla"],
+    "chausson aux pommes": ["ʃosɔ̃ o pɔm"], "mise en examen": ["miz ɑ̃ nɛɡzamɛ̃"],
+    "bracelet électronique": ["bʁaslɛ elɛktʁɔnik"], "clé USB": ["kle yɛsbe"],
+    "sens interdit": ["sɑ̃s ɛ̃tɛʁdi"], "sens unique": ["sɑ̃s ynik"], "au cas où": ["o ka u"],
+    "en effet": ["ɑ̃ nefɛ"], "au fur et à mesure": ["o fyʁ e a məzyʁ"], "tout à coup": ["tu ta ku"],
+    "tout à fait": ["tu ta fɛ"], "tout à l'heure": ["tu ta lœʁ"], "de temps en temps": ["də tɑ̃ zɑ̃ tɑ̃"],
+    "bon appétit": ["bɔ napeti"], "joyeux anniversaire": ["ʒwajø zanivɛʁsɛʁ"],
+    "je vous en prie": ["ʒə vu zɑ̃ pʁi"], "tomber amoureux": ["tɔ̃be amuʁø"],
+    "agent immobilier": ["aʒɑ̃ imɔbilje"], "pension alimentaire": ["pɑ̃sjɔ̃ alimɑ̃tɛʁ"],
+    "permis à points": ["pɛʁmi a pwɛ̃"], "tension artérielle": ["tɑ̃sjɔ̃ aʁteʁjɛl"],
+    "lait en poudre": ["lɛ ɑ̃ pudʁ"], "gel hydroalcoolique": ["ʒɛl idʁoalkɔlik"],
+    "dessin animé": ["desɛ̃ anime"], "faux ami": ["fo zami"], "mariage pour tous": ["maʁjaʒ puʁ tus"],
+    "à voix haute": ["a vwa ot"], "au plus": ["o plys"], "au plus tard": ["o ply taʁ"],
+    "au plus tôt": ["o ply to"], "en haut": ["ɑ̃ o"], "en plein air": ["ɑ̃ plɛ nɛʁ"],
+    "en plus": ["ɑ̃ plys"], "en attendant": ["ɑ̃ natɑ̃dɑ̃"], "en espèces": ["ɑ̃ nɛspɛs"],
+    "par rapport à": ["paʁ ʁapɔʁ a"], "plus ou moins": ["ply zu mwɛ̃"], "tous les jours": ["tu le ʒuʁ"],
+    "vis-à-vis de": ["vizavi də"], "d'autant plus": ["dotɑ̃ plys"],
+    "de plus en plus": ["də ply zɑ̃ plys"], "de moins en moins": ["də mwɛ̃ zɑ̃ mwɛ̃"],
+    "de mieux en mieux": ["də mjø zɑ̃ mjø"], "de plus": ["də plys"], "dans le but de": ["dɑ̃ lə byt də"],
+    "s'en aller": ["sɑ̃ nale"], "faire des économies": ["fɛʁ de zekɔnɔmi"],
+    "passer un examen": ["pase œ̃ nɛɡzamɛ̃"], "passer un coup de fil": ["pase œ̃ ku də fil"],
+    "poser une question": ["poze yn kɛstjɔ̃"], "tomber en panne": ["tɔ̃be ɑ̃ pan"],
+    "donner envie": ["dɔne ɑ̃vi"], "ça y est": ["sa jɛ"], "bon week-end": ["bɔ̃ wikɛnd"],
+    "à plus tard": ["a ply taʁ"], "à tout à l'heure": ["a tu ta lœʁ"], "talons hauts": ["talɔ̃ o"],
+    "vernis à ongles": ["vɛʁni a ɔ̃ɡl"], "carte SIM": ["kaʁt sim"], "Union européenne": ["ynjɔ̃ øʁɔpeɛn"],
+    "Moyen Âge": ["mwajɛ naʒ"], "restaurant universitaire": ["ʁɛstɔʁɑ̃ ynivɛʁsitɛʁ"],
+    "mise en œuvre": ["miz ɑ̃ nœvʁ"], "Jeux olympiques": ["ʒø zɔlɛ̃pik"],
+    "gardien de but": ["ɡaʁdjɛ̃ də byt"], "premier étage": ["pʁəmjɛ ʁetaʒ"], "livret A": ["livʁɛ a"],
+    "prélèvement automatique": ["pʁelɛvmɑ̃ otɔmatik"], "papier aluminium": ["papje alyminjɔm"],
+    "papier à lettres": ["papje a lɛtʁ"], "chou de Bruxelles": ["ʃu də bʁysɛl"],
+    "transports en commun": ["tʁɑ̃spɔʁ ɑ̃ kɔmœ̃"], "petit ami": ["pəti tami"],
+    "enfant unique": ["ɑ̃fɑ̃ ynik"], "avoir droit à": ["avwaʁ dʁwa a"], "mettre fin à": ["mɛtʁ fɛ̃ a"],
+    "tomber enceinte": ["tɔ̃be ɑ̃sɛ̃t"], "tomber à l'eau": ["tɔ̃be a lo"],
+    "donner son avis": ["dɔne sɔ̃ navi"], "garder un secret": ["ɡaʁde œ̃ səkʁɛ"],
+    "passer inaperçu": ["pase inapɛʁsy"], "aller à pied": ["ale a pje"], "arriver à": ["aʁive a"],
+    "être en avance": ["ɛtʁ ɑ̃ navɑ̃s"], "bon anniversaire": ["bɔ nanivɛʁsɛʁ"],
+    "vingt et un": ["vɛ̃ te œ̃"], "open space": ["ɔpɛn spɛs"], "fake news": ["fɛk njuz"],
+    "tout de suite": ["tu də sɥit"],
     # Faux dans Lexique.
     "peur": ["pœʁ"], "peuple": ["pœpl"], "tandis que": ["tɑ̃dikə"], "afin que": ["afɛ̃kə"],
     "parce que": ["paʁskə"], "probable": ["pʁɔbabl"], "diplômer": ["diplome"],
@@ -130,4 +175,40 @@ def pronunciations(entry, rows):
             out.append(to_ipa(word, best["syll"]))
     if not out and own:
         out = [to_ipa(word, max(own, key=lambda r: float(r["freqfilms2"] or 0))["syll"])]
+    if not out and re.search(r"[ '-]", word):
+        out = [p for p in [composed(word, rows)] if p]
     return [f"/{p}/" for p in dict.fromkeys(out)]
+
+
+# Ce que l'élision laisse : « d'accord » se dit /dakɔʁ/.
+ELIDED = {"d": "d", "l": "l", "s": "s", "c": "s", "j": "ʒ", "n": "n", "m": "m", "t": "t", "qu": "k",
+          "jusqu": "ʒysk", "quelqu": "kɛlk", "lorsqu": "lɔʁsk", "puisqu": "pɥisk"}
+# Leur son change avec le mot suivant : on se tait.
+UNSURE = {"plus", "tous", "six", "dix", "huit", "neuf", "vingt", "cent", "os", "but", "est", "moins"}
+
+
+def composed(word, rows):
+    """La prononciation d'un composé, mot à mot, ou None.
+
+    None aussi dès qu'une liaison est possible (« petit ami », « en attendant ») :
+    mieux vaut pas de prononciation qu'une fausse.
+    """
+    sounds, before = [], ""
+    for part in re.split(r"[ -]", word.lower()):
+        head = ""
+        while "'" in part:
+            left, part = part.split("'", 1)
+            if left not in ELIDED:
+                return None
+            head += ELIDED[left]
+        found = rows.get(part.replace("oe", "œ"))
+        if not found or part in UNSURE:
+            return None
+        if before and not head and re.match(r"[aeiouyhàâéèêëîïôûœ]", part) and part not in ("oui", "onze"):
+            silent = before[-1] in "sxztdnp" and not sounds[-1].endswith(tuple("szktdnp"))
+            if silent or before.endswith("er") and sounds[-1].endswith("e"):
+                return None
+        best = max(found, key=lambda r: float(r["freqfilms2"] or 0))
+        sounds.append(head + to_ipa(part, best["syll"]))
+        before = part
+    return " ".join(sounds)
