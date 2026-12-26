@@ -8437,3 +8437,189 @@
 18437	divisive		adj	0.324
 18438	pupa		noun	0.334
 18439	infallible		adj	1.142
+18440	proofread		verb	0.650
+18441	toenail		noun,verb	2.386
+18442	allergen		noun	0.225
+18443	slurry		noun	0.322
+18444	ponytail		noun	2.036
+18445	orthopaedic		adj	0.124
+18446	fingered	finger	adj	0.938
+18447	serif		noun	0.128
+18448	embroiled	embroil	adj	0.353
+18449	liposuction		noun	0.690
+18450	carcinogen		noun	0.261
+18451	palpable		adj	0.721
+18452	midwifery		noun	0.160
+18453	lanyard		noun	0.446
+18454	tenured	tenure	adj	0.269
+18455	dissected	dissect	adj	0.713
+18456	alleyway		noun	1.475
+18457	fated	fat	adj	1.462
+18458	numerically		adv	0.133
+18459	mountainside		noun	0.719
+18460	heparin		noun	0.511
+18461	tablespoon		noun	0.522
+18462	couplet		noun	0.593
+18463	unfulfilled		adj	1.050
+18464	brainwashing	brainwash	noun	1.109
+18465	lech		noun	0.419
+18466	dissipation		noun	0.177
+18467	tup		noun	0.675
+18468	icicle		noun	0.976
+18469	rejuvenation		noun	0.438
+18470	jodhpur		noun	0.250
+18471	likeable		adj	1.026
+18472	locomotion		noun	0.273
+18473	unskilled		adj	0.326
+18474	leer		noun,verb	0.496
+18475	scythe		noun,verb	1.027
+18476	lowercase		adj,noun	0.200
+18477	wallop		noun,verb	1.008
+18478	telescopic		adj	0.297
+18479	cheerfully		adv	0.820
+18480	unexplored		adj	0.825
+18481	woolen		adj,noun	0.461
+18482	recast		verb	0.362
+18483	infatuation		noun	1.130
+18484	hysterectomy		noun	0.640
+18485	sniffer		noun	0.888
+18486	whiff		noun,verb	2.817
+18487	toga		noun	1.006
+18488	fewest	few	adj	0.229
+18489	nothingness		noun	1.458
+18490	curio		noun	0.435
+18491	solidly		adv	0.339
+18492	jaded	jade	adj	0.829
+18493	transact		verb	0.305
+18494	regalia		noun	0.530
+18495	statuette		noun	0.526
+18496	relegation		noun	0.034
+18497	tableware		noun	0.166
+18498	breakage		noun	0.366
+18499	sandbag		noun,verb	1.351
+18500	baby shower		phrase	0
+18501	back door		phrase	0
+18502	belly button		phrase	0
+18503	best man		phrase	0
+18504	birthday cake		phrase	0
+18505	black hole		phrase	0
+18506	blood test		phrase	0
+18507	blood type		phrase	0
+18508	body language		phrase	0
+18509	book club		phrase	0
+18510	bottled water		phrase	0
+18511	box office		phrase	0
+18512	bread crumbs		phrase	0
+18513	brown rice		phrase	0
+18514	bubble tea		phrase	0
+18515	bus station		phrase	0
+18516	business card		phrase	0
+18517	business trip		phrase	0
+18518	car wash		phrase	0
+18519	chicken pox		phrase	0
+18520	child care		phrase	0
+18521	coat hanger		phrase	0
+18522	conference call		phrase	0
+18523	cotton candy		phrase	0
+18524	cough syrup		phrase	0
+18525	date of birth		phrase	0
+18526	daylight saving time		phrase	0
+18527	dead end		phrase	0
+18528	dining table		phrase	0
+18529	dry cleaner		phrase	0
+18530	due date		phrase	0
+18531	energy drink		phrase	0
+18532	exchange rate		phrase	0
+18533	eye drops		phrase	0
+18534	ferris wheel		phrase	0
+18535	fire alarm		phrase	0
+18536	fire drill		phrase	0
+18537	fire escape		phrase	0
+18538	fire station		phrase	0
+18539	flash drive		phrase	0
+18540	flea market		phrase	0
+18541	french fries		phrase	0
+18542	fried rice		phrase	0
+18543	garage sale		phrase	0
+18544	garbage can		phrase	0
+18545	garbage truck		phrase	0
+18546	ground floor		phrase	0
+18547	half price		phrase	0
+18548	happy hour		phrase	0
+18549	hay fever		phrase	0
+18550	high chair		phrase	0
+18551	high heels		phrase	0
+18552	high tide		phrase	0
+18553	home page		phrase	0
+18554	hot dog		phrase	0
+18555	hot pot		phrase	0
+18556	ice cube		phrase	0
+18557	ice skating		phrase	0
+18558	identity theft		phrase	0
+18559	instant noodles		phrase	0
+18560	jump rope		phrase	0
+18561	jury duty		phrase	0
+18562	key ring		phrase	0
+18563	kitchen sink		phrase	0
+18564	last minute		phrase	0
+18565	life jacket		phrase	0
+18566	lost and found		phrase	0
+18567	low tide		phrase	0
+18568	lunar new year		phrase	0
+18569	mechanical pencil		phrase	0
+18570	middle finger		phrase	0
+18571	motion sickness		phrase	0
+18572	movie star		phrase	0
+18573	movie theater		phrase	0
+18574	nail polish		phrase	0
+18575	nervous breakdown		phrase	0
+18576	new year's eve		phrase	0
+18577	nose job		phrase	0
+18578	nosebleed		noun	0
+18579	paper clip		phrase	0
+18580	parking ticket		phrase	0
+18581	pickup truck		phrase	0
+18582	power strip		phrase	0
+18583	public holiday		phrase	0
+18584	public school		phrase	0
+18585	rain check		phrase	0
+18586	raw material		phrase	0
+18587	receding hairline		phrase	0
+18588	rice paddy		phrase	0
+18589	rubber band		phrase	0
+18590	safety pin		phrase	0
+18591	sales tax		phrase	0
+18592	school bus		phrase	0
+18593	sea level		phrase	0
+18594	second hand		phrase	0
+18595	shooting star		phrase	0
+18596	shopping list		phrase	0
+18597	sleeping bag		phrase	0
+18598	sleeping pill		phrase	0
+18599	smoke detector		phrase	0
+18600	speed limit		phrase	0
+18601	stomach ache		phrase	0
+18602	street food		phrase	0
+18603	summer camp		phrase	0
+18604	summer vacation		phrase	0
+18605	table tennis		phrase	0
+18606	tap water		phrase	0
+18607	tax return		phrase	0
+18608	toll booth		phrase	0
+18609	touch screen		phrase	0
+18610	tourist attraction		phrase	0
+18611	trick or treat		phrase	0
+18612	turn signal		phrase	0
+18613	unemployment benefits		phrase	0
+18614	vacuum cleaner		phrase	0
+18615	waiting room		phrase	0
+18616	walk-in closet		phrase	0
+18617	wedding dress		phrase	0
+18618	wedding ring		phrase	0
+18619	weather forecast		phrase	0
+18620	word of mouth		phrase	0
+18621	work permit		phrase	0
+18622	working hours		phrase	0
+18623	yard sale		phrase	0
+18624	yellow light		phrase	0
+18625	zebra crossing		phrase	0
