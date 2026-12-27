@@ -65,9 +65,10 @@ def lire(path):
             e["senses"].append(s)
         elif k == ">" and e["senses"]:
             a, sep, b = rest.partition(" = ")
-            if not sep or not b: fault("exemple sans traduction"); continue
+            b, _, fr = b.partition(" = ")
+            if not sep or not b.strip() or not fr.strip(): fault("exemple sans ses deux traductions"); continue
             if len(WORD.findall(a)) > 12: fault(f"exemple de plus de douze mots : {a}")
-            e["senses"][-1]["examples"].append({"en": a.strip(), "vi": b.strip(), "source": "claude"})
+            e["senses"][-1]["examples"].append({"en": a.strip(), "vi": b.strip(), "source": "claude", "fr": fr.strip()})
         elif k == "!" and e["senses"]:
             if e["senses"][-1]["note"]: fault("deux notes")
             e["senses"][-1]["note"] = rest

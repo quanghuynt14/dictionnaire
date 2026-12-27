@@ -8,7 +8,7 @@ La liste d'un lot est build/nouveaux/in/<lot>.txt. Le format d'une entrée :
 
   # canicule
   - Danh từ f [registre] | đợt nắng nóng | précision | heat wave
-  > La canicule a duré dix jours. = Đợt nắng nóng kéo dài mười ngày.
+  > La canicule a duré dix jours. = Đợt nắng nóng kéo dài mười ngày. = The heat wave lasted ten days.
   ! note
   # mot ~ raison
 
@@ -74,7 +74,7 @@ def lire(path):
             a, sep, b = rest.partition(" = ")
             if not sep or not b.strip(): fault("exemple sans traduction", n); continue
             b, _, anglais = b.partition(" = ")
-            if (code == "vi") != bool(anglais.strip()): fault("la phrase anglaise va avec chaque exemple Việt–Pháp, et là seulement", n)
+            if not anglais.strip(): fault("exemple sans sa phrase anglaise", n)
             if len(WORD.findall(a if code == "fr" else b)) > 12: fault("exemple de plus de douze mots", n)
             x = {code: a.strip(), OTHER[code]: b.strip(), "source": "claude"}
             if anglais: x["en"] = anglais.strip()
