@@ -139,6 +139,12 @@ BY_HAND = {
     "Rome": ["ʁɔm"], "Pékin": ["pekɛ̃"], "Moscou": ["mɔsku"], "Hanoï": ["anɔj"],
     "Hô Chi Minh-Ville": ["o ʃi min vil"], "Saïgon": ["sajɡɔ̃"], "Nations unies": ["nasjɔ̃ zyni"],
     "taïwanais": ["tajwanɛ"],
+    "sweat": ["swit"], "tutoriel": ["tytɔʁjɛl"], "tuto": ["tyto"], "wifi": ["wifi"], "liker": ["lajke"],
+    "visio": ["vizjo"], "story": ["stɔʁi"], "buzz": ["bœz"], "geek": ["ɡik"], "relou": ["ʁəlu"],
+    "chelou": ["ʃəlu"], "kiffer": ["kife"], "véner": ["venɛʁ"], "covoiturer": ["kɔvwatyʁe"],
+    "crêperie": ["kʁɛpʁi"], "désabonner": ["dezabɔne"], "désencombrer": ["dezɑ̃kɔ̃bʁe"],
+    "écoresponsable": ["ekoʁɛspɔ̃sabl"], "espresso": ["ɛspʁeso"], "houmous": ["umus"], "litchi": ["litʃi"],
+    "microfibre": ["mikʁofibʁ"], "pesto": ["pɛsto"], "poêlée": ["pwale"],
     # Faux dans Lexique.
     "peur": ["pœʁ"], "peuple": ["pœpl"], "tandis que": ["tɑ̃dikə"], "afin que": ["afɛ̃kə"],
     "parce que": ["paʁskə"], "probable": ["pʁɔbabl"], "diplômer": ["diplome"],
