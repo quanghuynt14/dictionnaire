@@ -91,7 +91,7 @@ def lire(path):
             bad.append(f"{pathlib.Path(path).name} {e['word']}: le renvoi mène à {m[1] or m[2]}, qui n'est dans aucune liste : écrire une entrée")
     src = D / "in" / pathlib.Path(path).name
     if src.exists():
-        want = [l.split("\t")[0].strip() for l in open(src, encoding="utf-8")]
+        want = [l.split("\t")[0].strip().lower() for l in open(src, encoding="utf-8")]
         got = [e["word"].lower() for e in entries]
         if want != got:
             bad.append(f"liste : manquent {[w for w in want if w not in got][:15]}, en trop {[w for w in got if w not in want][:15]}"
@@ -116,7 +116,7 @@ def main():
             # Reposer un lot ne change pas le jour où le mot est entré.
             if d.get(e["word"], {}).get("added") and "added" in e: e["added"] = d[e["word"]]["added"]
             d[e["word"]] = e
-        order = {r[1]: int(r[0]) for r in rangs()}
+        order = {r[1].lower(): int(r[0]) for r in rangs()}
         with open(OUT, "w", encoding="utf-8") as f:
             for e in sorted(d.values(), key=lambda e: order.get(e["word"].lower(), 10**9)): f.write(json.dumps(e, ensure_ascii=False) + "\n")
         print(len(d), "lignes dans", OUT.name)
