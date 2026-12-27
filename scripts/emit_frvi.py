@@ -119,8 +119,8 @@ def gloss_of(code, sense):
 
 
 def examples_of(code, sense):
-    """Les phrases ; `en`, la même en anglais, manque encore aux mots anglais."""
-    return [{"src": x[code], "tr": x[OTHER[code]], **({"en": x["en"]} if code != "en" and x.get("en") else {})}
+    """Les phrases ; `en`, la même dans la troisième langue, comme pour un sens."""
+    return [{"src": x[code], "tr": x[OTHER[code]], **({"en": x[THIRD[code]]} if x.get(THIRD[code]) else {})}
             for x in sense.get("examples") or []]
 
 
