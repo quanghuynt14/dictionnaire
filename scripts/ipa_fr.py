@@ -19,6 +19,7 @@ import csv
 import re
 
 import sources as S
+from lexique import open_lexique
 
 API = {"R": "ʁ", "O": "ɔ", "E": "ɛ", "°": "ə", "2": "ø", "9": "œ", "5": "ɛ̃", "1": "œ̃",
        "@": "ɑ̃", "§": "ɔ̃", "8": "ɥ", "S": "ʃ", "Z": "ʒ", "N": "ɲ", "G": "ŋ", "g": "ɡ"}
@@ -204,7 +205,7 @@ def to_ipa(word, syll):
 
 def load():
     rows = collections.defaultdict(list)
-    with open(S.LEXIQUE, encoding="utf-8") as f:
+    with open_lexique() as f:
         for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
             rows[r["ortho"].replace("oe", "œ")].append(r)
     return rows

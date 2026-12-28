@@ -30,6 +30,7 @@ import csv
 import xml.etree.ElementTree as ET
 
 import sources as S
+from lexique import open_lexique
 
 # Le nom Verbiste d'une case -> le code compact que sait lire analyse_verbe().
 # L'ordre est celui d'une grammaire : on le garde, il devient celui de la page.
@@ -219,7 +220,7 @@ def load_lexique():
     """
     forms = collections.defaultdict(list)
     freq = {}
-    with open(S.LEXIQUE, encoding="utf-8") as f:
+    with open_lexique() as f:
         for row in csv.DictReader(f, delimiter="\t"):
             ortho, lemme = row["ortho"].strip(), row["lemme"].strip()
             if not ortho or not lemme:

@@ -27,7 +27,6 @@ classement des vedettes y est calculé une fois, puis gardé dans git
 (data/frvi-rank-*.tsv) : les lots et les rangs ne bougent plus ensuite.
 
 Les sources (data/sources/, hors de git ; fetch.py --lang frvi) :
-  Lexique383.tsv               Lexique 3.83, CC BY-SA 4.0
   opus/OpenSubtitles.fr-vi.*   OPUS OpenSubtitles v2018 : preuve seulement
   opus/Tatoeba.fr-vi.*         OPUS Tatoeba v2023-04-12, CC BY 2.0 FR
 
@@ -47,6 +46,7 @@ from array import array
 from collections import Counter, defaultdict
 
 import sources as S
+from lexique import open_lexique
 
 OPUS = S.OPUS
 SUBS_FR, SUBS_VI = OPUS / "OpenSubtitles.fr-vi.fr", OPUS / "OpenSubtitles.fr-vi.vi"
@@ -158,7 +158,7 @@ def lexique():
     chaque forme, son lemme le plus fréquent, pour lemmatiser le corpus."""
     freq, pos, forms = defaultdict(float), defaultdict(set), defaultdict(set)
     seen, best = set(), {}
-    with open(S.LEXIQUE, encoding="utf-8") as f:
+    with open_lexique() as f:
         for r in csv.DictReader(f, delimiter="\t"):
             lemma, cg, form = nfc(r["lemme"]), r["cgram"], nfc(r["ortho"])
             original, lemma = lemma, ligature(MERGE.get(lemma, lemma))

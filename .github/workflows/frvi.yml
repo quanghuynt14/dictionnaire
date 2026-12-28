@@ -61,9 +61,7 @@ jobs:
       - name: Sources en cache
         uses: actions/cache@v4
         with:
-          path: |
-            data/sources/opus
-            data/sources/Lexique383.tsv
+          path: data/sources/opus
           key: frvi-sources-${{ hashFiles('scripts/sources.py') }}
       - name: Sources
         run: python3 scripts/fetch.py --lang frvi

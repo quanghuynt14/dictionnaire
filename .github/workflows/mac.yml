@@ -28,13 +28,12 @@ jobs:
         run: |
           sw_vers
           arch -x86_64 /usr/bin/true 2>/dev/null || softwareupdate --install-rosetta --agree-to-license
-      - name: Lexique et Verbiste
+      - name: Verbiste
         # fetch.py les prend dans le dépôt voisin `conjugaison`.
         run: |
           set -euo pipefail
           dir=../conjugaison/data/sources
           mkdir -p "$dir"
-          curl -fsSL -o "$dir/Lexique383.tsv" http://www.lexique.org/databases/Lexique383/Lexique383.tsv
           base=https://raw.githubusercontent.com/bretttolbert/verbecc/8afdd68679b18e2fd58edf5324ca24ca68bfabdb/src/verbecc/data/xml
           curl -fsSL -o "$dir/verbs-fr.xml" "$base/verbs/verbs-fr.xml"
           curl -fsSL -o "$dir/conjugations-fr.xml" "$base/conjugations/conjugations-fr.xml"

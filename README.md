@@ -169,6 +169,7 @@ mesurée dans `research/vi-zh-study`. Elles sont dans `data/han-vz.jsonl`,
 chacune marquée `"by": "claude"`.
 
 ```bash
+python3 scripts/fetch.py --lang vz
 make mongo LANG=vz      # → build/mongo-vz.ndjson
 ```
 
@@ -273,7 +274,7 @@ le seul endroit où les dictionnaires diffèrent vraiment.
 | | Source | Ce qu'elle donne |
 |---|---|---|
 | fr | [Verbiste](http://sarrazip.com/dev/verbiste.html) | 146 modèles qui **engendrent** le paradigme complet de 7 011 verbes |
-| fr | [Lexique 3.83](http://www.lexique.org) | les pluriels, les féminins, la fréquence et la prononciation |
+| fr | [Lexique 3.83](http://www.lexique.org), Boris New et Christophe Pallier, CC BY-SA 4.0 ; réduit à neuf colonnes dans `data/lexique-383.tsv.gz` (`lexique.py`), même licence | les pluriels, les féminins, la fréquence et la prononciation |
 | en | exceptions de **WordNet 3.0** | 5 940 irréguliers, à la main |
 | en | **des règles** | pluriels, `-s`, `-ing`, `-ed`, `-er`, `-est` |
 | en | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) | la fréquence |

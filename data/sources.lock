@@ -1,7 +1,8 @@
 {
   "lexique": {
-    "from": "/Users/quang-huy.tran/Documents/dev/projects/conjugaison/data/sources",
-    "sha256": "637ba37a767a66679c48371d673ece50cbf541b49a4e40e598963d4f3fbce52b"
+    "url": "https://www.lexique.org/databases/Lexique383/Lexique383.tsv",
+    "sha256": "637ba37a767a66679c48371d673ece50cbf541b49a4e40e598963d4f3fbce52b",
+    "slim_sha256": "3b2316659b65fe17cd5c7a88d251ae81ba055daaa2870b8fb8d3104959be7b9e"
   },
   "verbiste": {
     "verbs": "f51b0a868f63036313f13e97d7eeca8ff5a0c3d4ffabfbe4b46150af379c0042",

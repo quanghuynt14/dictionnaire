@@ -17,8 +17,8 @@ SOURCES = ROOT / "data" / "sources"
 BUILD = ROOT / "build"
 LOCK = ROOT / "data" / "sources.lock"
 
-# Les deux fichiers Verbiste et Lexique viennent du dépôt voisin plutôt que du
-# réseau : conjugaison les a déjà, et les deux projets doivent parler de la même
+# Les deux fichiers de Verbiste viennent du dépôt voisin plutôt que du réseau :
+# conjugaison les a déjà, et les deux projets doivent parler de la même
 # morphologie. Deux copies d'un même fichier qui divergent, c'est un bug qu'on
 # ne verrait jamais.
 CONJUGAISON = ROOT.parent / "conjugaison" / "data" / "sources"
@@ -173,6 +173,9 @@ LANGS = {
         "bundle": "Việt-Trung",
         "slug": "viet-trung",
         "identifier": "fr.huy.viet-trung",
+        # Comme zh : reindoo ne le lit pas, son dump ne se télécharge que
+        # demandé (`fetch.py --lang vz`).
+        "optional": True,
         "kaikki_sources": [VIETNAMESE_EN],
         "own": ROOT / "data" / "han-vz.jsonl",
         "own_only": True,
@@ -190,9 +193,9 @@ LANGS = {
 
 # --- morphologie française --------------------------------------------------
 
-LEXIQUE = SOURCES / "Lexique383.tsv"
-# Hors du VPS (la CI de frvi.py), Lexique vient de lexique.org. L'empreinte
-# est celle de la copie de conjugaison : les deux doivent être le même fichier.
+# Dans git, réduit à neuf colonnes (lexique.py) : aucun build n'attend
+# lexique.org. L'adresse et l'empreinte sont celles du fichier complet.
+LEXIQUE = ROOT / "data" / "lexique-383.tsv.gz"
 LEXIQUE_URL = "https://www.lexique.org/databases/Lexique383/Lexique383.tsv"
 LEXIQUE_SHA256 = "637ba37a767a66679c48371d673ece50cbf541b49a4e40e598963d4f3fbce52b"
 

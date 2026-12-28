@@ -9,7 +9,7 @@ supposition. Avec, c'est une ligne de fichier.
 Usage :  python3 scripts/fetch.py [--force]
          python3 scripts/fetch.py --lang zh [--limit N | --words FICHIER]
 
-Sans --lang, toutes les langues sauf les optionnelles (Trung–Việt). Avec,
+Sans --lang, toutes les langues sauf les optionnelles (Trung–Việt, Việt–Trung). Avec,
 cette langue seule, et le verrou garde ce qu'il savait des autres.
 `--limit N` s'arrête après N lignes d'un dump filtré : un échantillon pour
 travailler sur une petite machine. Il n'écrit pas le verrou.
@@ -127,9 +127,15 @@ def fetch_han(force):
     return lock
 
 
+def lexique_lock():
+    """`sha256` : le fichier complet de lexique.org ; `slim_sha256` : la copie
+    réduite, dans git."""
+    return {"url": S.LEXIQUE_URL, "sha256": S.LEXIQUE_SHA256, "slim_sha256": digest(S.LEXIQUE)}
+
+
 def fetch_frvi(force):
-    """frvi.py : Lexique, et les deux corpus d'OPUS dont on ne garde que les
-    deux fichiers de texte alignés. Et Verbiste, pour emit_frvi.py."""
+    """frvi.py : les deux corpus d'OPUS dont on ne garde que les deux fichiers
+    de texte alignés. Et Verbiste, pour emit_frvi.py. Lexique est dans git."""
     lock = {}
     known = json.loads(S.LOCK.read_text())["verbiste"]
     for key, name, dest in (("verbs", "verbs/verbs-fr.xml", S.VERBS),
@@ -138,10 +144,7 @@ def fetch_frvi(force):
         if digest(dest) != known[key]:
             sys.exit(f"{dest.name} : ce n'est pas le Verbiste de conjugaison")
     S.OPUS.mkdir(parents=True, exist_ok=True)
-    download(S.LEXIQUE_URL, S.LEXIQUE, force)
-    if digest(S.LEXIQUE) != S.LEXIQUE_SHA256:
-        sys.exit(f"{S.LEXIQUE.name} : ce n'est pas le Lexique de conjugaison")
-    lock["lexique"] = {"url": S.LEXIQUE_URL, "sha256": S.LEXIQUE_SHA256}
+    lock["lexique"] = lexique_lock()
     for name, url in S.OPUS_ZIPS.items():
         wanted = [S.OPUS / f"{name}.fr-vi.{c}" for c in ("fr", "vi")]
         if force or not all(p.exists() for p in wanted):
@@ -234,12 +237,12 @@ def main():
         for src in S.kaikki_sources(code):
             lock[src["key"]] = fetch_kaikki(src, force)
 
-    # Français : Verbiste et Lexique viennent du dépôt voisin. Les deux projets
-    # doivent parler de la même morphologie ; deux copies qui divergent seraient
-    # un bug qu'on ne verrait jamais.
-    for name in ("Lexique383.tsv", "verbs-fr.xml", "conjugations-fr.xml"):
+    # Français : Verbiste vient du dépôt voisin. Les deux projets doivent
+    # parler de la même morphologie ; deux copies qui divergent seraient un bug
+    # qu'on ne verrait jamais.
+    for name in ("verbs-fr.xml", "conjugations-fr.xml"):
         copy_from(S.CONJUGAISON / name, S.SOURCES / name, force)
-    lock["lexique"] = {"from": str(S.CONJUGAISON), "sha256": digest(S.LEXIQUE)}
+    lock["lexique"] = lexique_lock()
     lock["verbiste"] = {"verbs": digest(S.VERBS),
                         "conjugations": digest(S.CONJUGATIONS)}
 
