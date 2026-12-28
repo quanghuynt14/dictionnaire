@@ -145,6 +145,11 @@ BY_HAND = {
     "crêperie": ["kʁɛpʁi"], "désabonner": ["dezabɔne"], "désencombrer": ["dezɑ̃kɔ̃bʁe"],
     "écoresponsable": ["ekoʁɛspɔ̃sabl"], "espresso": ["ɛspʁeso"], "houmous": ["umus"], "litchi": ["litʃi"],
     "microfibre": ["mikʁofibʁ"], "pesto": ["pɛsto"], "poêlée": ["pwale"],
+    "consterner": ["kɔ̃stɛʁne"], "addictif": ["adiktif"], "malaisant": ["malɛzɑ̃"], "amaigrir": ["ameɡʁiʁ"],
+    "aseptiser": ["asɛptize"], "cowboy": ["kobɔj"], "décentraliser": ["desɑ̃tʁalize"], "dégressif": ["deɡʁesif"],
+    "entartrer": ["ɑ̃taʁtʁe"], "détartrer": ["detaʁtʁe"], "expresso": ["ɛkspʁeso"], "externaliser": ["ɛkstɛʁnalize"],
+    "fort heureusement": ["fɔʁtøʁøzmɑ̃"], "improviste": ["ɛ̃pʁɔvist"], "gerçure": ["ʒɛʁsyʁ"], "habiliter": ["abilite"],
+    "hypermétrope": ["ipɛʁmetʁɔp"], "intempérie": ["ɛ̃tɑ̃peʁi"], "juillettiste": ["ʒɥijetist"],
     # Faux dans Lexique.
     "peur": ["pœʁ"], "peuple": ["pœpl"], "tandis que": ["tɑ̃dikə"], "afin que": ["afɛ̃kə"],
     "parce que": ["paʁskə"], "probable": ["pʁɔbabl"], "diplômer": ["diplome"],
