@@ -10312,3 +10312,553 @@
 20312	white lie		noun	0
 20313	wild goose chase		noun	0
 20314	window shopping		noun	0
+20315	frugal		noun	0
+20316	miser		noun	0
+20317	spendthrift		noun	0
+20318	abhor		noun	0
+20319	abhorrent		noun	0
+20320	abridge		noun	0
+20321	abysmal		noun	0
+20322	acerbic		noun	0
+20323	acquiesce		noun	0
+20324	acrid		noun	0
+20325	acumen		noun	0
+20326	adroit		noun	0
+20327	adulation		noun	0
+20328	affable		noun	0
+20329	affluence		noun	0
+20330	aghast		noun	0
+20331	alacrity		noun	0
+20332	allay		noun	0
+20333	altruism		noun	0
+20334	altruistic		noun	0
+20335	ameliorate		noun	0
+20336	amicable		noun	0
+20337	amiss		noun	0
+20338	amorous		noun	0
+20339	antagonize		noun	0
+20340	apathetic		noun	0
+20341	appalled		noun	0
+20342	askew		noun	0
+20343	assiduous		noun	0
+20344	avarice		noun	0
+20345	averse		noun	0
+20346	bashful		noun	0
+20347	befuddled		noun	0
+20348	begrudge		noun	0
+20349	bemused		noun	0
+20350	berate		noun	0
+20351	bereaved		noun	0
+20352	beseech		noun	0
+20353	blissful		noun	0
+20354	boisterous		noun	0
+20355	bombastic		noun	0
+20356	brevity		noun	0
+20357	buoyant		noun	0
+20358	burgeoning		noun	0
+20359	cajole		noun	0
+20360	capricious		noun	0
+20361	cathartic		noun	0
+20362	chafe		noun	0
+20363	chide		noun	0
+20364	cloying		noun	0
+20365	cogent		noun	0
+20366	complacent		noun	0
+20367	complacency		noun	0
+20368	congenial		noun	0
+20369	contemptuous		noun	0
+20370	contrite		noun	0
+20371	copious		noun	0
+20372	cower		noun	0
+20373	crass		noun	0
+20374	credulous		noun	0
+20375	culpable		noun	0
+20376	cursory		noun	0
+20377	daunt		noun	0
+20378	dearth		noun	0
+20379	decrepit		noun	0
+20380	decry		noun	0
+20381	delectable		noun	0
+20382	demeaning		noun	0
+20383	demure		noun	0
+20384	deplorable		noun	0
+20385	diatribe		noun	0
+20386	diffident		noun	0
+20387	disarray		noun	0
+20388	discerning		noun	0
+20389	disdainful		noun	0
+20390	disheveled		noun	0
+20391	disingenuous		noun	0
+20392	disparage		noun	0
+20393	dogged		noun	0
+20394	dour		noun	0
+20395	efface		noun	0
+20396	emaciated		noun	0
+20397	embitter		noun	0
+20398	embroil		noun	0
+20399	enamored		noun	0
+20400	encroach		noun	0
+20401	ennui		noun	0
+20402	enthrall		noun	0
+20403	entangle		noun	0
+20404	enunciate		noun	0
+20405	equanimity		noun	0
+20406	exalt		noun	0
+20407	exasperating		noun	0
+20408	extraneous		noun	0
+20409	exuberant		noun	0
+20410	facetious		noun	0
+20411	fastidious		noun	0
+20412	fester		noun	0
+20413	finicky		noun	0
+20414	flabbergasted		noun	0
+20415	flabby		noun	0
+20416	flagrant		noun	0
+20417	flounder		noun	0
+20418	fluster		noun	0
+20419	foolhardy		noun	0
+20420	forbearance		noun	0
+20421	foreboding		noun	0
+20422	forlorn		noun	0
+20423	fortuitous		noun	0
+20424	frailty		noun	0
+20425	frugality		noun	0
+20426	garish		noun	0
+20427	garrulous		noun	0
+20428	genial		noun	0
+20429	glaring		noun	0
+20430	glib		noun	0
+20431	gloat		noun	0
+20432	gluttony		noun	0
+20433	goad		noun	0
+20434	gratify		noun	0
+20435	gregarious		noun	0
+20436	grouch		noun	0
+20437	grovel		noun	0
+20438	grudgingly		noun	0
+20439	harrowing		noun	0
+20440	hubris		noun	0
+20441	humdrum		noun	0
+20442	idiosyncrasy		noun	0
+20443	impetuous		noun	0
+20444	inadvertent		noun	0
+20445	inane		noun	0
+20446	inattentive		noun	0
+20447	incongruous		noun	0
+20448	indolent		noun	0
+20449	indulgent		noun	0
+20450	infatuated		noun	0
+20451	ingrained		noun	0
+20452	innocuous		noun	0
+20453	insurmountable		noun	0
+20454	invigorating		noun	0
+20455	irate		noun	0
+20456	irk		noun	0
+20457	irksome		noun	0
+20458	jittery		noun	0
+20459	jovial		noun	0
+20460	laborious		noun	0
+20461	lackluster		noun	0
+20462	laconic		noun	0
+20463	lanky		noun	0
+20464	lassitude		noun	0
+20465	leery		noun	0
+20466	lethargic		noun	0
+20467	lethargy		noun	0
+20468	loath		noun	0
+20469	loathsome		noun	0
+20470	loquacious		noun	0
+20471	magnanimity		noun	0
+20472	menacing		noun	0
+20473	mercurial		noun	0
+20474	mesmerize		noun	0
+20475	mesmerizing		noun	0
+20476	mirth		noun	0
+20477	misconstrue		noun	0
+20478	misdeed		noun	0
+20479	misgiving		noun	0
+20480	mollify		noun	0
+20481	monotony		noun	0
+20482	morose		noun	0
+20483	mortify		noun	0
+20484	motley		noun	0
+20485	narcissistic		noun	0
+20486	nauseating		noun	0
+20487	nefarious		noun	0
+20488	neglectful		noun	0
+20489	nitpick		noun	0
+20490	nonchalant		noun	0
+20491	nullify		noun	0
+20492	obfuscate		noun	0
+20493	obsequious		noun	0
+20494	obtuse		noun	0
+20495	onerous		noun	0
+20496	opportune		noun	0
+20497	opulent		noun	0
+20498	ostentatious		noun	0
+20499	ostracize		noun	0
+20500	overbearing		noun	0
+20501	palatable		noun	0
+20502	patronizing		noun	0
+20503	pejorative		noun	0
+20504	pensive		noun	0
+20505	pernicious		noun	0
+20506	perplex		noun	0
+20507	perplexing		noun	0
+20508	peruse		noun	0
+20509	pessimism		noun	0
+20510	petulant		noun	0
+20511	placate		noun	0
+20512	platitude		noun	0
+20513	profuse		noun	0
+20514	prosaic		noun	0
+20515	pudgy		noun	0
+20516	pugnacious		noun	0
+20517	qualm		noun	0
+20518	quandary		noun	0
+20519	quarrelsome		noun	0
+20520	quench		noun	0
+20521	quibble		noun	0
+20522	rambunctious		noun	0
+20523	raucous		noun	0
+20524	ravenous		noun	0
+20525	recalcitrant		noun	0
+20526	reclusive		noun	0
+20527	remorseful		noun	0
+20528	repugnant		noun	0
+20529	reticent		noun	0
+20530	reverent		noun	0
+20531	revulsion		noun	0
+20532	sagacious		noun	0
+20533	scathing		noun	0
+20534	scornful		noun	0
+20535	scrumptious		noun	0
+20536	scrupulous		noun	0
+20537	seething		noun	0
+20538	shrivel		noun	0
+20539	skimpy		noun	0
+20540	splurge		noun	0
+20541	spry		noun	0
+20542	spurn		noun	0
+20543	squalor		noun	0
+20544	squeamish		noun	0
+20545	stealthy		noun	0
+20546	stupendous		noun	0
+20547	suave		noun	0
+20548	succinct		noun	0
+20549	sulky		noun	0
+20550	sullen		noun	0
+20551	surly		noun	0
+20552	surmount		noun	0
+20553	swanky		noun	0
+20554	swelter		noun	0
+20555	tantalize		noun	0
+20556	tantalizing		noun	0
+20557	tedium		noun	0
+20558	terse		noun	0
+20559	throng		noun	0
+20560	tidings		noun	0
+20561	tirade		noun	0
+20562	torrid		noun	0
+20563	trepidation		noun	0
+20564	trite		noun	0
+20565	truant		noun	0
+20566	trudge		noun	0
+20567	tumult		noun	0
+20568	unabashed		noun	0
+20569	unassuming		noun	0
+20570	undaunted		noun	0
+20571	underrated		noun	0
+20572	unfathomable		noun	0
+20573	unfazed		noun	0
+20574	unkempt		noun	0
+20575	unnerve		noun	0
+20576	unnerving		noun	0
+20577	unrelenting		noun	0
+20578	unseemly		noun	0
+20579	unsettling		noun	0
+20580	unsightly		noun	0
+20581	unwavering		noun	0
+20582	unwieldy		noun	0
+20583	vehement		noun	0
+20584	veracity		noun	0
+20585	verbose		noun	0
+20586	vex		noun	0
+20587	vicarious		noun	0
+20588	vindicate		noun	0
+20589	vindictive		noun	0
+20590	virulent		noun	0
+20591	vivacious		noun	0
+20592	vociferous		noun	0
+20593	voracious		noun	0
+20594	wane		noun	0
+20595	warily		noun	0
+20596	wheedle		noun	0
+20597	wily		noun	0
+20598	wishy-washy		noun	0
+20599	woeful		noun	0
+20600	wrangle		noun	0
+20601	wry		noun	0
+20602	zany		noun	0
+20603	zealous		noun	0
+20604	get angry		noun	0
+20605	hold on to		noun	0
+20606	go too far		noun	0
+20607	search for		noun	0
+20608	so much		noun	0
+20609	so many		noun	0
+20610	be worth		noun	0
+20611	or else		noun	0
+20612	appeal to		noun	0
+20613	loads of		noun	0
+20614	the same		noun	0
+20615	blow away		noun	0
+20616	lock up		noun	0
+20617	give birth to		noun	0
+20618	turn upside down		noun	0
+20619	slip through		noun	0
+20620	go around		noun	0
+20621	turn to		noun	0
+20622	and yet		noun	0
+20623	be based on		noun	0
+20624	lose it		noun	0
+20625	fight over		noun	0
+20626	watch over		noun	0
+20627	spit out		noun	0
+20628	step in		noun	0
+20629	think highly of		noun	0
+20630	be into		noun	0
+20631	put on weight		noun	0
+20632	sell off		noun	0
+20633	weigh down		noun	0
+20634	slip away		noun	0
+20635	that's right		noun	0
+20636	come to		noun	0
+20637	forget it		noun	0
+20638	not give a damn		noun	0
+20639	take home		noun	0
+20640	as much as		noun	0
+20641	as many as		noun	0
+20642	call on		noun	0
+20643	wash up		noun	0
+20644	interfere in		noun	0
+20645	get involved in		noun	0
+20646	act up		noun	0
+20647	get revenge		noun	0
+20648	chip in		noun	0
+20649	get a move on		noun	0
+20650	hold against		noun	0
+20651	draw up		noun	0
+20652	bend down		noun	0
+20653	be involved in		noun	0
+20654	yearn for		noun	0
+20655	curl up		noun	0
+20656	take shelter		noun	0
+20657	take cover		noun	0
+20658	cash machine		noun	0
+20659	scaredy-cat		noun	0
+20660	keep watch		noun	0
+20661	die down		noun	0
+20662	put aside		noun	0
+20663	take shape		noun	0
+20664	it turns out		noun	0
+20665	hope for		noun	0
+20666	come off		noun	0
+20667	run after		noun	0
+20668	for no reason		noun	0
+20669	all this time		noun	0
+20670	pick a fight		noun	0
+20671	at that time		noun	0
+20672	pretty good		noun	0
+20673	amount to		noun	0
+20674	lend a hand		noun	0
+20675	crazy about		noun	0
+20676	over there		noun	0
+20677	no matter		noun	0
+20678	it doesn't matter		noun	0
+20679	be short of		noun	0
+20680	run off		noun	0
+20681	when all is said and done		noun	0
+20682	across from		noun	0
+20683	damn it		noun	0
+20684	on earth		noun	0
+20685	get back to		noun	0
+20686	happen again		noun	0
+20687	get carried away		noun	0
+20688	up there		noun	0
+20689	be in the way		noun	0
+20690	tear off		noun	0
+20691	like crazy		noun	0
+20692	get hold of		noun	0
+20693	say hello to		noun	0
+20694	get discouraged		noun	0
+20695	take a walk		noun	0
+20696	catch sight of		noun	0
+20697	go for it		noun	0
+20698	express oneself		noun	0
+20699	beat around the bush		noun	0
+20700	strike out		noun	0
+20701	beware of		noun	0
+20702	see you		noun	0
+20703	turn back		noun	0
+20704	bed sheet		noun	0
+20705	shed light on		noun	0
+20706	be jealous of		noun	0
+20707	cheer on		noun	0
+20708	abide by		noun	0
+20709	be made up of		noun	0
+20710	get worse		noun	0
+20711	then again		noun	0
+20712	suck up to		noun	0
+20713	in one piece		noun	0
+20714	beg for		noun	0
+20715	go easy on		noun	0
+20716	have a hard time		noun	0
+20717	with regard to		noun	0
+20718	worked up		noun	0
+20719	wiped out		noun	0
+20720	boxer shorts		noun	0
+20721	stress out		noun	0
+20722	pain in the ass		noun	0
+20723	around here		noun	0
+20724	fall over		noun	0
+20725	all the same		noun	0
+20726	over the top		noun	0
+20727	cut short		noun	0
+20728	fix up		noun	0
+20729	round off		noun	0
+20730	traffic circle		noun	0
+20731	in a little while		noun	0
+20732	compared to		noun	0
+20733	all alone		noun	0
+20734	wander around		noun	0
+20735	bound to		noun	0
+20736	uh-huh		noun	0
+20737	what's the matter		noun	0
+20738	toss and turn		noun	0
+20739	on the sly		noun	0
+20740	it looks like		noun	0
+20741	blend in		noun	0
+20742	move over		noun	0
+20743	just like		noun	0
+20744	in the old days		noun	0
+20745	family member		noun	0
+20746	note down		noun	0
+20747	don't tell me		noun	0
+20748	really?		noun	0
+20749	all over the place		noun	0
+20750	stock up on		noun	0
+20751	cause trouble		noun	0
+20752	kick the bucket		noun	0
+20753	make concessions		noun	0
+20754	raise one's voice		noun	0
+20755	go downhill		noun	0
+20756	know how to		noun	0
+20757	don't mention it		noun	0
+20758	not much		noun	0
+20759	starting from		noun	0
+20760	to death		noun	0
+20761	see you tomorrow		noun	0
+20762	type in		noun	0
+20763	have a look		noun	0
+20764	get changed		noun	0
+20765	have had enough		noun	0
+20766	how long		noun	0
+20767	wait on		noun	0
+20768	get gas		noun	0
+20769	a long time		noun	0
+20770	or rather		noun	0
+20771	get going		noun	0
+20772	think up		noun	0
+20773	work for		noun	0
+20774	be on fire		noun	0
+20775	root for		noun	0
+20776	cover for		noun	0
+20777	no need to		noun	0
+20778	pass through		noun	0
+20779	report to		noun	0
+20780	on the line		noun	0
+20781	have a laugh		noun	0
+20782	get mad		noun	0
+20783	can't stand		noun	0
+20784	wave to		noun	0
+20785	get it		noun	0
+20786	get in touch with		noun	0
+20787	agree on		noun	0
+20788	catch up on		noun	0
+20789	since then		noun	0
+20790	love affair		noun	0
+20791	take part		noun	0
+20792	apartment building		noun	0
+20793	head office		noun	0
+20794	make do with		noun	0
+20795	settle for		noun	0
+20796	spill the beans		noun	0
+20797	tear up		noun	0
+20798	business partner		noun	0
+20799	piece of information		noun	0
+20800	hand down		noun	0
+20801	step aside		noun	0
+20802	give way		noun	0
+20803	go without		noun	0
+20804	knock over		noun	0
+20805	musical instrument		noun	0
+20806	make a scene		noun	0
+20807	time off		noun	0
+20808	press conference		noun	0
+20809	shake off		noun	0
+20810	with pleasure		noun	0
+20811	make a U-turn		noun	0
+20812	tie the knot		noun	0
+20813	break even		noun	0
+20814	cut to the chase		noun	0
+20815	hit the road		noun	0
+20816	on the same page		noun	0
+20817	pull an all-nighter		noun	0
+20818	sleep on it		noun	0
+20819	the last straw		noun	0
+20820	under the table		noun	0
+20821	let the cat out of the bag		noun	0
+20822	miss the boat		noun	0
+20823	on cloud nine		noun	0
+20824	once in a blue moon		noun	0
+20825	play it by ear		noun	0
+20826	rule of thumb		noun	0
+20827	see eye to eye		noun	0
+20828	sit on the fence		noun	0
+20829	steal the show		noun	0
+20830	take it with a grain of salt		noun	0
+20831	the ball is in your court		noun	0
+20832	through thick and thin		noun	0
+20833	up in the air		noun	0
+20834	cost an arm and a leg		noun	0
+20835	down to earth		noun	0
+20836	get cold feet		noun	0
+20837	give the benefit of the doubt		noun	0
+20838	go the extra mile		noun	0
+20839	hit the nail on the head		noun	0
+20840	in a nutshell		noun	0
+20841	jump to conclusions		noun	0
+20842	kill two birds with one stone		noun	0
+20843	learn the hard way		noun	0
+20844	make ends meet		noun	0
+20845	no strings attached		noun	0
+20846	off the record		noun	0
+20847	on the fence		noun	0
+20848	pull someone's leg		noun	0
+20849	second-guess		noun	0
+20850	speak of the devil		noun	0
+20851	stab in the back		noun	0
+20852	think twice		noun	0
+20853	turn a blind eye		noun	0
+20854	twist someone's arm		noun	0
+20855	of course not		noun	0
+20856	what a shame		noun	0
+20857	my bad		noun	0
+20858	guess what		noun	0
+20859	long story short		noun	0
+20860	no big deal		noun	0
+20861	no worries		noun	0
+20862	sounds good		noun	0
+20863	that depends		noun	0
+20864	whatever you say		noun	0
