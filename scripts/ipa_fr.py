@@ -151,6 +151,13 @@ BY_HAND = {
     "entartrer": ["ɑ̃taʁtʁe"], "détartrer": ["detaʁtʁe"], "expresso": ["ɛkspʁeso"], "externaliser": ["ɛkstɛʁnalize"],
     "fort heureusement": ["fɔʁtøʁøzmɑ̃"], "improviste": ["ɛ̃pʁɔvist"], "gerçure": ["ʒɛʁsyʁ"], "habiliter": ["abilite"],
     "hypermétrope": ["ipɛʁmetʁɔp"], "intempérie": ["ɛ̃tɑ̃peʁi"], "juillettiste": ["ʒɥijetist"],
+    "c'est pourquoi": ["sɛ puʁkwa"], "bon à rien": ["bɔ̃ na ʁjɛ̃"], "résister à": ["ʁeziste a"],
+    "sans accroc": ["sɑ̃ zakʁo"], "en plus de": ["ɑ̃ plys də"], "plein à craquer": ["plɛ̃ a kʁake"],
+    "coucher avec": ["kuʃe avɛk"], "garder un œil sur": ["ɡaʁde œ̃ nœj syʁ"], "mener à": ["məne a"],
+    "en avant": ["ɑ̃ navɑ̃"], "tout neuf": ["tu nœf"], "monter en flèche": ["mɔ̃te ɑ̃ flɛʃ"],
+    "c'est ça": ["sɛ sa"], "quoi de neuf": ["kwa də nœf"], "ne plus": ["nə ply"], "prêt à": ["pʁɛ a"],
+    "d'un autre côté": ["dœ̃ notʁ kote"], "pas à pas": ["pa za pa"], "conformément à": ["kɔ̃fɔʁmemɑ̃ a"],
+    "ruban adhésif": ["ʁybɑ̃ adezif"], "c'est du gâteau": ["sɛ dy ɡato"],
     # Faux dans Lexique.
     "peur": ["pœʁ"], "peuple": ["pœpl"], "tandis que": ["tɑ̃dikə"], "afin que": ["afɛ̃kə"],
     "parce que": ["paʁskə"], "probable": ["pʁɔbabl"], "diplômer": ["diplome"],
