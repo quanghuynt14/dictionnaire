@@ -32,6 +32,7 @@ POS = {"Danh từ": ("NOM",), "Động từ": ("VER", "AUX"), "Tính từ": ("AD
 BY_HAND = {
     "plus": ["ply", "plys"],
     # Absents de Lexique.
+    "clim": ["klim"], "paramétrer": ["paʁametʁe"],
     "petit-enfant": ["pətitɑ̃fɑ̃"], "représaille": ["ʁəpʁezaj"], "dénuer": ["denɥe"],
     "pom-pom-girl": ["pɔmpɔmɡœʁl"], "boumer": ["bume"], "hirondeau": ["iʁɔ̃do"],
     "tronçonneur": ["tʁɔ̃sɔnœʁ"], "infécond": ["ɛ̃fekɔ̃"], "seoir": ["swaʁ"], "dépourvoir": ["depuʁvwaʁ"],

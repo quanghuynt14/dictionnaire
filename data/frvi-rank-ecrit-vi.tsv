@@ -11,6 +11,8 @@ khi nào	5855.0
 đi qua	4996.5
 của chúng tôi	4535.0
 tìm thấy	4510.5
+người đàn ông	4504.5
+cái gì đó	3961.0
 ở lại	3290.0
 xảy ra	2753.5
 ở nhà	2569.0
@@ -23,6 +25,7 @@ buổi tối	1820.5
 xin chào	1803.5
 nỗi sợ	1767.5
 cái chết	1755.5
+cho xem	1696.0
 điều đó	1510.0
 ít hơn	1470.0
 sắp tới	1422.5
@@ -30,6 +33,7 @@ trả tiền	1219.5
 câu hỏi	1153.0
 em bé	1085.0
 đứa trẻ	1057.0
+tốt nhất	1038.5
 buổi sáng	1014.0
 cùng nhau	997.5
 đi bộ	997.5
@@ -42,6 +46,7 @@ phòng ngủ	776.0
 gọi lại	762.0
 tối nay	762.0
 mọi người	761.0
+đây là	753.5
 phần tiếp theo	734.0
 ở đó	707.5
 về phía	685.5
@@ -52,6 +57,8 @@ bên ngoài	598.0
 đánh nhau	594.5
 phần còn lại	578.5
 của nó	569.5
+bất cứ thứ gì	566.0
+hơn là	563.0
 rất thích	515.0
 câu trả lời	514.5
 phát súng	497.5
@@ -59,6 +66,7 @@ niềm vui	495.5
 đi ngủ	495.0
 sự giúp đỡ	493.5
 thằng ngu	479.5
+đã kết hôn	462.5
 gần như	462.0
 không ai	462.0
 gây ra	454.5
@@ -87,6 +95,7 @@ nhận ra	353.0
 biển báo	347.0
 bài hát	331.0
 cuộc họp	325.0
+cái nào	316.0
 thức dậy	314.0
 sau đó	312.0
 lấy lại	309.0
@@ -162,6 +171,7 @@ anh họ	180.0
 về phía trước	179.5
 vẻ đẹp	177.5
 cuộc đua	176.5
+cứu với	172.0
 bạn trai	171.5
 bộ vest	171.0
 trong số	169.5
@@ -262,6 +272,7 @@ bằng nhau	100.5
 lâu đài	100.5
 tiếng ồn	100.0
 bên kia	99.0
+có vẻ như	99.0
 bài phát biểu	98.0
 vụ tai nạn	98.0
 cuộc nói chuyện	96.5
@@ -344,6 +355,7 @@ vết nứt	70.0
 đơn hàng	69.5
 Nhật Bản	69.0
 người chiến thắng	69.0
+quả cầu	69.0
 tiếng súng	69.0
 đối mặt với	69.0
 kẻ phản bội	68.5
@@ -389,11 +401,14 @@ ký kết	60.5
 ma cà rồng	60.5
 bài thơ	60.0
 công đoàn	59.0
+dè chừng	59.0
+nửa tiếng	59.0
 thở hổn hển	59.0
 lên tàu	58.5
 vàng óng	58.5
 vụ nổ	58.5
 dây thừng	57.5
+người hầu	57.5
 đáng yêu	57.5
 chán ngấy	57.0
 trận đòn	57.0
@@ -439,6 +454,7 @@ thở ra	50.5
 cháu trai	50.0
 cởi quần áo	50.0
 internet	50.0
+một ngày nào đó	50.0
 một phần tư	50.0
 tin chắc	50.0
 đu đưa	50.0
@@ -466,6 +482,7 @@ vết bẩn	46.0
 hoa văn	45.5
 hình xăm	45.5
 thượng nghị sĩ	45.5
+tia sáng	45.0
 cúi chào	44.5
 giao hàng	44.5
 già đi	44.5
@@ -510,10 +527,12 @@ tủ quần áo	40.0
 đáng xấu hổ	40.0
 hộp sọ	39.5
 pha lê	39.5
+tay súng	39.5
 bộ sưu tập	39.0
 làn đường	39.0
 lòng tốt	39.0
 lương hưu	39.0
+mới nhất	39.0
 đạt được	39.0
 bấm còi	38.5
 bồn rửa	38.5
@@ -533,6 +552,7 @@ lời khen	37.5
 đáng tin cậy	37.5
 La Mã	37.0
 chú hề	37.0
+chưa rõ	37.0
 mùa thu	37.0
 nhà sản xuất	37.0
 nói đến	37.0
@@ -598,6 +618,7 @@ cho thấy	31.5
 chuông cửa	31.5
 dàn nhạc	31.5
 gây hại	31.5
+mũ trùm đầu	31.5
 trụ sở chính	31.5
 vỗ nhẹ	31.5
 đổi tiền	31.5
@@ -630,6 +651,7 @@ Liên minh châu Âu	30.5
 Lào	30.5
 Lễ Vu Lan	30.5
 Na Uy	30.5
+Phần Lan	30.5
 Quốc khánh	30.5
 Singapore	30.5
 Sài Gòn	30.5
@@ -677,11 +699,13 @@ biển số	30.5
 biển số xe	30.5
 biểu cảm	30.5
 biểu ngữ	30.5
+biểu thị	30.5
 bom hàng	30.5
 bong gân	30.5
 buôn chuyện	30.5
 buôn dưa lê	30.5
 buông bỏ	30.5
+buông ra	30.5
 buốt giá	30.5
 buồn bực	30.5
 buồn chán	30.5
@@ -715,9 +739,11 @@ bàn học	30.5
 bàn là	30.5
 bàn thắng	30.5
 bàn ăn	30.5
+bàn đầu giường	30.5
 bàn ủi	30.5
 bàng hoàng	30.5
 bàng quang	30.5
+bày mưu	30.5
 bác gái	30.5
 bác sĩ gia đình	30.5
 bác sĩ thú y	30.5
@@ -802,6 +828,7 @@ bóng người	30.5
 bóng đèn	30.5
 bóp còi	30.5
 bóp kèn	30.5
+bóp nghẹt	30.5
 bông gòn	30.5
 bông hoa	30.5
 bông hồng	30.5
@@ -837,6 +864,7 @@ bưu phẩm	30.5
 bưu tá	30.5
 bước chân	30.5
 bước nhảy	30.5
+bước tiếp	30.5
 bước vào	30.5
 bướng	30.5
 bạc bẽo	30.5
@@ -848,6 +876,7 @@ bạn cùng phòng	30.5
 bạn học	30.5
 bạn nhậu	30.5
 bạn thân	30.5
+bạt tai	30.5
 bả vai	30.5
 bản báo cáo	30.5
 bản cập nhật	30.5
@@ -855,6 +884,7 @@ bản dịch	30.5
 bản in	30.5
 bản nháp	30.5
 bản photo	30.5
+bản phác thảo	30.5
 bản sắc	30.5
 bản tin	30.5
 bản tóm tắt	30.5
@@ -872,6 +902,7 @@ bảo hành	30.5
 bấm chuông	30.5
 bấm nhầm	30.5
 bấm nút	30.5
+bất bình	30.5
 bất hiếu	30.5
 bất hòa	30.5
 bất khả chiến bại	30.5
@@ -895,9 +926,12 @@ bắt quả tang	30.5
 bắt tay vào	30.5
 bằng cử nhân	30.5
 bằng lái xe	30.5
+bằng miệng	30.5
 bằng mọi giá	30.5
+bằng tay	30.5
 bằng thạc sĩ	30.5
 bằng tiến sĩ	30.5
+bằng tiền mặt	30.5
 bẻ cong	30.5
 bẻ khớp ngón tay	30.5
 bẽn lẽn	30.5
@@ -949,6 +983,7 @@ bốc khói	30.5
 bốc mùi	30.5
 bốc thăm	30.5
 bốn mùa	30.5
+bồn hoa	30.5
 bồn rửa bát	30.5
 bồn rửa chén	30.5
 bồn rửa mặt	30.5
@@ -961,6 +996,7 @@ bộ lọc	30.5
 bộ phim	30.5
 bộ tóc giả	30.5
 bộ xương	30.5
+bộ điều khiển	30.5
 bộc trực	30.5
 bội bạc	30.5
 bột canh	30.5
@@ -1009,6 +1045,7 @@ che phủ	30.5
 chen chúc	30.5
 chen lấn	30.5
 chi li	30.5
+chia nhỏ	30.5
 chim cánh cụt	30.5
 chim công	30.5
 chim én	30.5
@@ -1020,13 +1057,16 @@ chiều dài	30.5
 chiều hư	30.5
 chiều rộng	30.5
 chiều sâu	30.5
+chiều theo	30.5
 cho biết	30.5
 cho bú	30.5
+cho chắc	30.5
 cho con bú	30.5
 cho leo cây	30.5
 cho muối	30.5
 cho nghỉ việc	30.5
 cho thuê	30.5
+cho tôi hỏi	30.5
 cho vay	30.5
 cho vay nặng lãi	30.5
 cho vào	30.5
@@ -1035,6 +1075,7 @@ cho đến khi	30.5
 cho đến nay	30.5
 chu vi	30.5
 chua cay	30.5
+chua chát	30.5
 chua loét	30.5
 chua lè	30.5
 chua ngoa	30.5
@@ -1044,6 +1085,7 @@ chung tình	30.5
 chuyên cần	30.5
 chuyên mục	30.5
 chuyên sâu	30.5
+chuyên về	30.5
 chuyến tham quan	30.5
 chuyến thám hiểm	30.5
 chuyển giới	30.5
@@ -1052,6 +1094,7 @@ chuyển sang	30.5
 chuyển thể	30.5
 chuyện bịa	30.5
 chuyện hoang đường	30.5
+chuyện nhỏ	30.5
 chuyện phiếm	30.5
 chuyện vặt	30.5
 chuyện điên rồ	30.5
@@ -1061,6 +1104,7 @@ chuồn chuồn	30.5
 chuồng gà	30.5
 chuộc lỗi	30.5
 chuột hamster	30.5
+chuột lang	30.5
 chuột máy tính	30.5
 chuột rút	30.5
 chào buổi sáng	30.5
@@ -1091,6 +1135,7 @@ chém gió	30.5
 chép bài	30.5
 chép miệng	30.5
 chê bai	30.5
+chìa ra	30.5
 chí mạng	30.5
 chín tới	30.5
 chín vừa	30.5
@@ -1099,10 +1144,12 @@ chính khách	30.5
 chính mình	30.5
 chính tả	30.5
 chó con	30.5
+chói mắt	30.5
 chói tai	30.5
 chôm chôm	30.5
 chùa chiền	30.5
 chùi miệng	30.5
+chùn bước	30.5
 chú Cuội	30.5
 chú bác	30.5
 chú lùn	30.5
@@ -1115,6 +1162,7 @@ chăm chút	30.5
 chăm sóc sức khỏe	30.5
 chăn bông	30.5
 chưa bao giờ	30.5
+chưa chắc	30.5
 chưa từng có	30.5
 chương trình học	30.5
 chạy chọt	30.5
@@ -1126,11 +1174,14 @@ chải tóc	30.5
 chải đầu	30.5
 chảnh chọe	30.5
 chảo chống dính	30.5
+chảo rán	30.5
 chảy máu cam	30.5
 chảy nước mắt	30.5
+chảy xệ	30.5
 chấm bài	30.5
 chấm công	30.5
 chấm điểm	30.5
+chấp nhận được	30.5
 chất liệu	30.5
 chất phác	30.5
 chất tẩy rửa	30.5
@@ -1150,6 +1201,8 @@ chắn bùn	30.5
 chắp tay	30.5
 chắt	30.5
 chắt bóp	30.5
+chẳng ai	30.5
+chẳng bao lâu nữa	30.5
 chẳng hạn như	30.5
 chẳng mấy chốc	30.5
 chặng đường	30.5
@@ -1157,10 +1210,12 @@ chặt chém	30.5
 chế độ im lặng	30.5
 chế độ máy bay	30.5
 chế độ ăn	30.5
+chết lặng	30.5
 chết máy	30.5
 chết rồi	30.5
 chết đi được	30.5
 chết đói	30.5
+chỉ có	30.5
 chỉ có điều	30.5
 chỉ nha khoa	30.5
 chỉ ra	30.5
@@ -1198,6 +1253,7 @@ chợ búa	30.5
 chợ nổi	30.5
 chợ trời	30.5
 chợ đêm	30.5
+chợ đồ cũ	30.5
 chợp mắt	30.5
 chụp X-quang	30.5
 chụp cắt lớp	30.5
@@ -1219,7 +1275,9 @@ chữ Nôm	30.5
 chữ hoa	30.5
 chữ in hoa	30.5
 chữ thường	30.5
+chữa bệnh	30.5
 chữa lành	30.5
+co giãn	30.5
 co lại	30.5
 coi bói	30.5
 coi là	30.5
@@ -1228,6 +1286,7 @@ con dâu	30.5
 con giáp	30.5
 con lai	30.5
 con mồi	30.5
+con non	30.5
 con nợ	30.5
 con riêng	30.5
 con rể	30.5
@@ -1253,6 +1312,7 @@ cuộc thảm sát	30.5
 cuộc thảo luận	30.5
 cuộc tranh luận	30.5
 cuộc ẩu đả	30.5
+cuộn tròn	30.5
 cà khịa	30.5
 cà muối	30.5
 cà pháo	30.5
@@ -1287,7 +1347,9 @@ cách giải quyết	30.5
 cách làm	30.5
 cách nhìn	30.5
 cách phát âm	30.5
+cách âm	30.5
 cách đây	30.5
+cái gì	30.5
 cái khác	30.5
 cái lạnh	30.5
 cái nhìn	30.5
@@ -1303,6 +1365,7 @@ cánh mũi	30.5
 cánh tả	30.5
 cáp quang	30.5
 cáp sạc	30.5
+cáu bẩn	30.5
 cáu bẳn	30.5
 cáu tiết	30.5
 câu thần chú	30.5
@@ -1334,7 +1397,9 @@ còn lại	30.5
 còng tay	30.5
 có bầu	30.5
 có chủ ý	30.5
+có cơ sở	30.5
 có duyên	30.5
+có ga	30.5
 có gì đâu	30.5
 có hiệu lực	30.5
 có hiệu quả	30.5
@@ -1344,15 +1409,22 @@ có lãi	30.5
 có lỗi	30.5
 có lợi	30.5
 có một không hai	30.5
+có nguy cơ	30.5
+có năng khiếu	30.5
 có năng lực	30.5
+có sức thuyết phục	30.5
 có thật	30.5
 có thế lực	30.5
 có tiếng	30.5
+có trách nhiệm	30.5
 có tác dụng	30.5
+có tình người	30.5
 có uy tín	30.5
 có xu hướng	30.5
 có ý nghĩa	30.5
+có đạo đức	30.5
 cóc cần	30.5
+cót két	30.5
 cô bé	30.5
 cô dì	30.5
 cô đọng	30.5
@@ -1367,6 +1439,7 @@ cùng lắm	30.5
 cùng một lúc	30.5
 cùng với	30.5
 cú hích	30.5
+cú ném	30.5
 cú sút	30.5
 cú điện thoại	30.5
 cú đánh	30.5
@@ -1379,7 +1452,9 @@ cúng giỗ	30.5
 cúp học	30.5
 cúp nước	30.5
 cúp điện	30.5
+cút đi	30.5
 căn cước công dân	30.5
+căn cứ vào	30.5
 căn hộ chung cư	30.5
 căn nhà	30.5
 căng tin	30.5
@@ -1403,6 +1478,7 @@ cư ngụ	30.5
 cưa cẩm	30.5
 cưa đổ	30.5
 cưng chiều	30.5
+cướp phá	30.5
 cười ha hả	30.5
 cười nhạo	30.5
 cười phá lên	30.5
@@ -1426,17 +1502,20 @@ cải thảo	30.5
 cảm cúm	30.5
 cảm lạnh	30.5
 cảm nắng	30.5
+cản đường	30.5
 cảnh quay	30.5
 cảnh sát giao thông	30.5
 cấp ba	30.5
 cấp hai	30.5
 cấp một	30.5
 cấp thiết	30.5
+cấp vốn	30.5
 cấu	30.5
 cấu hình	30.5
 cấy lúa	30.5
 cần cù	30.5
 cần mẫn	30.5
+cần phải	30.5
 cần điều khiển	30.5
 cầu chì	30.5
 cầu dao	30.5
@@ -1448,6 +1527,7 @@ cầu thủ dự bị	30.5
 cầu toàn	30.5
 cầu vượt	30.5
 cận thị	30.5
+cập bến	30.5
 cậu mợ	30.5
 cậu ấy	30.5
 cắm hoa	30.5
@@ -1460,10 +1540,12 @@ cắt cỏ	30.5
 cắt lát	30.5
 cắt móng tay	30.5
 cắt ngang	30.5
+cắt ngắn	30.5
 cắt tóc	30.5
 cắt tỉa	30.5
 cắt đứt	30.5
 cằm đôi	30.5
+cằn cỗi	30.5
 cẳng chân	30.5
 cặm cụi	30.5
 cặp sách	30.5
@@ -1483,6 +1565,7 @@ cổ động viên	30.5
 cộc cằn	30.5
 cộc lốc	30.5
 cội nguồn	30.5
+cộng dồn	30.5
 cột mốc	30.5
 cột tóc	30.5
 cột điện	30.5
@@ -1520,9 +1603,12 @@ cửa chính	30.5
 cửa hàng tiện lợi	30.5
 cửa khẩu	30.5
 cửa ra vào	30.5
+cửa sông	30.5
+cửa vào	30.5
 cựa quậy	30.5
 cực hình	30.5
 cực khoái	30.5
+cực nhọc	30.5
 cực nhỏ	30.5
 da dẻ	30.5
 da đầu	30.5
@@ -1536,6 +1622,7 @@ diễn giả	30.5
 diễn ra	30.5
 diễn viên hài	30.5
 diễn viên múa	30.5
+diễn đạt lại	30.5
 do đó	30.5
 du học sinh	30.5
 dung tích	30.5
@@ -1556,6 +1643,7 @@ dây kéo	30.5
 dây nịt	30.5
 dây phơi	30.5
 dây thun	30.5
+dây đai	30.5
 dãy núi	30.5
 dè dặt	30.5
 dè sẻn	30.5
@@ -1563,11 +1651,14 @@ dép lê	30.5
 dì ghẻ	30.5
 dí dỏm	30.5
 dò hỏi	30.5
+dù sao cũng	30.5
 dù sao thì	30.5
 dù sao đi nữa	30.5
 dùng chung	30.5
 dùng hết	30.5
 dùng được	30.5
+dùng đến	30.5
+dư dả	30.5
 dưa chua	30.5
 dưa chuột	30.5
 dưa chuột muối	30.5
@@ -1604,12 +1695,14 @@ dầu xả	30.5
 dẫn trước	30.5
 dẫn đến	30.5
 dập ghim	30.5
+dập máy	30.5
 dập tắt	30.5
 dậy muộn	30.5
 dậy sớm	30.5
 dậy thì	30.5
 dắt tay	30.5
 dắt xe	30.5
+dẻo dai	30.5
 dẻo miệng	30.5
 dế mèn	30.5
 dễ bảo	30.5
@@ -1618,6 +1711,8 @@ dễ bị tổn thương	30.5
 dễ gần	30.5
 dễ hiểu	30.5
 dễ lây	30.5
+dễ như ăn kẹo	30.5
+dễ xúc động	30.5
 dễ ợt	30.5
 dị tính	30.5
 dị tật	30.5
@@ -1627,8 +1722,10 @@ dọn nhà	30.5
 dọn phòng	30.5
 dọn sạch	30.5
 dọn vào	30.5
+dốc đứng	30.5
 dồn dập	30.5
 dỗ dành	30.5
+dỗ ngọt	30.5
 dỗi	30.5
 dột	30.5
 dời lại	30.5
@@ -1637,6 +1734,7 @@ dửng dưng	30.5
 dự báo thời tiết	30.5
 dựa vào	30.5
 dựng lên	30.5
+dựng lại	30.5
 e dè	30.5
 e thẹn	30.5
 em chồng	30.5
@@ -1684,6 +1782,7 @@ giá đỗ	30.5
 giác hơi	30.5
 giám khảo	30.5
 giáo hoàng	30.5
+giáo lý	30.5
 giáo trình	30.5
 giáo viên chủ nhiệm	30.5
 giãn cách	30.5
@@ -1730,6 +1829,7 @@ giấy tờ xe	30.5
 giấy vệ sinh	30.5
 giấy ăn	30.5
 giấy đăng ký kết hôn	30.5
+giẫm lên	30.5
 giậm chân	30.5
 giậm chân tại chỗ	30.5
 giận dỗi	30.5
@@ -1744,6 +1844,7 @@ giọng nói	30.5
 giỏ hàng	30.5
 giỏ đồ	30.5
 giỏi lắm	30.5
+giống như	30.5
 giỗ	30.5
 giỗ Tổ	30.5
 giới thượng lưu	30.5
@@ -1767,6 +1868,7 @@ gào lên	30.5
 gàu	30.5
 gác lại	30.5
 gác lửng	30.5
+gán cho	30.5
 gánh hàng rong	30.5
 gánh nặng	30.5
 gáo	30.5
@@ -1774,6 +1876,7 @@ gây gổ	30.5
 gây quỹ	30.5
 gây sốc	30.5
 gây sức ép	30.5
+gây tranh cãi	30.5
 gã khổng lồ	30.5
 gãi ngứa	30.5
 gãi đầu	30.5
@@ -1811,6 +1914,7 @@ gầy gò	30.5
 gầy nhom	30.5
 gầy trơ xương	30.5
 gật đầu	30.5
+gắn với	30.5
 gắng sức	30.5
 gặp khó khăn	30.5
 gặp nhau	30.5
@@ -1835,6 +1939,7 @@ gối đầu	30.5
 gốm sứ	30.5
 gội đầu	30.5
 gộp lại	30.5
+gỡ rối	30.5
 gợi lên	30.5
 gợi lại	30.5
 gợi nhớ	30.5
@@ -1848,6 +1953,7 @@ gửi xe	30.5
 ha hả	30.5
 ham chơi	30.5
 ham học	30.5
+hay chuyện	30.5
 hay dỗi	30.5
 hay ghen	30.5
 hay quá	30.5
@@ -1918,8 +2024,10 @@ hành phi	30.5
 há miệng	30.5
 hái lộc	30.5
 háo thắng	30.5
+háu ăn	30.5
 hãng hàng không	30.5
 hèn gì	30.5
+hé mở	30.5
 hì hục	30.5
 hình bầu dục	30.5
 hình chữ nhật	30.5
@@ -1935,8 +2043,10 @@ hòn đá	30.5
 hòn đảo	30.5
 hóa thân	30.5
 hóa vàng	30.5
+hóa đá	30.5
 hóa đơn tiền điện	30.5
 hói đầu	30.5
+hóm hỉnh	30.5
 hôi rình	30.5
 hôn má	30.5
 húp	30.5
@@ -1982,11 +2092,13 @@ hết cách	30.5
 hết hàng	30.5
 hết hạn	30.5
 hết pin	30.5
+hết thuốc chữa	30.5
 hết tiền điện thoại	30.5
 hết xăng	30.5
 hễ	30.5
 hệ thống sưởi	30.5
 hệ điều hành	30.5
+hỉ mũi	30.5
 họ ngoại	30.5
 họ nội	30.5
 họa tiết	30.5
@@ -2069,6 +2181,7 @@ khiếm thị	30.5
 khiếu hài hước	30.5
 kho hàng	30.5
 khoa cấp cứu	30.5
+khoa trương	30.5
 khoai lang	30.5
 khoai mì	30.5
 khoai môn	30.5
@@ -2078,7 +2191,9 @@ khoan đã	30.5
 khoanh chân	30.5
 khom lưng	30.5
 khoác vai	30.5
+khoản chi	30.5
 khoản nợ	30.5
+khoản thanh toán	30.5
 khoảng thời gian	30.5
 khoảng trống	30.5
 khu bảo tồn	30.5
@@ -2100,18 +2215,23 @@ khuyên nhủ	30.5
 khuyên tai	30.5
 khuyến cáo	30.5
 khuyến nghị	30.5
+khuôn sáo	30.5
 khuôn viên trường	30.5
 khuỷu tay	30.5
+khác người	30.5
 khác nhau	30.5
 khách mời	30.5
 khách quen	30.5
 khách tham quan	30.5
+khái quát	30.5
 khám bệnh	30.5
 khám sức khỏe	30.5
 khát nước	30.5
 khéo mồm	30.5
 khéo tay	30.5
 khéo ăn khéo nói	30.5
+khép hờ	30.5
+khép lại	30.5
 khét lẹt	30.5
 khê	30.5
 khí chất	30.5
@@ -2150,13 +2270,19 @@ không gian mạng	30.5
 không hề	30.5
 không kịp	30.5
 không may	30.5
+không phải là	30.5
 không quan trọng	30.5
 không sao	30.5
+không sao đâu	30.5
+không thành	30.5
 không thì	30.5
+không thể chối cãi	30.5
+không thể thiếu	30.5
 không tốt	30.5
 không đáng	30.5
 không đáng kể	30.5
 không đúng	30.5
+không đúng mực	30.5
 không được	30.5
 không đều	30.5
 không đời nào	30.5
@@ -2173,6 +2299,7 @@ khăn quàng đỏ	30.5
 khăn trải bàn	30.5
 khăn trải giường	30.5
 khước từ	30.5
+khấu trừ	30.5
 khắc họa	30.5
 khế	30.5
 khỏe khoắn	30.5
@@ -2189,6 +2316,7 @@ ki-lô-mét	30.5
 kim chỉ	30.5
 kinh giới	30.5
 kinh nguyệt	30.5
+kiếm sống	30.5
 kiếm được	30.5
 kiều bào	30.5
 kiểm duyệt	30.5
@@ -2221,6 +2349,7 @@ kẹt xỉ	30.5
 kẻ bịp bợm	30.5
 kẻ cả	30.5
 kẻ gian lận	30.5
+kẻ thô lỗ	30.5
 kẻ ăn bám	30.5
 kẽ hở	30.5
 kẽ răng	30.5
@@ -2228,6 +2357,7 @@ kế sinh nhai	30.5
 kế toán viên	30.5
 kết hôn với	30.5
 kể lại	30.5
+kể từ	30.5
 kể từ khi	30.5
 kể từ đó	30.5
 kệ nó	30.5
@@ -2248,12 +2378,14 @@ lan rộng	30.5
 lanh lẹ	30.5
 lanh lợi	30.5
 lao dốc	30.5
+lao tới	30.5
 lao vào	30.5
 lao xuống	30.5
 lau mồ hôi	30.5
 lau nhà	30.5
 lau nước mắt	30.5
 lem luốc	30.5
+leng keng	30.5
 leo cây	30.5
 leo lét	30.5
 leo lên	30.5
@@ -2276,6 +2408,7 @@ loãng toẹt	30.5
 loãng xương	30.5
 loạn thị	30.5
 loạng choạng	30.5
+loảng xoảng	30.5
 lung lay	30.5
 lung linh	30.5
 luôn thể	30.5
@@ -2293,14 +2426,19 @@ làm giấy tờ	30.5
 làm hòa	30.5
 làm móng	30.5
 làm nũng	30.5
+làm ra	30.5
 làm rõ	30.5
+làm rơi	30.5
 làm suy yếu	30.5
 làm sáng tỏ	30.5
 làm thay	30.5
 làm theo	30.5
 làm thêm	30.5
 làm thêm giờ	30.5
+làm tốt lắm	30.5
+làm việc từ xa	30.5
 làm xước	30.5
+làm ẩu	30.5
 làn da	30.5
 làn gió nhẹ	30.5
 làng nghề	30.5
@@ -2326,6 +2464,7 @@ lém lỉnh	30.5
 lên cao	30.5
 lên cân	30.5
 lên kế hoạch	30.5
+lên lịch	30.5
 lên trên	30.5
 lên tới	30.5
 lên án	30.5
@@ -2351,12 +2490,14 @@ lòng đỏ	30.5
 lóng lánh	30.5
 lóng ngóng	30.5
 lô đất	30.5
+lôi ra	30.5
 lông chim	30.5
 lông mi	30.5
 lông nách	30.5
 lù đù	30.5
 lùi lại	30.5
 lùi xe	30.5
+lùm cây	30.5
 lùn tịt	30.5
 lú lẫn	30.5
 lúc nào cũng	30.5
@@ -2382,6 +2523,7 @@ lướt web	30.5
 lười nhác	30.5
 lường trước	30.5
 lạ thay	30.5
+lạc điệu	30.5
 lạc đường	30.5
 lại gần	30.5
 lạm phát	30.5
@@ -2394,6 +2536,7 @@ lạt	30.5
 lảo đảo	30.5
 lấm lem	30.5
 lất phất	30.5
+lấy cớ	30.5
 lấy trộm	30.5
 lầm lì	30.5
 lần cuối	30.5
@@ -2427,6 +2570,7 @@ lệnh ân xá	30.5
 lịch hẹn	30.5
 lọ hoa	30.5
 lọn tóc	30.5
+lọt vào	30.5
 lố lăng	30.5
 lốc xoáy	30.5
 lối sống	30.5
@@ -2447,8 +2591,10 @@ lộn ngược	30.5
 lột da	30.5
 lột vỏ	30.5
 lớp chọn	30.5
+lớp lót	30.5
 lớp trưởng	30.5
 lờ mờ	30.5
+lờ đi	30.5
 lờ đờ	30.5
 lời chia buồn	30.5
 lời chúc	30.5
@@ -2466,6 +2612,7 @@ lời từ biệt	30.5
 lời đồn	30.5
 lởm chởm	30.5
 lỡ chuyến	30.5
+lừa phỉnh	30.5
 lực lưỡng	30.5
 ma sói	30.5
 ma-nơ-canh	30.5
@@ -2480,6 +2627,7 @@ mau quên	30.5
 may mắn thay	30.5
 may quá	30.5
 may vá	30.5
+minh chứng	30.5
 minh tinh	30.5
 miến	30.5
 miếu	30.5
@@ -2500,6 +2648,7 @@ muối tiêu	30.5
 muối vừng	30.5
 muối ớt	30.5
 muỗi vằn	30.5
+mà không	30.5
 màn chống muỗi	30.5
 màn cửa	30.5
 màn hình cảm ứng	30.5
@@ -2524,6 +2673,7 @@ mái vòm	30.5
 mát rượi	30.5
 mát-xa	30.5
 máy bàn	30.5
+máy bán hàng tự động	30.5
 máy ghi âm	30.5
 máy hút bụi	30.5
 máy khoan	30.5
@@ -2625,15 +2775,18 @@ mảnh vỡ	30.5
 mảnh vụn	30.5
 mảy may	30.5
 mất bình tĩnh	30.5
+mất kiểm soát	30.5
 mất nước	30.5
 mất phương hướng	30.5
 mất sóng	30.5
+mất uy tín	30.5
 mất điện	30.5
 mấy giờ	30.5
 mầm non	30.5
 mẩu thuốc lá	30.5
 mắc màn	30.5
 mắc mưa	30.5
+mắc nợ	30.5
 mắc tiền	30.5
 mắm nêm	30.5
 mắm tép	30.5
@@ -2647,6 +2800,7 @@ mặn chát	30.5
 mặn mà	30.5
 mặt ngoài	30.5
 mặt trái	30.5
+mặt đối mặt	30.5
 mẹ chồng	30.5
 mẹ vợ	30.5
 mến khách	30.5
@@ -2674,10 +2828,12 @@ mộc mạc	30.5
 mộc nhĩ	30.5
 một lát	30.5
 một lúc	30.5
+một lần nữa	30.5
 một phần	30.5
 một phần ba	30.5
 một phần năm	30.5
 một trong hai	30.5
+mới vào nghề	30.5
 mờ dần	30.5
 mờ mịt	30.5
 mở khóa	30.5
@@ -2697,6 +2853,7 @@ nem chua	30.5
 nem rán	30.5
 ngan	30.5
 ngang ngược	30.5
+ngang nhau	30.5
 ngang qua	30.5
 ngay bây giờ	30.5
 ngay cả	30.5
@@ -2706,6 +2863,7 @@ ngay từ đầu	30.5
 nghe lén	30.5
 nghe lời	30.5
 nghe máy	30.5
+nghe theo	30.5
 nghe trộm	30.5
 nghiêm nghị	30.5
 nghiêng về	30.5
@@ -2720,6 +2878,7 @@ nghẹt mũi	30.5
 nghề mộc	30.5
 nghề thủ công	30.5
 nghệ nhân	30.5
+nghỉ giải lao	30.5
 nghỉ hưu	30.5
 nghỉ học	30.5
 nghỉ lễ	30.5
@@ -2727,6 +2886,8 @@ nghỉ thai sản	30.5
 nghỉ trưa	30.5
 nghỉ ốm	30.5
 nghị định	30.5
+ngoe nguẩy	30.5
+ngon mắt	30.5
 ngon tuyệt	30.5
 ngoài khơi	30.5
 ngoái đầu	30.5
@@ -2734,6 +2895,7 @@ ngoáy mũi	30.5
 ngoại ngữ	30.5
 ngoại tệ	30.5
 ngoảnh lại	30.5
+ngoằn ngoèo	30.5
 nguyên lý	30.5
 nguyên thủy	30.5
 nguyên đơn	30.5
@@ -2753,6 +2915,7 @@ ngái ngủ	30.5
 ngáp	30.5
 ngân quỹ	30.5
 ngân vang	30.5
+ngây ngất	30.5
 ngã ba	30.5
 ngã ngửa	30.5
 ngã năm	30.5
@@ -2805,6 +2968,7 @@ người nước ngoài	30.5
 người nổi tiếng	30.5
 người phát ngôn	30.5
 người phụ trách	30.5
+người quay phim	30.5
 người quen	30.5
 người quá cố	30.5
 người quản lý	30.5
@@ -2821,16 +2985,22 @@ người vô gia cư	30.5
 người xem	30.5
 người yêu cũ	30.5
 người đi bộ	30.5
+người đó	30.5
 người đóng thế	30.5
+người đấu tranh	30.5
 người đồng tính	30.5
 người độc thân	30.5
+người ở	30.5
 ngại ngùng	30.5
 ngấu nghiến	30.5
+ngầm hiểu	30.5
 ngẩng đầu	30.5
 ngẫm nghĩ	30.5
 ngẫu hứng	30.5
 ngập lụt	30.5
 ngắm nhìn	30.5
+ngắt kết nối	30.5
+ngọ nguậy	30.5
 ngọn núi	30.5
 ngọn đuốc	30.5
 ngọt lịm	30.5
@@ -2862,6 +3032,7 @@ nheo mắt	30.5
 nhi đồng	30.5
 nhiều chuyện	30.5
 nhiều hơn	30.5
+nhiều loại	30.5
 nhiều lần	30.5
 nhiều nhất	30.5
 nhiệt thành	30.5
@@ -2877,6 +3048,7 @@ nhà cung cấp	30.5
 nhà cấp bốn	30.5
 nhà dưỡng lão	30.5
 nhà giáo	30.5
+nhà hảo tâm	30.5
 nhà hộ sinh	30.5
 nhà lãnh đạo	30.5
 nhà lầu	30.5
@@ -2926,8 +3098,11 @@ nhíu mày	30.5
 nhóm bạn	30.5
 nhóm chat	30.5
 nhóm máu	30.5
+nhô ra	30.5
 nhõng nhẽo	30.5
 nhún vai	30.5
+nhăn mặt	30.5
+nhăn nheo	30.5
 như cái máy	30.5
 như mọi khi	30.5
 như nhau	30.5
@@ -2952,8 +3127,10 @@ nhập quốc tịch	30.5
 nhậu nhẹt	30.5
 nhắm vào	30.5
 nhẵn thín	30.5
+nhặt nhạnh	30.5
 nhễ nhại	30.5
 nhịn ăn	30.5
+nhịp nhàng	30.5
 nhịp tim	30.5
 nhịp độ	30.5
 nhỏ nhen	30.5
@@ -2972,6 +3149,8 @@ nhờ đến	30.5
 nhợt nhạt	30.5
 nhức mỏi	30.5
 nhức đầu	30.5
+những người	30.5
+nhựa cây	30.5
 nhựa đường	30.5
 niêm yết	30.5
 niềm an ủi	30.5
@@ -2986,6 +3165,7 @@ nâng niu	30.5
 nã pháo	30.5
 ném bom	30.5
 nét mặt	30.5
+nét riêng	30.5
 nêm	30.5
 nêm nếm	30.5
 nên thơ	30.5
@@ -2996,10 +3176,13 @@ nín thở	30.5
 nòng nọc	30.5
 nóc nhà	30.5
 nói bóng gió	30.5
+nói cách khác	30.5
 nói kháy	30.5
+nói linh tinh	30.5
 nói lắp	30.5
 nói móc	30.5
 nói ngắn gọn	30.5
+nói nhiều	30.5
 nói nhảm	30.5
 nói phét	30.5
 nói ra	30.5
@@ -3072,6 +3255,7 @@ nằm dài	30.5
 nằm nghiêng	30.5
 nằm ngửa	30.5
 nằm sấp	30.5
+nằm ườn	30.5
 nằm ở	30.5
 nặc mùi	30.5
 nếm thử	30.5
@@ -3100,6 +3284,7 @@ nổ tung	30.5
 nổi lên	30.5
 nổi mề đay	30.5
 nổi điên	30.5
+nỗi khổ	30.5
 nỗi nhục	30.5
 nỗi ám ảnh	30.5
 nội tạng	30.5
@@ -3111,6 +3296,7 @@ nở hoa	30.5
 nụ cười	30.5
 nụ hoa	30.5
 nức nở	30.5
+nứt nẻ	30.5
 nứt tường	30.5
 nửa đường	30.5
 nữ tu	30.5
@@ -3121,11 +3307,13 @@ oi ả	30.5
 om	30.5
 ong bắp cày	30.5
 oxy già	30.5
+oán giận	30.5
 pha trộn	30.5
 phai màu	30.5
 phanh gấp	30.5
 phanh xe	30.5
 phao thi	30.5
+phe phái	30.5
 phi đội	30.5
 phim hoạt hình	30.5
 phim tài liệu	30.5
@@ -3134,18 +3322,21 @@ phiến quân	30.5
 phiếu bầu	30.5
 phong thái	30.5
 phong thủy	30.5
+phun ra	30.5
 phá rừng	30.5
 phá sóng	30.5
 phá sạch	30.5
 phá vỡ	30.5
 phái viên	30.5
 phái đoàn	30.5
+phát cuồng	30.5
 phát ngán	30.5
 phát ngôn viên	30.5
 phát ra	30.5
 phát trực tiếp	30.5
 phát điên	30.5
 phân biệt chủng tộc	30.5
+phân bổ	30.5
 phân số	30.5
 phép cộng	30.5
 phép lạ	30.5
@@ -3155,6 +3346,7 @@ phép trừ	30.5
 phí cầu đường	30.5
 phí ship	30.5
 phí vận chuyển	30.5
+phía trong	30.5
 phía trên	30.5
 phích cắm	30.5
 phím tắt	30.5
@@ -3179,6 +3371,7 @@ phóng khoáng	30.5
 phóng nhanh	30.5
 phóng to	30.5
 phông chữ	30.5
+phù hợp với	30.5
 phúc hậu	30.5
 phũ phàng	30.5
 phơi quần áo	30.5
@@ -3190,6 +3383,7 @@ phạt tiền	30.5
 phải chịu	30.5
 phải không	30.5
 phản bác	30.5
+phản trắc	30.5
 phần kết	30.5
 phần mở đầu	30.5
 phố cổ	30.5
@@ -3202,6 +3396,7 @@ phụ bạc	30.5
 phụ bếp	30.5
 phụ kiện	30.5
 phụ lục	30.5
+phủ đầy	30.5
 pin dự phòng	30.5
 qua loa	30.5
 qua môn	30.5
@@ -3212,6 +3407,7 @@ quai hàm	30.5
 quan họ	30.5
 quan liêu	30.5
 quan niệm sống	30.5
+quan tâm đến	30.5
 quang đãng	30.5
 quanh co	30.5
 quanh đây	30.5
@@ -3224,6 +3420,8 @@ quay đầu xe	30.5
 que diêm	30.5
 que thử thai	30.5
 quen với	30.5
+quy cho	30.5
+quyến luyến	30.5
 quyền riêng tư	30.5
 quyền sở hữu	30.5
 quyền tự do	30.5
@@ -3249,6 +3447,7 @@ quét mã	30.5
 quét nhà	30.5
 quê ở	30.5
 quên mất	30.5
+quên đi	30.5
 quý bà	30.5
 quạt máy	30.5
 quạt trần	30.5
@@ -3272,7 +3471,9 @@ quốc ngữ	30.5
 quốc phòng	30.5
 quỳ gối	30.5
 quỷ quyệt	30.5
+ra hoa	30.5
 ra khỏi	30.5
+ra mồ hôi	30.5
 ra nước ngoài	30.5
 ra sao	30.5
 ranh ma	30.5
@@ -3331,6 +3532,7 @@ răng khôn	30.5
 răng khểnh	30.5
 răng sữa	30.5
 rơi nước mắt	30.5
+rơi vào	30.5
 rưng rưng	30.5
 rước dâu	30.5
 rước đèn	30.5
@@ -3354,6 +3556,7 @@ rẽ phải	30.5
 rẽ trái	30.5
 rết	30.5
 rễ cây	30.5
+rối trí	30.5
 rốn	30.5
 rớt môn	30.5
 rớt mạng	30.5
@@ -3370,8 +3573,10 @@ rửa chén	30.5
 rửa mặt	30.5
 rửa tay	30.5
 rửa xe	30.5
+rực lửa	30.5
 sa pô chê	30.5
 sa sút	30.5
+sai phạm	30.5
 sai rồi	30.5
 san bằng	30.5
 sang chảnh	30.5
@@ -3422,6 +3627,7 @@ suông	30.5
 suýt soát	30.5
 suồng sã	30.5
 sàn nhà	30.5
+sàng lọc	30.5
 sào huyệt	30.5
 sào phơi đồ	30.5
 sách giáo khoa	30.5
@@ -3434,6 +3640,7 @@ sáp nhập	30.5
 sân bóng	30.5
 sân ga	30.5
 sân sau	30.5
+sân trong	30.5
 sâu răng	30.5
 sâu rộng	30.5
 sên	30.5
@@ -3445,6 +3652,7 @@ sôi sục	30.5
 sông Mê Kông	30.5
 sông băng	30.5
 súc miệng	30.5
+súc tích	30.5
 súp lơ	30.5
 săn chắc	30.5
 săn sale	30.5
@@ -3461,6 +3669,7 @@ sườn nướng	30.5
 sườn xào chua ngọt	30.5
 sưởi ấm	30.5
 sượng sùng	30.5
+sượt qua	30.5
 sạc dự phòng	30.5
 sạc pin	30.5
 sạch bong	30.5
@@ -3482,6 +3691,7 @@ sập mạng	30.5
 sập nguồn	30.5
 sắc thái	30.5
 sắc độ	30.5
+sắp xảy ra	30.5
 sắp đến	30.5
 sằng sặc	30.5
 sẵn tiện	30.5
@@ -3511,6 +3721,7 @@ sổ liên lạc	30.5
 sổ mũi	30.5
 sổ tiết kiệm	30.5
 sổ đỏ	30.5
+sột soạt	30.5
 sớm muộn gì	30.5
 sờn	30.5
 sở thú	30.5
@@ -3524,6 +3735,7 @@ sụt sịt	30.5
 sủi bọt	30.5
 sức bền	30.5
 sức chịu đựng	30.5
+sức chứa	30.5
 sức hấp dẫn	30.5
 sức khỏe tâm thần	30.5
 sửa lại	30.5
@@ -3560,12 +3772,15 @@ thao tác	30.5
 thau	30.5
 thay cho	30.5
 thay nhớt	30.5
+thay quần áo	30.5
 thay tã	30.5
 thay đổi thất thường	30.5
 thay đổi ý định	30.5
 the thé	30.5
+theo bản năng	30.5
 theo kịp	30.5
 theo như	30.5
+theo sau	30.5
 theo tôi	30.5
 thi hài	30.5
 thi lại	30.5
@@ -3580,11 +3795,13 @@ thiêu rụi	30.5
 thiếp đi	30.5
 thiết thực	30.5
 thiếu máu	30.5
+thiếu suy nghĩ	30.5
 thiểu số	30.5
 thiệp cưới	30.5
 thiệp mời	30.5
 thoang thoảng	30.5
 thon thả	30.5
+thoáng thấy	30.5
 thoát khỏi	30.5
 thoạt nhìn	30.5
 thu giữ	30.5
@@ -3610,8 +3827,11 @@ thuốc mỡ	30.5
 thuốc nam	30.5
 thuốc nhỏ mắt	30.5
 thuốc tránh thai	30.5
+thuốc trừ sâu	30.5
 thuốc xịt	30.5
 thuốc đỏ	30.5
+thành hiện thực	30.5
+thành lũy	30.5
 thành tiếng	30.5
 thác nước	30.5
 thách đấu	30.5
@@ -3633,6 +3853,8 @@ thâm hiểm	30.5
 thân cây	30.5
 thân thiện với môi trường	30.5
 thè lưỡi	30.5
+thêm thắt	30.5
+thêm vào đó	30.5
 thêu	30.5
 thì là	30.5
 thì sao	30.5
@@ -3671,6 +3893,7 @@ thường trú	30.5
 thưởng Tết	30.5
 thạch sùng	30.5
 thả diều	30.5
+thả ra	30.5
 thả thính	30.5
 thả xuống	30.5
 thải ra	30.5
@@ -3679,6 +3902,7 @@ thảm cỏ	30.5
 thản nhiên	30.5
 thảnh thơi	30.5
 thấm nước	30.5
+thấm vào	30.5
 thấp thoáng	30.5
 thấp thỏm	30.5
 thất bại thảm hại	30.5
@@ -3697,6 +3921,7 @@ thắt bím	30.5
 thắt chặt	30.5
 thắt cà vạt	30.5
 thắt dây an toàn	30.5
+thằng hề	30.5
 thằng ngốc	30.5
 thẳng thừng	30.5
 thẳng tính	30.5
@@ -3711,6 +3936,7 @@ thế à	30.5
 thể chế	30.5
 thị giác	30.5
 thịnh hành	30.5
+thịnh soạn	30.5
 thịt ba chỉ	30.5
 thịt băm	30.5
 thịt cừu	30.5
@@ -3753,6 +3979,7 @@ thụ án	30.5
 thủ tướng	30.5
 thủng lốp	30.5
 thủy sản	30.5
+thứ nhì	30.5
 thứ nhất	30.5
 thứ yếu	30.5
 thức khuya	30.5
@@ -3775,16 +4002,19 @@ tinh ý	30.5
 tiêm chủng	30.5
 tiêm phòng	30.5
 tiêu hoang	30.5
+tiêu rồi	30.5
 tiêu tốn	30.5
 tiêu xay	30.5
 tiêu xài	30.5
 tiêu đời	30.5
+tiếng Hà Lan	30.5
 tiếng Hàn	30.5
 tiếng Nhật	30.5
 tiếng Trung	30.5
 tiếng Tây Ban Nha	30.5
 tiếng Việt	30.5
 tiếng chuông	30.5
+tiếng hót	30.5
 tiếng kêu	30.5
 tiếng mẹ đẻ	30.5
 tiếng rên	30.5
@@ -3834,6 +4064,7 @@ tiện đường	30.5
 toa thuốc	30.5
 toa tàu	30.5
 toe toét	30.5
+toát lên	30.5
 toát ra	30.5
 tra cứu	30.5
 trang chủ	30.5
@@ -3846,7 +4077,9 @@ trau chuốt	30.5
 trau dồi	30.5
 triền miên	30.5
 troll	30.5
+trong lòng	30.5
 trong lúc	30.5
+trong vắt	30.5
 trung học phổ thông	30.5
 trung tâm thành phố	30.5
 trung tâm thương mại	30.5
@@ -3864,7 +4097,10 @@ trái với	30.5
 trái đất	30.5
 trám răng	30.5
 tránh xa	30.5
+trên cao	30.5
+trên diện rộng	30.5
 trên hết	30.5
+trên không	30.5
 trên lý thuyết	30.5
 trên mạng	30.5
 trên thực tế	30.5
@@ -3918,6 +4154,7 @@ trả phòng	30.5
 trả trước	30.5
 trả tự do	30.5
 trả ơn	30.5
+trải dài	30.5
 trải nghiệm	30.5
 trải qua	30.5
 trải ra	30.5
@@ -3953,6 +4190,7 @@ trời đất ơi	30.5
 trợ lý ảo	30.5
 trợn mắt	30.5
 trụ cột	30.5
+trụ vững	30.5
 trứng bác	30.5
 trứng chiên	30.5
 trứng gà	30.5
@@ -4008,6 +4246,7 @@ tên cướp	30.5
 tên khủng bố	30.5
 tên trộm	30.5
 tên đăng nhập	30.5
+tìm lại	30.5
 tìm ra	30.5
 tìm được	30.5
 tình anh em	30.5
@@ -4022,9 +4261,11 @@ tích hợp	30.5
 tích trữ	30.5
 tích tụ	30.5
 tím ngắt	30.5
+tím nhạt	30.5
 tím tái	30.5
 tín chỉ	30.5
 tính cả	30.5
+tính hợp pháp	30.5
 tính kiêu ngạo	30.5
 tính tiền	30.5
 tính toán chi li	30.5
@@ -4040,6 +4281,8 @@ tóc xoăn	30.5
 tô son	30.5
 tô điểm	30.5
 tôn dáng	30.5
+tông màu	30.5
+tù đọng	30.5
 tùy cơ ứng biến	30.5
 tùy theo	30.5
 túi khí	30.5
@@ -4054,6 +4297,7 @@ tăng cân	30.5
 tăng dần	30.5
 tăng lên	30.5
 tăng lương	30.5
+tăng thêm	30.5
 tăng vọt	30.5
 tĩnh điện	30.5
 tư pháp	30.5
@@ -4111,6 +4355,7 @@ tối dạ	30.5
 tối mịt	30.5
 tối om	30.5
 tối thui	30.5
+tốt cho sức khỏe	30.5
 tốt tính	30.5
 tồn kho	30.5
 tổ chim	30.5
@@ -4148,6 +4393,7 @@ tự sướng	30.5
 tự ti	30.5
 tự động hóa	30.5
 tỷ giá	30.5
+uyên bác	30.5
 uất ức	30.5
 uể oải	30.5
 uốn cong	30.5
@@ -4171,6 +4417,7 @@ viêm xoang	30.5
 viên gạch	30.5
 viên ngọc	30.5
 viên sủi	30.5
+viết ra	30.5
 viễn thị	30.5
 việc làm thêm	30.5
 việc vặt	30.5
@@ -4210,10 +4457,12 @@ vòi rồng	30.5
 vòi vĩnh	30.5
 vòng cổ	30.5
 vòng hoa	30.5
+vòng luẩn quẩn	30.5
 vòng quay	30.5
 vòng xoay	30.5
 vòng xoáy	30.5
 vóc dáng	30.5
+vóc người	30.5
 vô căn cứ	30.5
 vô duyên	30.5
 vô nhân đạo	30.5
@@ -4238,6 +4487,7 @@ vạch sang đường	30.5
 vạch đích	30.5
 vạm vỡ	30.5
 vẫn còn	30.5
+vẫn cứ	30.5
 vẫy tay	30.5
 vẫy đuôi	30.5
 vận may	30.5
@@ -4270,10 +4520,13 @@ vết trầy	30.5
 vết xước	30.5
 vết ố	30.5
 về hưu	30.5
+về lâu dài	30.5
 về lý thuyết	30.5
+về mặt	30.5
 về nhà	30.5
 về nhà chồng	30.5
 về quê	30.5
+về sau	30.5
 vị giác	30.5
 vị thành niên	30.5
 vịt quay	30.5
@@ -4301,6 +4554,7 @@ vụ kiện	30.5
 vụ lợi	30.5
 vụ lừa đảo	30.5
 vụ trộm	30.5
+vụ tấn công	30.5
 vụ án	30.5
 vứt bỏ	30.5
 vứt rác	30.5
@@ -4356,6 +4610,7 @@ xem nhẹ	30.5
 xem qua	30.5
 xem thử	30.5
 xem tướng	30.5
+xen kẽ	30.5
 xi nhan	30.5
 xin chúc mừng	30.5
 xin mời	30.5
@@ -4368,6 +4623,7 @@ xong rồi	30.5
 xoong	30.5
 xoài	30.5
 xoàng	30.5
+xoắn ốc	30.5
 xua tay	30.5
 xuyên qua	30.5
 xuất cảnh	30.5
@@ -4383,6 +4639,8 @@ xuống dưới	30.5
 xào xạc	30.5
 xác sống	30.5
 xác đáng	30.5
+xâm lấn	30.5
+xây dựng lại	30.5
 xây nhà	30.5
 xét nghiệm máu	30.5
 xê dịch	30.5
@@ -4429,6 +4687,7 @@ yêu nước	30.5
 yêu đơn phương	30.5
 yến tiệc	30.5
 yết hầu	30.5
+yểm bùa	30.5
 yểu điệu	30.5
 Úc	30.5
 à này	30.5
@@ -4465,6 +4724,7 @@ yểu điệu	30.5
 ít nói	30.5
 óc sáng tạo	30.5
 óc tưởng tượng	30.5
+ô chữ	30.5
 ô nhiễm không khí	30.5
 ô sin	30.5
 ôm chặt	30.5
@@ -4495,6 +4755,7 @@ yểu điệu	30.5
 ăn khuya	30.5
 ăn khớp	30.5
 ăn ké	30.5
+ăn lấy ăn để	30.5
 ăn mặn	30.5
 ăn ngấu nghiến	30.5
 ăn nhậu	30.5
@@ -4518,6 +4779,7 @@ yểu điệu	30.5
 đa tình	30.5
 đa văn hóa	30.5
 đan len	30.5
+đang diễn ra	30.5
 đang vội	30.5
 đau bao tử	30.5
 đau bụng	30.5
@@ -4552,6 +4814,7 @@ yểu điệu	30.5
 đi ngược chiều	30.5
 đi nhờ	30.5
 đi nhờ xe	30.5
+đi nào	30.5
 đi phượt	30.5
 đi ra	30.5
 đi rón rén	30.5
@@ -4565,6 +4828,7 @@ yểu điệu	30.5
 đi xa	30.5
 đi xe đạp	30.5
 đi xuống	30.5
+đi ăn ngoài	30.5
 đi đến	30.5
 điêu luyện	30.5
 điếu cần sa	30.5
@@ -4578,6 +4842,8 @@ yểu điệu	30.5
 điều khiển từ xa	30.5
 điều kỳ diệu	30.5
 điều ngu ngốc	30.5
+điều này	30.5
+điểm chung	30.5
 điểm cộng	30.5
 điểm dừng	30.5
 điểm kém	30.5
@@ -4643,6 +4909,7 @@ yểu điệu	30.5
 đáp trả	30.5
 đâm thủng	30.5
 đã qua sử dụng	30.5
+đã định	30.5
 đãng trí	30.5
 đè nặng	30.5
 đèn bàn	30.5
@@ -4671,6 +4938,7 @@ yểu điệu	30.5
 đông khách	30.5
 đông lại	30.5
 đông nam	30.5
+đông nghẹt	30.5
 đông nghịt	30.5
 đông người	30.5
 đùi gà	30.5
@@ -4686,6 +4954,7 @@ yểu điệu	30.5
 đơn giản hóa	30.5
 đơn thuốc	30.5
 đơn xin việc	30.5
+đơn điệu	30.5
 đơn đặt hàng	30.5
 đưa ra	30.5
 đưa tin	30.5
@@ -4693,6 +4962,7 @@ yểu điệu	30.5
 đường chân trời	30.5
 đường cấm	30.5
 đường cụt	30.5
+đường kẻ	30.5
 đường link	30.5
 đường một chiều	30.5
 đường nâu	30.5
@@ -4703,12 +4973,15 @@ yểu điệu	30.5
 đường đua	30.5
 được chưa	30.5
 được chứ	30.5
+được hưởng	30.5
 được phép	30.5
 được rồi	30.5
 được thôi	30.5
 đại diện cho	30.5
 đại hội	30.5
+đạm bạc	30.5
 đạp xe	30.5
+đạt yêu cầu	30.5
 đảm đang	30.5
 đảng viên	30.5
 đấm bốc	30.5
@@ -4721,10 +4994,13 @@ yểu điệu	30.5
 đầu tháng	30.5
 đầu trọc	30.5
 đầu tuần	30.5
+đầu đạn	30.5
 đầy bụng	30.5
+đầy sức sống	30.5
 đầy tháng	30.5
 đầy tớ	30.5
 đầy đặn	30.5
+đầy ắp	30.5
 đẩy nhanh	30.5
 đẫm máu	30.5
 đẫy đà	30.5
@@ -4743,6 +5019,7 @@ yểu điệu	30.5
 đắng nghét	30.5
 đắng ngắt	30.5
 đắp chăn	30.5
+đắt cắt cổ	30.5
 đắt khách	30.5
 đắt tiền	30.5
 đằng kia	30.5
@@ -4764,6 +5041,7 @@ yểu điệu	30.5
 đẻ trứng	30.5
 đế giày	30.5
 đến chết	30.5
+đến giờ	30.5
 đến muộn	30.5
 đến sớm	30.5
 đến thăm	30.5
@@ -4774,6 +5052,7 @@ yểu điệu	30.5
 đề máy	30.5
 đề thi	30.5
 đền ơn	30.5
+để cho	30.5
 để lại	30.5
 để lộ	30.5
 để mắt đến	30.5
@@ -4810,6 +5089,7 @@ yểu điệu	30.5
 đồ gia dụng	30.5
 đồ giả	30.5
 đồ giặt	30.5
+đồ gốm	30.5
 đồ gỗ	30.5
 đồ hiệu	30.5
 đồ họa	30.5
@@ -4822,6 +5102,7 @@ yểu điệu	30.5
 đồ nội thất	30.5
 đồ si	30.5
 đồ sứ	30.5
+đồ thủ công	30.5
 đồ trang sức	30.5
 đồ trang trí	30.5
 đồ vô dụng	30.5
@@ -4831,11 +5112,13 @@ yểu điệu	30.5
 đồ đần	30.5
 đồi mồi	30.5
 đồn công an	30.5
+đồng bộ hóa	30.5
 đồng dao	30.5
 đồng hóa	30.5
 đồng hồ nước	30.5
 đồng hồ treo tường	30.5
 đồng nhất	30.5
+đồng quê	30.5
 đồng ruộng	30.5
 đồng đều	30.5
 đổ chuông	30.5
@@ -4843,17 +5126,21 @@ yểu điệu	30.5
 đổ rác	30.5
 đổ về	30.5
 đổ xăng	30.5
+đổi lại	30.5
 đổi mới	30.5
 đổi trả	30.5
 đổi ý	30.5
 đỗ xe	30.5
+độ bền	30.5
 độ cao	30.5
+độ cứng	30.5
 độ dài	30.5
 độ dốc	30.5
 độ lớn	30.5
 độ nét	30.5
 độ phân giải	30.5
 độ sâu	30.5
+độ tin cậy	30.5
 đội mũ	30.5
 đội quân	30.5
 động thổ	30.5
@@ -4889,6 +5176,7 @@ yểu điệu	30.5
 ẩm thực	30.5
 ẩn danh	30.5
 ẩn hiện	30.5
+ẩn số	30.5
 ắc quy	30.5
 ế	30.5
 ế chồng	30.5
@@ -4899,6 +5187,7 @@ yểu điệu	30.5
 ốm nghén	30.5
 ốm nhom	30.5
 ống dẫn	30.5
+ống ngắm	30.5
 ồn ã	30.5
 ổ cắm điện	30.5
 ổ gà	30.5
@@ -4920,6 +5209,7 @@ yểu điệu	30.5
 ủi đồ	30.5
 ủy ban nhân dân	30.5
 ủy mị	30.5
+ủy quyền	30.5
 ủy thác	30.5
 ức gà	30.5
 ứng tuyển	30.5
