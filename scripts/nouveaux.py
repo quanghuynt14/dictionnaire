@@ -2,7 +2,8 @@
 """Des vedettes de plus pour Pháp–Việt et Việt–Pháp (data/frvi-brief.md).
 
   verifier <lot...>   contrôle des lots écrits (build/nouveaux/fr-NNN.txt, vi-NNN.txt)
-  poser <lot...>      les ajoute à la fin de data/fr-vi.jsonl ou data/vi-fr.jsonl
+  poser <lot...>      les ajoute à la fin de data/fr-vi.jsonl ou data/vi-fr.jsonl ;
+                      un mot déjà là est remplacé, à sa place
 
 La liste d'un lot est build/nouveaux/in/<lot>.txt. Le format d'une entrée :
 
@@ -23,7 +24,7 @@ OUT = {"fr": ROOT / "data" / "fr-vi.jsonl", "vi": ROOT / "data" / "vi-fr.jsonl"}
 OTHER = {"fr": "vi", "vi": "fr"}
 ASIDE = {"fr": "hint", "vi": "sense"}
 POS = {"fr": {"Danh từ", "Động từ", "Tính từ", "Phó từ", "Đại từ", "Giới từ", "Liên từ", "Thán từ", "Từ hạn định",
-              "Số từ", "Cụm từ"},
+              "Số từ", "Cụm từ", "Mạo từ"},
        "vi": {"Nom", "Verbe", "Adjectif", "Adverbe", "Pronom", "Déterminant", "Préposition", "Conjonction",
               "Interjection", "Particule", "Classificateur", "Numéral", "Locution"}}
 REG = {"fr": {"thân mật", "thông tục", "trang trọng", "cổ", "chuyên ngành"},
@@ -114,7 +115,16 @@ def main():
         if bad: raise SystemExit("des fautes : rien n'est écrit")
         rows = [json.loads(l) for l in open(OUT[code], encoding="utf-8") if l.strip()]
         new = {e["word"]: e for e in entries}
-        rows = [r for r in rows if r["word"] not in new] + entries
+        # Un mot corrigé garde sa place, son jour d'entrée et ce qu'on sait de
+        # chaque équivalent qui reste.
+        for r in rows:
+            e = new.get(r["word"])
+            if not e or "senses" not in e or "senses" not in r: continue
+            e["added"] = r.get("added", e["added"])
+            known = {w["w"]: w for s in r["senses"] for w in s[OTHER[code]]}
+            for s in e["senses"]: s[OTHER[code]] = [known.get(w["w"], w) for w in s[OTHER[code]]]
+        old = {r["word"] for r in rows}
+        rows = [new.get(r["word"], r) for r in rows] + [e for e in entries if e["word"] not in old]
         temp = OUT[code].with_suffix(".tmp")
         temp.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
         temp.replace(OUT[code])
