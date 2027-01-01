@@ -166,6 +166,7 @@ en gros	16.2
 tout à l'heure	16.2
 obéir à	15.99
 poursuivre en justice	15.99
+FBI	15.81
 jamais de la vie	15.81
 avoir de la fièvre	15.68
 football américain	15.63
@@ -182,6 +183,7 @@ en feu	14.31
 sans arrêt	14.29
 par hasard	14.12
 Chine	14.04
+LED	14.01
 Rome	14.01
 foutre en rogne	13.86
 pays natal	13.51
@@ -207,6 +209,7 @@ Japon	11.05
 par exemple	11.05
 pièce d'identité	11.03
 pourvu que	11.03
+Californie	10.98
 et demi	10.98
 champ de bataille	10.96
 de plus	10.9
@@ -268,6 +271,7 @@ se mettre en colère	8.04
 salle de sport	8.03
 ne pas hésiter à	8.01
 derrière les barreaux	7.96
+Jordanie	7.9
 ferme-la	7.9
 ours en peluche	7.9
 centre médical	7.89
@@ -294,14 +298,19 @@ faire chanter	7.12
 de base	7.09
 APL	7.04
 AVC	7.04
+Afghanistan	7.04
+Afrique du Nord	7.04
 Afrique du Sud	7.04
 Alcooliques anonymes	7.04
 Algérie	7.04
+Allah	7.04
 Alpes	7.04
 Alsace	7.04
 Amérindien	7.04
 Amérique du Nord	7.04
 Amérique du Sud	7.04
+Amérique latine	7.04
+Andromède	7.04
 Antarctique	7.04
 Arabie saoudite	7.04
 Argentine	7.04
@@ -309,90 +318,151 @@ Art déco	7.04
 Asie	7.04
 Asie du Sud-Est	7.04
 Assemblée nationale	7.04
+Athènes	7.04
+Atlantide	7.04
 Atlantique	7.04
 Australie	7.04
 Autriche	7.04
 BD	7.04
+Barcelone	7.04
 Belgique	7.04
 Birmanie	7.04
+Bluetooth	7.04
+Bolivie	7.04
+Bologne	7.04
 Bouddha	7.04
 Bretagne	7.04
+Bruxelles	7.04
 Brésil	7.04
 CAF	7.04
 CD	7.04
 CDD	7.04
 CDI	7.04
+CP	7.04
 CPAM	7.04
 CV	7.04
 Cambodge	7.04
 Canada	7.04
+Caraïbes	7.04
 Casque bleu	7.04
+Cendrillon	7.04
+Colisée	7.04
+Colombie	7.04
+Copenhague	7.04
+Corée	7.04
 Corée du Nord	7.04
 Corée du Sud	7.04
+Covid	7.04
 Cuba	7.04
+Cupidon	7.04
 Côte d'Ivoire	7.04
+DJ	7.04
+DVD	7.04
 Danemark	7.04
 Dieu merci	7.04
 EHPAD	7.04
+EPS	7.04
+Ethernet	7.04
+Everest	7.04
 Extrême-Orient	7.04
 Far West	7.04
 Finlande	7.04
+Florence	7.04
+Floride	7.04
 GPS	7.04
+Genève	7.04
 Grande-Bretagne	7.04
 Grèce	7.04
 Guadeloupe	7.04
+Géorgie	7.04
 HLM	7.04
+Halloween	7.04
 Hanoï	7.04
+Hawaï	7.04
+Hollande	7.04
 Homo sapiens	7.04
 Hong Kong	7.04
 Hongrie	7.04
 Hô Chi Minh-Ville	7.04
 IA	7.04
 IRM	7.04
+IUT	7.04
 IVG	7.04
 Indonésie	7.04
 Irak	7.04
 Iran	7.04
 Irlande	7.04
+Islande	7.04
 Israël	7.04
+JO	7.04
+JT	7.04
+Jamaïque	7.04
 Jeux olympiques	7.04
+Jérusalem	7.04
+Jésus-Christ	7.04
 K.-O.	7.04
+Kremlin	7.04
+LSD	7.04
 La Réunion	7.04
 Laos	7.04
 Liban	7.04
+Lisbonne	7.04
 Loire	7.04
+Louisiane	7.04
+Lucifer	7.04
 Luxembourg	7.04
+Lyon	7.04
 Madagascar	7.04
+Mahomet	7.04
 Malaisie	7.04
 Maroc	7.04
+Marseille	7.04
 Martinique	7.04
+Montréal	7.04
 Moscou	7.04
 Moyen Âge	7.04
 Moyen-Orient	7.04
 Méditerranée	7.04
 Mékong	7.04
+Naples	7.04
 Nations unies	7.04
+Nativité	7.04
+Neptune	7.04
+Nil	7.04
 Normandie	7.04
 Norvège	7.04
 Nouvel An lunaire	7.04
 Nouvelle-Zélande	7.04
+Néo-Zélandais	7.04
 ONU	7.04
+ORL	7.04
 Occident	7.04
 Océanie	7.04
+PC	7.04
 PDG	7.04
+PV	7.04
+Pakistan	7.04
 Palestine	7.04
 Pays-Bas	7.04
+Philadelphie	7.04
 Philippines	7.04
+Pluton	7.04
 Pologne	7.04
 Portugal	7.04
+PowerPoint	7.04
+Prague	7.04
 Premier ministre	7.04
 Provence	7.04
 Pyrénées	7.04
+Pâques	7.04
 Père Noël	7.04
 Pékin	7.04
+Pérou	7.04
+QG	7.04
 QR code	7.04
 Québec	7.04
 RER	7.04
+RH	7.04
 RIB	7.04
 RSA	7.04
 RTT	7.04
@@ -401,44 +471,68 @@ Rois mages	7.04
 Roumanie	7.04
 Royaume-Uni	7.04
 République tchèque	7.04
+SAV	7.04
 SDF	7.04
+SF	7.04
 SIRET	7.04
+SUV	7.04
+Saint-Sylvestre	7.04
 Saint-Valentin	7.04
+Satan	7.04
 Saïgon	7.04
 Seconde Guerre mondiale	7.04
 Seine	7.04
+Shoah	7.04
+Sibérie	7.04
+Sicile	7.04
 Singapour	7.04
 Suède	7.04
 Syrie	7.04
 Sénat	7.04
 Sénégal	7.04
+Séoul	7.04
 TGV	7.04
 TVA	7.04
 Taïwan	7.04
+Tchad	7.04
+Tchéquie	7.04
 Thaïlande	7.04
 Trésor public	7.04
 Tunisie	7.04
 Turquie	7.04
 Têt	7.04
 UE	7.04
+URSS	7.04
 Ukraine	7.04
 Union européenne	7.04
 Urssaf	7.04
+VIH	7.04
+VIP	7.04
+VR	7.04
+VTC	7.04
 VTT	7.04
+Varsovie	7.04
+Vatican	7.04
+Venise	7.04
 Vietnam	7.04
 Voie lactée	7.04
+Votre Altesse	7.04
+Vulcain	7.04
 Vénus	7.04
 WC	7.04
+Zeus	7.04
 abandonner tout espoir	7.04
 abonnement téléphonique	7.04
 aboutir à	7.04
 absolument pas	7.04
+abus sexuel	7.04
 abuser de	7.04
 accent aigu	7.04
 accent tonique	7.04
 accident de la route	7.04
 accident de voiture	7.04
 accident mortel	7.04
+accord commercial	7.04
 accord unanime	7.04
 accorder de l'importance à	7.04
 accoucheuse	7.04
@@ -450,6 +544,7 @@ accès de colère	7.04
 accès interdit	7.04
 accéder au trône	7.04
 accéder à	7.04
+accélérateur de particules	7.04
 achat impulsif	7.04
 acheter en ligne	7.04
 acier inoxydable	7.04
@@ -458,20 +553,25 @@ acte de mariage	7.04
 acte de naissance	7.04
 acte de propriété	7.04
 acte répréhensible	7.04
+acteur majeur	7.04
 actualités filmées	7.04
+acérola	7.04
 adapté	7.04
 adapté à	7.04
 addictif	7.04
 addition salée	7.04
 adhérer à	7.04
 adios	7.04
+admin	7.04
 administration judiciaire	7.04
 adresse IP	7.04
 adresse e-mail	7.04
 adresse postale	7.04
 adresse électronique	7.04
+affaire d'État	7.04
 affaires personnelles	7.04
 afficher complet	7.04
+affixe	7.04
 agence de voyages	7.04
 agence immobilière	7.04
 agent d'entretien	7.04
@@ -484,6 +584,8 @@ agent public	7.04
 agilement	7.04
 agression au couteau	7.04
 agressivité au volant	7.04
+aidant	7.04
+aide au logement	7.04
 aide sociale	7.04
 aide à domicile	7.04
 aiguille des secondes	7.04
@@ -525,15 +627,20 @@ aller à l'école	7.04
 aller à la pêche	7.04
 aller à pied	7.04
 allergie alimentaire	7.04
+allergie au pollen	7.04
 allez-y	7.04
 allocation chômage	7.04
 allocation d'invalidité	7.04
+allocation logement	7.04
 allocations familiales	7.04
 allons-y	7.04
+allophone	7.04
 allumer la lumière	7.04
 allumer le feu	7.04
 alluvions	7.04
+allées et venues	7.04
 allégé	7.04
+aloe vera	7.04
 alors que	7.04
 alouette des champs	7.04
 amateur éclairé	7.04
@@ -550,21 +657,29 @@ ancien combattant	7.04
 ancien élève	7.04
 ancien étudiant	7.04
 ancienne flamme	7.04
+anesthésie générale	7.04
+anesthésique local	7.04
 ange gardien	7.04
 angine de poitrine	7.04
+angle de vision	7.04
 angle obtus	7.04
 animal domestique	7.04
 animal en peluche	7.04
 animal sauvage	7.04
 anniversaire de mariage	7.04
+annonce d'emploi	7.04
 annoncer la nouvelle	7.04
 annuler un rendez-vous	7.04
 année bissextile	7.04
+année de césure	7.04
 année prochaine	7.04
 année sabbatique	7.04
 anorexie mentale	7.04
 antenne parabolique	7.04
+antiadhésif	7.04
 anticerne	7.04
+antisismique	7.04
+antispam	7.04
 antécédents familiaux	7.04
 antécédents médicaux	7.04
 anéanti	7.04
@@ -572,6 +687,7 @@ anémone de mer	7.04
 appareil dentaire	7.04
 appareil ménager	7.04
 appareils électroniques	7.04
+appartement meublé	7.04
 appel d'offres	7.04
 appel en absence	7.04
 appel manqué	7.04
@@ -582,7 +698,9 @@ appeler à l'aide	7.04
 appli	7.04
 appli de rencontre	7.04
 application de messagerie	7.04
+apport calorique	7.04
 apprendre par cœur	7.04
+apprendre un métier	7.04
 appuyer sur le champignon	7.04
 après coup	7.04
 après que	7.04
@@ -594,9 +712,11 @@ arc de cercle	7.04
 arc narratif	7.04
 arche d'alliance	7.04
 architecte d'intérieur	7.04
+architecte paysagiste	7.04
 argent de poche	7.04
 argent liquide	7.04
 argent massif	7.04
+argentique	7.04
 argumentaire de vente	7.04
 arme de poing	7.04
 arme nucléaire	7.04
@@ -604,11 +724,13 @@ arme à double tranchant	7.04
 armoire à glace	7.04
 armoire à pharmacie	7.04
 aromatisé	7.04
+arracheur de dents	7.04
 arrhes	7.04
 arriver en retard	7.04
 arriver à l'heure	7.04
 arriver à point nommé	7.04
 arriver à échéance	7.04
+arrière-grands-parents	7.04
 arrondir les fins de mois	7.04
 arroseur automatique	7.04
 arrêt cardiaque	7.04
@@ -627,6 +749,10 @@ article de toilette	7.04
 articles de luxe	7.04
 articles de marque	7.04
 articulations des doigts	7.04
+artiste de rue	7.04
+arts décoratifs	7.04
+artère carotide	7.04
+artère coronaire	7.04
 arête du nez	7.04
 asile d'aliénés	7.04
 asile de fous	7.04
@@ -644,6 +770,7 @@ assurance maladie	7.04
 assurance santé	7.04
 assurance vie	7.04
 atelier de réparation automobile	7.04
+atelier pratique	7.04
 attacher sa ceinture	7.04
 attaché de presse	7.04
 attaque cérébrale	7.04
@@ -663,6 +790,7 @@ attractivité	7.04
 attraper froid	7.04
 attraper un rhume	7.04
 attraper une insolation	7.04
+au bain-marie	7.04
 au bord de	7.04
 au bout de	7.04
 au bout du compte	7.04
@@ -717,7 +845,10 @@ au téléphone	7.04
 au-dessous de	7.04
 auberge de jeunesse	7.04
 aucun des deux	7.04
+aucune idée	7.04
+audioguide	7.04
 augmentation de salaire	7.04
+aurore boréale	7.04
 aurore polaire	7.04
 aussi bien que	7.04
 aussi longtemps	7.04
@@ -727,6 +858,8 @@ autant que	7.04
 autant que possible	7.04
 auteur-compositeur	7.04
 auto-entrepreneur	7.04
+auto-immune	7.04
+autofinancer	7.04
 autonomisation	7.04
 autoproclamé	7.04
 autorité de régulation	7.04
@@ -734,6 +867,7 @@ autoroute à péage	7.04
 autre jour	7.04
 autre part	7.04
 autrement dit	7.04
+aux abois	7.04
 aux alentours de	7.04
 aux anges	7.04
 aux commandes	7.04
@@ -751,11 +885,13 @@ avec acharnement	7.04
 avec fracas	7.04
 avec insistance	7.04
 avec le recul	7.04
+avec parcimonie	7.04
 avec plaisir	7.04
 avec soin	7.04
 avec éclat	7.04
 aventure d'un soir	7.04
 averse de neige	7.04
+aveu de culpabilité	7.04
 avion de chasse	7.04
 avion de ligne	7.04
 avis d'imposition	7.04
@@ -839,20 +975,26 @@ avoir une liaison	7.04
 avoir une panne	7.04
 avoir vent de	7.04
 avoir à voir avec	7.04
+aérobie	7.04
 baba cool	7.04
 baby shower	7.04
+baby-boomer	7.04
 babyphone	7.04
 bac de recyclage	7.04
 bac à litière	7.04
 bac à légumes	7.04
 bac à plantes	7.04
 bac à sable	7.04
+bachata	7.04
+badass	7.04
 bagage cabine	7.04
 bagage à main	7.04
 bagages en soute	7.04
 bagel	7.04
 bague de fiançailles	7.04
 baguette magique	7.04
+baie vitrée	7.04
+baignoire à remous	7.04
 bailleur de fonds	7.04
 bain de bouche	7.04
 bain de sang	7.04
@@ -862,14 +1004,17 @@ baisser la tête	7.04
 baisser le son	7.04
 baisser les bras	7.04
 baisser les prix	7.04
+bal de fin d'année	7.04
 bal masqué	7.04
 balai à franges	7.04
 balance courante	7.04
 baleine à bosse	7.04
+balise électronique	7.04
 balle perdue	7.04
 balle à blanc	7.04
 ballon de basket	7.04
 ballonnements	7.04
+baluts	7.04
 banc d'église	7.04
 banc de sable	7.04
 banc de touche	7.04
@@ -879,13 +1024,17 @@ bande dessinée	7.04
 bande originale	7.04
 bande passante	7.04
 bande transporteuse	7.04
+bandelette de test	7.04
 banque en ligne	7.04
 barbe de trois jours	7.04
 barbe à papa	7.04
 barista	7.04
+baron du crime	7.04
 barrage routier	7.04
 barre chocolatée	7.04
+barre d'haltères	7.04
 barre oblique	7.04
+barre à mine	7.04
 barres de toit	7.04
 bas de gamme	7.04
 bas de laine	7.04
@@ -894,11 +1043,15 @@ bas-fonds	7.04
 base de données	7.04
 base électorale	7.04
 basse saison	7.04
+basset hound	7.04
 bassin versant	7.04
 bataille de polochons	7.04
 batch cooking	7.04
+bateau d'excursion	7.04
 bateau de croisière	7.04
+bateau de patrouille	7.04
 bateau de sauvetage	7.04
+bateau à moteur	7.04
 bateau à vapeur	7.04
 battage médiatique	7.04
 battement de cœur	7.04
@@ -908,15 +1061,19 @@ batterie faible	7.04
 batterie à plat	7.04
 battre des records	7.04
 battre en retraite	7.04
+battre la chamade	7.04
+battre les cartes	7.04
 battre un record	7.04
 battre à plate couture	7.04
 baume à lèvres	7.04
+beach-volley	7.04
 beau gosse	7.04
 beau joueur	7.04
 beau mec	7.04
 beau parleur	7.04
 beaux quartiers	7.04
 bec de plume	7.04
+bec sucré	7.04
 bec verseur	7.04
 bed and breakfast	7.04
 belle affaire	7.04
@@ -925,6 +1082,7 @@ belle-sœur	7.04
 belles paroles	7.04
 benne à ordures	7.04
 berceuse	7.04
+betterave sucrière	7.04
 beurre de cacahuète	7.04
 bicarbonate de soude	7.04
 bien cuit	7.04
@@ -946,6 +1104,11 @@ billet d'avion	7.04
 billet de banque	7.04
 billet de retour	7.04
 billet de train	7.04
+binge-watcher	7.04
+biodégrader	7.04
+bioéthique	7.04
+biseauté	7.04
+bitcoin	7.04
 bière blonde	7.04
 bière brune	7.04
 bière pression	7.04
@@ -956,10 +1119,13 @@ blague à part	7.04
 blanc d'œuf	7.04
 blanchiment d'argent	7.04
 blanchir de l'argent	7.04
+blanchir à la chaux	7.04
 blender	7.04
+blessé léger	7.04
 bleu azur	7.04
 bleu canard	7.04
 bleu ciel	7.04
+bleu clair	7.04
 bleu cobalt	7.04
 bleu de travail	7.04
 bleu marine	7.04
@@ -969,8 +1135,10 @@ bloc opératoire	7.04
 blog	7.04
 bloguer	7.04
 blogueur	7.04
+blond vénitien	7.04
 blouse blanche	7.04
 blouson d'aviateur	7.04
+boa constricteur	7.04
 boire cul sec	7.04
 boire un coup	7.04
 boire un verre	7.04
@@ -982,11 +1150,13 @@ bois dur	7.04
 boisson fraîche	7.04
 boisson gazeuse	7.04
 boisson énergisante	7.04
+bolognaise	7.04
 bombe atomique	7.04
 bombe aérosol	7.04
 bombe fumigène	7.04
 bombe lacrymogène	7.04
 bombe non explosée	7.04
+bombe à retardement	7.04
 bon Dieu	7.04
 bon anniversaire	7.04
 bon appétit	7.04
@@ -998,6 +1168,7 @@ bon d'achat	7.04
 bon de commande	7.04
 bon de livraison	7.04
 bon de réduction	7.04
+bon dernier	7.04
 bon débarras	7.04
 bon enfant	7.04
 bon goût	7.04
@@ -1056,9 +1227,12 @@ bouche bée	7.04
 bouche d'aération	7.04
 bouche d'incendie	7.04
 bouche d'égout	7.04
+bouche sèche	7.04
 bouche à oreille	7.04
 bouchons d'oreilles	7.04
 boucle d'oreille	7.04
+boucle de ceinture	7.04
+boudin noir	7.04
 bouffon du roi	7.04
 bouffée d'air frais	7.04
 bouffée de chaleur	7.04
@@ -1070,11 +1244,14 @@ boulet de canon	7.04
 boulette de viande	7.04
 bouquet de fleurs	7.04
 bouquet final	7.04
+bourrage d'urnes	7.04
 bourrage papier	7.04
 bourreau de travail	7.04
 bourreau des cœurs	7.04
+bourrer le crâne	7.04
 bourse d'études	7.04
 bourse de recherche	7.04
+bouse de vache	7.04
 bout de chou	7.04
 bout du doigt	7.04
 bouteille d'eau	7.04
@@ -1085,9 +1262,11 @@ boutique de souvenirs	7.04
 boutique en ligne	7.04
 bouton d'or	7.04
 bouton de fièvre	7.04
+bouturage	7.04
 bouée de sauvetage	7.04
 bovins	7.04
 boîte aux lettres	7.04
+boîte cadeau	7.04
 boîte crânienne	7.04
 boîte d'allumettes	7.04
 boîte de conserve	7.04
@@ -1101,6 +1280,7 @@ boîte à bijoux	7.04
 boîte à gants	7.04
 boîte à outils	7.04
 boîte à thé	7.04
+bracelet d'identification	7.04
 bracelet de montre	7.04
 bracelet rigide	7.04
 bracelet électronique	7.04
@@ -1109,14 +1289,20 @@ bras de fer	7.04
 bras de mer	7.04
 bras droit	7.04
 bras manipulateur	7.04
+bretelle d'accès	7.04
+bretelle de sortie	7.04
 brevet des collèges	7.04
 brief	7.04
+brigade des stupéfiants	7.04
 brillant à lèvres	7.04
 brique crue	7.04
 brise-lames	7.04
 briser la glace	7.04
 briser le cœur	7.04
 briseur de grève	7.04
+briseuse de couple	7.04
+brisures de riz	7.04
+bronchiolite	7.04
 brosse à cheveux	7.04
 brosse à dents	7.04
 brosse à dents électrique	7.04
@@ -1133,9 +1319,12 @@ brûler un feu rouge	7.04
 brûlures d'estomac	7.04
 brûlé par le soleil	7.04
 budgéter	7.04
+buffet de cuisine	7.04
+bugger	7.04
 bulle d'air	7.04
 bulletin d'alerte	7.04
 bulletin d'information	7.04
+bulletin d'inscription	7.04
 bulletin de notes	7.04
 bulletin de paie	7.04
 bulletin de salaire	7.04
@@ -1145,6 +1334,7 @@ bulletin scolaire	7.04
 bureau de poste	7.04
 bureau de tabac	7.04
 bureau de vote	7.04
+bureau des objets trouvés	7.04
 bureau politique	7.04
 bureau à domicile	7.04
 burn-out	7.04
@@ -1162,9 +1352,11 @@ bâtonnet glacé	7.04
 bébé prématuré	7.04
 béni des dieux	7.04
 bénéficier de	7.04
+bêtabloquant	7.04
 bête noire	7.04
 bête sauvage	7.04
 bœuf haché	7.04
+c'en est trop	7.04
 c'est bien fait	7.04
 c'est bon	7.04
 c'est dommage	7.04
@@ -1181,11 +1373,13 @@ cabinet de conseil	7.04
 cacher son jeu	7.04
 cachet de la poste	7.04
 cadavre dans le placard	7.04
+cadeau de fiançailles	7.04
 cadeau promotionnel	7.04
 cadran solaire	7.04
 cadre photo	7.04
 cadre supérieur	7.04
 café au chocolat	7.04
+café latte	7.04
 cage d'escalier	7.04
 cage de transport	7.04
 cahier d'exercices	7.04
@@ -1194,9 +1388,11 @@ caillot de sang	7.04
 caisse automatique	7.04
 caisse en libre-service	7.04
 caisse enregistreuse	7.04
+caisse libre-service	7.04
 caisson de basses	7.04
 calcul rénal	7.04
 cale-porte	7.04
+calico	7.04
 calme avant la tempête	7.04
 calme-toi	7.04
 calvitie naissante	7.04
@@ -1210,6 +1406,7 @@ camisole de force	7.04
 camp adverse	7.04
 camp de concentration	7.04
 camp de travail	7.04
+campagne agricole	7.04
 caméo	7.04
 canapé convertible	7.04
 canapé d'angle	7.04
@@ -1221,12 +1418,15 @@ canopée	7.04
 canot de sauvetage	7.04
 canot pneumatique	7.04
 caoutchouc mousse	7.04
+capitaine de police	7.04
 capitaine de soirée	7.04
 capitaux propres	7.04
 capsule temporelle	7.04
 capture d'écran	7.04
 car scolaire	7.04
+carambolier	7.04
 caramel mou	7.04
+cardinal rouge	7.04
 carie dentaire	7.04
 carnet d'adresses	7.04
 carnet de bord	7.04
@@ -1234,6 +1434,7 @@ carnet de chèques	7.04
 carnet de liaison	7.04
 carnet de notes	7.04
 carnet de santé	7.04
+carreau de céramique	7.04
 carte SIM	7.04
 carte bancaire	7.04
 carte blanche	7.04
@@ -1247,6 +1448,8 @@ carte d'invitation	7.04
 carte de crédit	7.04
 carte de débit	7.04
 carte de fidélité	7.04
+carte de membre	7.04
+carte de presse	7.04
 carte de score	7.04
 carte de séjour	7.04
 carte de visite	7.04
@@ -1256,8 +1459,11 @@ carte grise	7.04
 carte magnétique	7.04
 carte nationale d'identité	7.04
 carte postale	7.04
+carte routière	7.04
 carte verte	7.04
 carte vitale	7.04
+cartel de la drogue	7.04
+cartes de tarot	7.04
 carton d'invitation	7.04
 cas contact	7.04
 cas isolé	7.04
@@ -1266,6 +1472,7 @@ caserne de pompiers	7.04
 casier judiciaire	7.04
 casque audio	7.04
 casque de chantier	7.04
+casque intégral	7.04
 casse-toi	7.04
 casser la croûte	7.04
 casser les oreilles	7.04
@@ -1275,6 +1482,7 @@ casser net	7.04
 casser sa pipe	7.04
 cassette vidéo	7.04
 catastrophe naturelle	7.04
+catégoriel	7.04
 cause de décès	7.04
 cause perdue	7.04
 cave à vin	7.04
@@ -1282,25 +1490,30 @@ ce n'est pas grave	7.04
 ce n'est rien	7.04
 ceinture de sécurité	7.04
 cela va sans dire	7.04
+cellule nerveuse	7.04
 cellule sanguine	7.04
 centrale électrique	7.04
+centre antipoison	7.04
 centre aéré	7.04
 centre commercial	7.04
 centre d'attention	7.04
 centre d'enfouissement	7.04
 centre d'intérêt	7.04
 centre de détention	7.04
+centre de loisirs	7.04
 centre de recyclage	7.04
 centre de santé	7.04
 centre de soins palliatifs	7.04
 centre de table	7.04
 cercle vicieux	7.04
 cerise sur le gâteau	7.04
+certainement pas	7.04
 certifié conforme	7.04
 ces derniers temps	7.04
 ces temps-ci	7.04
 cet après-midi	7.04
 cette nuit	7.04
+ceviche	7.04
 chacun son tour	7.04
 chagrin d'amour	7.04
 chair de poule	7.04
@@ -1310,6 +1523,7 @@ chaise haute	7.04
 chaise longue	7.04
 chaise roulante	7.04
 chaise à porteurs	7.04
+chaleur humaine	7.04
 chamallow	7.04
 chambre d'amis	7.04
 chambre d'hôtel	7.04
@@ -1325,7 +1539,10 @@ champ de foire	7.04
 champ de mines	7.04
 champ de vision	7.04
 champ extérieur	7.04
+champ gravitationnel	7.04
+champ pétrolier	7.04
 champ visuel	7.04
+champion en titre	7.04
 chance du débutant	7.04
 chance sur deux	7.04
 changement climatique	7.04
@@ -1342,9 +1559,12 @@ changer les draps	7.04
 changer une couche	7.04
 chanson d'amour	7.04
 chanson du générique	7.04
+chant choral	7.04
 chant de marins	7.04
+chant des oiseaux	7.04
 chantier naval	7.04
 chapeau melon	7.04
+chapeau à larges bords	7.04
 charbon de bois	7.04
 charbons ardents	7.04
 charge mentale	7.04
@@ -1355,14 +1575,20 @@ chargeur de téléphone	7.04
 chargé de	7.04
 chariot élévateur	7.04
 charmeur de serpents	7.04
+charrette à bras	7.04
 chasse au trésor	7.04
 chasse d'eau	7.04
 chasse à l'homme	7.04
 chasseur de têtes	7.04
 chasseur à réaction	7.04
+chat errant	7.04
+chat persan	7.04
 chat sauvage	7.04
 chatbot	7.04
 chauffage central	7.04
+chauffe-plat	7.04
+chauffeur de bus	7.04
+chauffeur particulier	7.04
 chauffeur routier	7.04
 chaussette de Noël	7.04
 chausson aux pommes	7.04
@@ -1372,10 +1598,14 @@ chaussures de ville	7.04
 chaussures habillées	7.04
 chaussures plates	7.04
 chaussures à talons	7.04
+chayote	7.04
 chaîne d'approvisionnement	7.04
+chaîne de montage	7.04
+chaîne de production	7.04
 chaîne de télévision	7.04
 chaîne hi-fi	7.04
 chaîne stéréo	7.04
+check-in	7.04
 cheesecake	7.04
 chef d'accusation	7.04
 chef d'entreprise	7.04
@@ -1388,6 +1618,7 @@ chef de la police	7.04
 chef de projet	7.04
 chef de secte	7.04
 chef de service	7.04
+chef décorateur	7.04
 chef opérateur	7.04
 chef pâtissier	7.04
 chelou	7.04
@@ -1404,21 +1635,26 @@ chercher midi à quatorze heures	7.04
 chercher un emploi	7.04
 chercher à tâtons	7.04
 chercheur en informatique	7.04
+chesterfield	7.04
 cheval de bataille	7.04
 cheval de course	7.04
+cheval de race	7.04
 cheveux gras	7.04
 cheville foulée	7.04
 cheville ouvrière	7.04
 chez soi	7.04
 chiant à mourir	7.04
 chic type	7.04
+chicorée frisée	7.04
 chien de Saint-Hubert	7.04
 chien de berger	7.04
 chien de chasse	7.04
 chien de garde	7.04
+chien errant	7.04
 chien renifleur	7.04
 chiffon à poussière	7.04
 chiffre d'affaires	7.04
+chiffres de vente	7.04
 chili con carne	7.04
 chimio	7.04
 chirurgie de réassignation sexuelle	7.04
@@ -1427,9 +1663,11 @@ chirurgie esthétique	7.04
 chirurgie plastique	7.04
 chirurgien esthétique	7.04
 chirurgien plasticien	7.04
+choc anaphylactique	7.04
 choc culturel	7.04
 choc électrique	7.04
 chocolat chaud	7.04
+chocolatine	7.04
 choix des mots	7.04
 chou chinois	7.04
 chou de Bruxelles	7.04
@@ -1444,6 +1682,8 @@ chute libre	7.04
 châtain roux	7.04
 château fort	7.04
 chômage technique	7.04
+cicadelle	7.04
+circonscription électorale	7.04
 circonstances atténuantes	7.04
 circuit court	7.04
 circulation dense	7.04
@@ -1451,6 +1691,7 @@ circulation sanguine	7.04
 cirque glaciaire	7.04
 ciseaux	7.04
 citron vert	7.04
+cité HLM	7.04
 cité universitaire	7.04
 clair de lune	7.04
 clair et net	7.04
@@ -1463,6 +1704,7 @@ classe moyenne	7.04
 classe ouvrière	7.04
 classe préparatoire	7.04
 classe économique	7.04
+classeur à anneaux	7.04
 clause d'exclusion	7.04
 client potentiel	7.04
 clientélisme	7.04
@@ -1484,12 +1726,16 @@ coaching	7.04
 cochon d'Inde	7.04
 code PIN	7.04
 code confidentiel	7.04
+code de conduite	7.04
 code de la route	7.04
 code de réduction	7.04
 code postal	7.04
 code promo	7.04
 code secret	7.04
+code source	7.04
 code vestimentaire	7.04
+codec	7.04
+coffret cadeau	7.04
 cogner contre	7.04
 coin cuisine	7.04
 coin de rue	7.04
@@ -1498,28 +1744,42 @@ col de l'utérus	7.04
 colis piégé	7.04
 collaboratif	7.04
 collecte de fonds	7.04
+collecteur d'impôts	7.04
 collectivité locale	7.04
 coller à	7.04
 collet monté	7.04
 collier de perles	7.04
 coloc	7.04
 colonie de vacances	7.04
+colonie pénitentiaire	7.04
 colonne vertébrale	7.04
+combat d'entraînement	7.04
 combien de	7.04
 combien ça coûte	7.04
 combinaison de plongée	7.04
 comble de l'ironie	7.04
+comblement	7.04
 come-back	7.04
+coming out	7.04
+comité de rédaction	7.04
+commandant en chef	7.04
 commander en ligne	7.04
 commander à emporter	7.04
 comme ci comme ça	7.04
+comme convenu	7.04
 comme d'habitude	7.04
 comme il faut	7.04
 comme neuf	7.04
+comme par hasard	7.04
+comme par magie	7.04
 comme prévu	7.04
 comme quoi	7.04
+comme sur des roulettes	7.04
 comme toujours	7.04
+comme un forcené	7.04
 comme un fou	7.04
+comme un rien	7.04
+comme un seul homme	7.04
 comment allez-vous	7.04
 comment ça se passe	7.04
 comment ça va	7.04
@@ -1533,6 +1793,7 @@ communiqué de presse	7.04
 compagnie aérienne	7.04
 compagnie aérienne low cost	7.04
 compagnie d'assurance	7.04
+compagnon de vie	7.04
 comparaître devant le tribunal	7.04
 compartiment à bagages	7.04
 comparé à	7.04
@@ -1544,25 +1805,31 @@ complément alimentaire	7.04
 complément circonstanciel	7.04
 complément d'objet	7.04
 complément de revenu	7.04
+composé chimique	7.04
 compote de pommes	7.04
 comprendre à demi-mot	7.04
 compression thoracique	7.04
+compréhension mutuelle	7.04
 compréhension écrite	7.04
 compte bancaire	7.04
 compte courant	7.04
 compte en banque	7.04
 compte joint	7.04
 compte rendu	7.04
+compte tenu de	7.04
 compte à rebours	7.04
 compte épargne	7.04
 compter sur	7.04
 comptoir d'enregistrement	7.04
 compétences de base	7.04
+compétences sociales	7.04
 comédie musicale	7.04
 concerné	7.04
+concessionnaire automobile	7.04
 conclure un accord	7.04
 concorder avec	7.04
 concours de beauté	7.04
+condamné à mort	7.04
 condition mortelle	7.04
 condition physique	7.04
 condition préalable	7.04
@@ -1572,9 +1839,11 @@ conduire à	7.04
 conduit d'aération	7.04
 conduite accompagnée	7.04
 conduite automobile	7.04
+conforme à	7.04
 conformément à	7.04
 conférence de presse	7.04
 conférence téléphonique	7.04
+congestion nasale	7.04
 congé maladie	7.04
 congé maternité	7.04
 congé parental	7.04
@@ -1594,6 +1863,7 @@ connexion internet	7.04
 conseil d'administration	7.04
 conseil de classe	7.04
 conseil des ministres	7.04
+conseil municipal	7.04
 conseiller municipal	7.04
 consister en	7.04
 console de jeux	7.04
@@ -1602,12 +1872,15 @@ conséquence indirecte	7.04
 contact rapproché	7.04
 contact visuel	7.04
 conte de fées	7.04
+conte populaire	7.04
 content de soi	7.04
+contenu pornographique	7.04
 continue comme ça	7.04
 contracter un prêt	7.04
 contraire à	7.04
 contraire à l'éthique	7.04
 contrat de travail	7.04
+contrat à durée indéterminée	7.04
 contre nature	7.04
 contre toute attente	7.04
 contre vents et marées	7.04
@@ -1620,10 +1893,12 @@ convenir à	7.04
 conversation à cœur ouvert	7.04
 coopérative d'habitation	7.04
 coordonnées	7.04
+coordonnées bancaires	7.04
 copie conforme	7.04
 copier-coller	7.04
 copine	7.04
 coque de téléphone	7.04
+coquette somme	7.04
 coquille Saint-Jacques	7.04
 coquille d'œuf	7.04
 coquille de noix	7.04
@@ -1638,6 +1913,7 @@ corde à sauter	7.04
 cordes vocales	7.04
 cordon ombilical	7.04
 corne de brume	7.04
+corned-beef	7.04
 cornet de glace	7.04
 coronavirus	7.04
 corps enseignant	7.04
@@ -1650,9 +1926,11 @@ couche jetable	7.04
 couche-tard	7.04
 coucher avec	7.04
 coucher de soleil	7.04
+coulant au chocolat	7.04
 couler de source	7.04
 couler à flots	7.04
 couleur pêche	7.04
+couloir aérien	7.04
 couloir de bus	7.04
 coulée de boue	7.04
 coup bas	7.04
@@ -1688,6 +1966,7 @@ coup de poing	7.04
 coup de poker	7.04
 coup de pouce	7.04
 coup de pub	7.04
+coup de semonce	7.04
 coup de sifflet	7.04
 coup de soleil	7.04
 coup de théâtre	7.04
@@ -1706,6 +1985,7 @@ coupe de cheveux	7.04
 coupe du monde	7.04
 coupe mulet	7.04
 coupe transversale	7.04
+coupe à la garçonne	7.04
 couper en deux	7.04
 couper en dés	7.04
 couper en tranches	7.04
@@ -1738,18 +2018,26 @@ couronne de fleurs	7.04
 couronne solaire	7.04
 courrier indésirable	7.04
 courrier par avion	7.04
+courrier publicitaire	7.04
 cours accéléré	7.04
 cours de conduite	7.04
 cours de gym	7.04
+cours de rattrapage	7.04
+cours de soutien	7.04
 cours du soir	7.04
 cours en ligne	7.04
 cours magistral	7.04
+cours moyen	7.04
 cours particulier	7.04
+cours préparatoire	7.04
+course de chevaux	7.04
 course de relais	7.04
 court de tennis	7.04
+court métrage	7.04
 court séjour	7.04
 courtier en Bourse	7.04
 cousu de fil blanc	7.04
+couteau de boucher	7.04
 couteau de poche	7.04
 couverture médiatique	7.04
 couverture réseau	7.04
@@ -1763,15 +2051,19 @@ coûter cher	7.04
 coûter les yeux de la tête	7.04
 coûter un bras	7.04
 cracher le morceau	7.04
+crampes d'estomac	7.04
 cran de sûreté	7.04
 craquer pour	7.04
 crayon de cire	7.04
+creux du genou	7.04
 crever de faim	7.04
 cri de joie	7.04
 cri perçant	7.04
 cri strident	7.04
 crier au secours	7.04
 crier sur	7.04
+crieur public	7.04
+crime organisé	7.04
 crime passionnel	7.04
 crin de cheval	7.04
 criquet pèlerin	7.04
@@ -1779,6 +2071,7 @@ cris de joie	7.04
 crise cardiaque	7.04
 crise d'épilepsie	7.04
 crise de foie	7.04
+crise de la cinquantaine	7.04
 crise de la quarantaine	7.04
 crise de nerfs	7.04
 crise de panique	7.04
@@ -1791,6 +2084,7 @@ croiser le fer	7.04
 croiser les bras	7.04
 croiser les doigts	7.04
 croisons les doigts	7.04
+croissance rapide	7.04
 croissant de lune	7.04
 croix gammée	7.04
 crop top	7.04
@@ -1798,6 +2092,7 @@ croquette de poisson	7.04
 crotte de nez	7.04
 croyance populaire	7.04
 crudités	7.04
+crush	7.04
 cryptomonnaie	7.04
 crâne d'œuf	7.04
 crèche de Noël	7.04
@@ -1830,10 +2125,12 @@ cuisinière	7.04
 cuisinière à gaz	7.04
 cuit au four	7.04
 cuit à la vapeur	7.04
+cuit-vapeur	7.04
 cul par-dessus tête	7.04
 cul sec	7.04
 culotte d'équitation	7.04
 culture générale	7.04
+culture vivrière	7.04
 cupcake	7.04
 cure de désintoxication	7.04
 cyberattaque	7.04
@@ -1845,13 +2142,20 @@ câbles de démarrage	7.04
 céder le passage	7.04
 céder sa place	7.04
 céder à	7.04
+céleri-rave	7.04
+célibataire endurci	7.04
+céréales du petit déjeuner	7.04
 cérémonie de rentrée	7.04
+cérémonie de signature	7.04
+cérémonie funéraire	7.04
 cône de signalisation	7.04
 côte à côte	7.04
 côté couloir	7.04
 côté fenêtre	7.04
 côté positif	7.04
+cœlioscopie	7.04
 cœur brisé	7.04
+cœur léger	7.04
 d'affilée	7.04
 d'ailleurs	7.04
 d'après	7.04
@@ -1899,7 +2203,9 @@ dans un délai de	7.04
 dans une certaine mesure	7.04
 danse classique	7.04
 danseur classique	7.04
+danseur de ballet	7.04
 danseuse de ballet	7.04
+date butoir	7.04
 date d'expiration	7.04
 date d'échéance	7.04
 date de durabilité minimale	7.04
@@ -1908,9 +2214,11 @@ date de péremption	7.04
 date limite	7.04
 date prévue d'accouchement	7.04
 dater de	7.04
+daïkon	7.04
 de bas étage	7.04
 de bon cœur	7.04
 de bonne heure	7.04
+de bric et de broc	7.04
 de but en blanc	7.04
 de ce fait	7.04
 de courte durée	7.04
@@ -1976,6 +2284,7 @@ de toute évidence	7.04
 de toutes pièces	7.04
 de travers	7.04
 de trop	7.04
+deltaïque	7.04
 demain soir	7.04
 demande d'ami	7.04
 demande en mariage	7.04
@@ -1986,8 +2295,10 @@ demander son chemin	7.04
 demander un service	7.04
 demandeur d'asile	7.04
 demandeur d'emploi	7.04
+demi-kilo	7.04
 demoiselle	7.04
 demoiselle d'honneur	7.04
+deniers publics	7.04
 denrée alimentaire	7.04
 denrées alimentaires	7.04
 densément	7.04
@@ -2003,8 +2314,12 @@ dernier moment	7.04
 dernier recours	7.04
 dernier tour de piste	7.04
 dernier verre	7.04
+dernier étage	7.04
+derniers sacrements	7.04
+derniers soubresauts	7.04
 dernière chance	7.04
 dernière fois	7.04
+dernière ligne droite	7.04
 dernières commandes	7.04
 dernières nouvelles	7.04
 descendre en flammes	7.04
@@ -2013,12 +2328,14 @@ descente de gouttière	7.04
 desserrer les dents	7.04
 dessert aux fruits	7.04
 dessin animé	7.04
+dessin au fusain	7.04
 dessus de table	7.04
 destiner à	7.04
 destiné à	7.04
 destructeur de documents	7.04
 dette publique	7.04
 deux ou trois	7.04
+deux poids deux mesures	7.04
 deuxième prénom	7.04
 devenir fou	7.04
 devine quoi	7.04
@@ -2030,6 +2347,9 @@ difficile à dire	7.04
 diffuser en direct	7.04
 diffusion en direct	7.04
 digne de confiance	7.04
+dignitaire religieux	7.04
+diode électroluminescente	7.04
+dioxyde de carbone	7.04
 dire adieu à	7.04
 dire au revoir	7.04
 dire bonjour	7.04
@@ -2041,6 +2361,8 @@ dire la bonne aventure	7.04
 dire la vérité	7.04
 dire n'importe quoi	7.04
 directeur adjoint	7.04
+directeur d'agence	7.04
+directeur de cabinet	7.04
 directeur de la photographie	7.04
 directeur général	7.04
 direction de la photographie	7.04
@@ -2052,12 +2374,14 @@ discours indirect	7.04
 discrimination positive	7.04
 discrimination raciale	7.04
 diseuse de bonne aventure	7.04
+disposer de	7.04
 dispositif de retenue	7.04
 disposé à	7.04
 disque compact	7.04
 disque dur	7.04
 dissiper les tensions	7.04
 distanciation physique	7.04
+distanciation sociale	7.04
 distributeur automatique	7.04
 distributeur de billets	7.04
 dites ouistiti	7.04
@@ -2068,6 +2392,7 @@ domaine de compétence	7.04
 domaine viticole	7.04
 dommages collatéraux	7.04
 dommages et intérêts	7.04
+don de voyance	7.04
 don du ciel	7.04
 don du sang	7.04
 donnant donnant	7.04
@@ -2105,6 +2430,7 @@ donut	7.04
 dormir comme un loir	7.04
 dormir debout	7.04
 dormir à la belle étoile	7.04
+dors bien	7.04
 dos crawlé	7.04
 dos d'âne	7.04
 dos voûté	7.04
@@ -2112,7 +2438,9 @@ dos à dos	7.04
 dos-nu	7.04
 dose de rappel	7.04
 dosette	7.04
+doseuse	7.04
 dossier médical	7.04
+double authentification	7.04
 double des clés	7.04
 double emploi	7.04
 double menton	7.04
@@ -2129,7 +2457,9 @@ drap-housse	7.04
 drapeau rouge	7.04
 drapeau tricolore	7.04
 droit canon	7.04
+droit d'asile	7.04
 droit d'auteur	7.04
+droit d'entrée	7.04
 droit de garde	7.04
 droit de naissance	7.04
 droit de passage	7.04
@@ -2143,6 +2473,7 @@ droits civiques	7.04
 droits d'accise	7.04
 droits de douane	7.04
 droits de l'homme	7.04
+droits de vote	7.04
 droits exclusifs	7.04
 droits humains	7.04
 du bas	7.04
@@ -2157,6 +2488,7 @@ dur d'oreille	7.04
 dur à cuire	7.04
 durée de vie	7.04
 dynamiquement	7.04
+dysfonctionnel	7.04
 dès la naissance	7.04
 dès le début	7.04
 dès le départ	7.04
@@ -2174,6 +2506,7 @@ décharger de	7.04
 déchets ménagers	7.04
 déchiqueteuse	7.04
 déchirer le cœur	7.04
+décision de justice	7.04
 déclaration d'amour	7.04
 déclaration d'impôts	7.04
 déclaration de revenus	7.04
@@ -2182,6 +2515,7 @@ déclarer coupable	7.04
 déclarer forfait	7.04
 déclarer la guerre	7.04
 décombres	7.04
+déconfiner	7.04
 déconseillé aux âmes sensibles	7.04
 décorateur d'intérieur	7.04
 décoration de vitrine	7.04
@@ -2189,15 +2523,19 @@ découler de	7.04
 décrocher le gros lot	7.04
 décrocher le jackpot	7.04
 décrocheur	7.04
+déduction fiscale	7.04
 défaire ses valises	7.04
 défaite écrasante	7.04
 défaut de paiement	7.04
+défense antiaérienne	7.04
 défense d'entrer	7.04
 défense de fumer	7.04
 défense de stationner	7.04
 défenseur de la nature	7.04
 déficient visuel	7.04
 défilé de mode	7.04
+défilé militaire	7.04
+déjeuner d'affaires	7.04
 délai de grâce	7.04
 délai de livraison	7.04
 délai de prescription	7.04
@@ -2205,6 +2543,7 @@ délai de traitement	7.04
 délit civil	7.04
 délit d'initié	7.04
 délit mineur	7.04
+démarchage téléphonique	7.04
 démarche de canard	7.04
 démarrer le moteur	7.04
 dématérialisé	7.04
@@ -2221,6 +2560,7 @@ déposer de l'argent	7.04
 déposer les armes	7.04
 déposer plainte	7.04
 déposer une réclamation	7.04
+déposition écrite	7.04
 dépression nerveuse	7.04
 dépêche-toi	7.04
 dépêchez-vous	7.04
@@ -2245,6 +2585,7 @@ détournement de fonds	7.04
 détourner le regard	7.04
 détrempé	7.04
 développement durable	7.04
+dézipper	7.04
 dézoomer	7.04
 dû à	7.04
 eau courante	7.04
@@ -2255,6 +2596,7 @@ eau de pluie	7.04
 eau de toilette	7.04
 eau du robinet	7.04
 eau gazeuse	7.04
+eau micellaire	7.04
 eau minérale	7.04
 eau oxygénée	7.04
 eau plate	7.04
@@ -2276,6 +2618,7 @@ emoji	7.04
 empiéter sur	7.04
 emplacement de camping	7.04
 emploi permanent	7.04
+emploi à mi-temps	7.04
 emploi à temps partiel	7.04
 emploi à temps plein	7.04
 employé de bureau	7.04
@@ -2396,6 +2739,7 @@ en principe	7.04
 en privé	7.04
 en profondeur	7.04
 en promotion	7.04
+en présentiel	7.04
 en public	7.04
 en quelque sorte	7.04
 en raison de	7.04
@@ -2418,6 +2762,7 @@ en soi	7.04
 en solde	7.04
 en solo	7.04
 en somme	7.04
+en sous-effectif	7.04
 en spirale	7.04
 en supplément	7.04
 en surpoids	7.04
@@ -2458,6 +2803,7 @@ en vue	7.04
 en échange	7.04
 en état de marche	7.04
 encaisser le coup	7.04
+encart publicitaire	7.04
 enclin à	7.04
 encore et encore	7.04
 encore moins	7.04
@@ -2473,6 +2819,7 @@ ennemi juré	7.04
 ennuyer à mourir	7.04
 enquête judiciaire	7.04
 enregistreur vocal	7.04
+enrouleur	7.04
 enseignement secondaire	7.04
 entartrer	7.04
 entendre dire	7.04
@@ -2492,6 +2839,7 @@ entreprendre de	7.04
 entrepreneur de pompes funèbres	7.04
 entrepreneurial	7.04
 entrepreneuriat	7.04
+entreprise de construction	7.04
 entreprise de déménagement	7.04
 entrer en collision	7.04
 entrer en vigueur	7.04
@@ -2518,11 +2866,14 @@ espace fumeurs	7.04
 espace libre	7.04
 espace restauration	7.04
 espresso	7.04
+esprit chevaleresque	7.04
 esprit combatif	7.04
 esprit critique	7.04
 esprit d'équipe	7.04
 esprit de compétition	7.04
+esprit de contradiction	7.04
 esprit sportif	7.04
+espèce nuisible	7.04
 espérance de vie	7.04
 espérons-le	7.04
 essai gratuit	7.04
@@ -2552,6 +2903,7 @@ excès de vitesse	7.04
 excédent de bagages	7.04
 exercer des représailles	7.04
 exercice incendie	7.04
+expat	7.04
 expert juridique	7.04
 exploitation agricole	7.04
 exposer à	7.04
@@ -2561,6 +2913,7 @@ expresso	7.04
 expérience de la vie	7.04
 externalisation	7.04
 externaliser	7.04
+extorsion de fonds	7.04
 extra-large	7.04
 extracteur d'air	7.04
 extrait de naissance	7.04
@@ -2570,6 +2923,8 @@ face cachée	7.04
 face à face	7.04
 facile à vivre	7.04
 facture d'électricité	7.04
+facture salée	7.04
+faille de sécurité	7.04
 faire abstraction de	7.04
 faire appel	7.04
 faire appel à	7.04
@@ -2700,6 +3055,7 @@ faire mouche	7.04
 faire naufrage	7.04
 faire part de	7.04
 faire partie de	7.04
+faire partie intégrante de	7.04
 faire payer	7.04
 faire peau neuve	7.04
 faire penser à	7.04
@@ -2796,6 +3152,7 @@ fait main	7.04
 fait maison	7.04
 fait sur mesure	7.04
 fake news	7.04
+falafel	7.04
 famille d'accueil	7.04
 famille nombreuse	7.04
 famille proche	7.04
@@ -2837,6 +3194,7 @@ femme au foyer	7.04
 femme d'affaires	7.04
 femme de chambre	7.04
 femme enceinte	7.04
+feng shui	7.04
 fenêtre de toit	7.04
 fenêtre à battant	7.04
 fer de lance	7.04
@@ -2872,16 +3230,21 @@ feuilleton télévisé	7.04
 feux croisés	7.04
 feux de détresse	7.04
 feux de la rampe	7.04
+feux de route	7.04
 feux des projecteurs	7.04
 fibre de verre	7.04
 fibre optique	7.04
 ficelles du métier	7.04
 fiche de paie	7.04
+fiche de révision	7.04
 ficher le camp	7.04
 fichier joint	7.04
 fichiers multimédias	7.04
 fidèle à la réalité	7.04
 fidélisation	7.04
+fiente d'oiseau	7.04
+fier comme un paon	7.04
+figure de style	7.04
 figure incontournable	7.04
 figurine articulée	7.04
 fil barbelé	7.04
@@ -2889,16 +3252,22 @@ fil d'actualité	7.04
 fil de discussion	7.04
 fil de fer	7.04
 fil de nylon	7.04
+fil de pêche	7.04
 fil dentaire	7.04
+fil sous tension	7.04
 fil à linge	7.04
 fil électrique	7.04
 file d'attente	7.04
 filer à l'anglaise	7.04
+filet de pêche	7.04
 filet de sécurité	7.04
 filet mignon	7.04
+filet à cheveux	7.04
 film d'animation	7.04
 film d'horreur	7.04
+film musical	7.04
 film policier	7.04
+film porno	7.04
 fils prodigue	7.04
 fils unique	7.04
 fils à papa	7.04
@@ -2908,6 +3277,7 @@ fin du monde	7.04
 fin gourmet	7.04
 fin heureuse	7.04
 fin prêt	7.04
+fine gâchette	7.04
 fines herbes	7.04
 finir en beauté	7.04
 finir par	7.04
@@ -2920,6 +3290,7 @@ flambant neuf	7.04
 flanc de colline	7.04
 flash d'information	7.04
 flash info	7.04
+flashcard	7.04
 fleur de l'âge	7.04
 fleur sauvage	7.04
 flippant	7.04
@@ -2935,11 +3306,15 @@ folie meurtrière	7.04
 fond d'écran	7.04
 fond de teint	7.04
 fond marin	7.04
+fondant au chocolat	7.04
 fonder un foyer	7.04
 fondre en larmes	7.04
 fonds de dotation	7.04
 fonds propres	7.04
+fonds publics	7.04
+fondue au fromage	7.04
 fondue chinoise	7.04
+fontaine de jouvence	7.04
 fontaine à café	7.04
 food truck	7.04
 for intérieur	7.04
@@ -2952,16 +3327,24 @@ forcer la main à	7.04
 forces de l'ordre	7.04
 forces de police	7.04
 forces spéciales	7.04
+forces terrestres	7.04
 forfait mobile	7.04
+forfait téléphonique	7.04
 formation continue	7.04
 formation en ligne	7.04
+formation professionnelle	7.04
 formaté	7.04
+forme abrégée	7.04
 forme physique	7.04
+formulaire d'inscription	7.04
 formule d'appel	7.04
 formule de politesse	7.04
 formule magique	7.04
 fort heureusement	7.04
+fortune familiale	7.04
+forêt de pins	7.04
 forêt tropicale humide	7.04
+fosse commune	7.04
 fosse septique	7.04
 fossilisé	7.04
 fou amoureux	7.04
@@ -2976,6 +3359,9 @@ four à micro-ondes	7.04
 fournitures scolaires	7.04
 fourrer son nez dans	7.04
 foutre le camp	7.04
+fraction de seconde	7.04
+fractionnaire	7.04
+fracturation hydraulique	7.04
 frais cachés	7.04
 frais d'entretien	7.04
 frais de dossier	7.04
@@ -2991,9 +3377,12 @@ frais professionnels	7.04
 franchir le pas	7.04
 frangine	7.04
 frappe aérienne	7.04
+frein à main	7.04
 frise chronologique	7.04
 friteuse	7.04
 froid de canard	7.04
+froid glacial	7.04
+froid mordant	7.04
 fromage blanc	7.04
 fromage bleu	7.04
 fromage frais	7.04
@@ -3011,14 +3400,17 @@ frère aîné	7.04
 frère d'armes	7.04
 frère ou sœur	7.04
 fréquence cardiaque	7.04
+fudge	7.04
 fuir comme la peste	7.04
 fuite d'eau	7.04
 fuite des cerveaux	7.04
 fumer comme un pompier	7.04
+fumier de cheval	7.04
 fumée passive	7.04
 fuseau horaire	7.04
 fusil de chasse	7.04
 fusil à pompe	7.04
+fusilier marin	7.04
 fusiliers marins	7.04
 fusiller du regard	7.04
 fusion nucléaire	7.04
@@ -3028,11 +3420,13 @@ fève de cacao	7.04
 fécondation in vitro	7.04
 fée des dents	7.04
 féminicide	7.04
+févier	7.04
 fête d'anniversaire	7.04
 fête des mères	7.04
 fête des pères	7.04
 fête foraine	7.04
 fête nationale	7.04
+fêter le réveillon	7.04
 fêtes de fin d'année	7.04
 gagnant-gagnant	7.04
 gagner au loto	7.04
@@ -3051,6 +3445,7 @@ galette des rois	7.04
 gamer	7.04
 gamin des rues	7.04
 gamme de prix	7.04
+ganglion lymphatique	7.04
 ganglions enflés	7.04
 gant de cuisine	7.04
 gant de toilette	7.04
@@ -3077,15 +3472,19 @@ garder sous le coude	7.04
 garder un secret	7.04
 garder un œil sur	7.04
 garder à l'esprit	7.04
+garderie périscolaire	7.04
 gardez la monnaie	7.04
 gardien de but	7.04
 gardien de nuit	7.04
 gardien de prison	7.04
 gare de péage	7.04
 gare routière	7.04
+garçon de courses	7.04
 gaspillage d'argent	7.04
+gaz carbonique	7.04
 gaz d'échappement	7.04
 gaz lacrymogène	7.04
+gaz toxique	7.04
 gaz à effet de serre	7.04
 geek	7.04
 gel douche	7.04
@@ -3097,12 +3496,17 @@ gens du coin	7.04
 gens du peuple	7.04
 germes de soja	7.04
 gestes barrières	7.04
+ghoster	7.04
 gigot d'agneau	7.04
 gilet de sauvetage	7.04
 gilet jaune	7.04
 gilet pare-balles	7.04
 gisement de pétrole	7.04
+gisement minier	7.04
+glace sans tain	7.04
 glace à l'eau	7.04
+glande sudoripare	7.04
+glande surrénale	7.04
 glissement de terrain	7.04
 glissière de sécurité	7.04
 globe oculaire	7.04
@@ -3112,14 +3516,19 @@ gonflé à bloc	7.04
 googler	7.04
 gorge serrée	7.04
 gosse de riche	7.04
+goudronneuse	7.04
 gouffre financier	7.04
 goulet d'étranglement	7.04
 goulot d'étranglement	7.04
 goutte de pluie	7.04
+goutte de rosée	7.04
 goutte-à-goutte	7.04
+gouvernement central	7.04
 goût amer	7.04
+goût des voyages	7.04
 goûter à	7.04
 grain de beauté	7.04
+grain de poussière	7.04
 grain de sel	7.04
 graine de soja	7.04
 graines de sésame	7.04
@@ -3138,12 +3547,16 @@ grandes lignes	7.04
 grandes vacances	7.04
 grandeur d'âme	7.04
 grandeur nature	7.04
+grands mots	7.04
 grands titres	7.04
 granola	7.04
+graphène	7.04
 gravir les échelons	7.04
+gremlin	7.04
 grenade lacrymogène	7.04
 grenade à main	7.04
 grenier à blé	7.04
+grille d'aération	7.04
 griller un feu rouge	7.04
 grippe intestinale	7.04
 gros bonnet	7.04
@@ -3171,25 +3584,38 @@ guerre par procuration	7.04
 gueule de bois	7.04
 guichet automatique	7.04
 guide de voyage	7.04
+guide pratique	7.04
 guide touristique	7.04
 guillemets	7.04
 guitare basse	7.04
+guérisseur traditionnel	7.04
 gâteau d'anniversaire	7.04
 gâteau de lune	7.04
+gâteau roulé	7.04
 gâteau sec	7.04
+génie mécanique	7.04
+génoise	7.04
 général de brigade	7.04
 génétiquement modifié	7.04
 hachis parmentier	7.04
 hachoir à viande	7.04
 hall d'entrée	7.04
 hameçonnage	7.04
+hanoïen	7.04
 happy hour	7.04
+harcèlement scolaire	7.04
 haricot vert	7.04
+haricots secs	7.04
+harnais de sécurité	7.04
+has-been	7.04
 hashtag	7.04
+hater	7.04
 hausse soudaine	7.04
 haussement d'épaules	7.04
 hausser le ton	7.04
 hausser les épaules	7.04
+haut dirigeant	7.04
+haut du corps	7.04
 haut débit	7.04
 haut en couleur	7.04
 haut fait	7.04
@@ -3205,6 +3631,8 @@ haute société	7.04
 haute trahison	7.04
 havre de paix	7.04
 herbe médicinale	7.04
+herbes fraîches	7.04
+hernie discale	7.04
 heure d'enregistrement	7.04
 heure d'été	7.04
 heure de cours	7.04
@@ -3223,9 +3651,12 @@ heureusement que	7.04
 heureux événement	7.04
 hier soir	7.04
 high five	7.04
+hijab	7.04
+hipster	7.04
 histoire d'amour	7.04
 histoire drôle	7.04
 histoire à dormir debout	7.04
+hmong	7.04
 hochement de tête	7.04
 hocher la tête	7.04
 hockey sur glace	7.04
@@ -3244,6 +3675,7 @@ hors d'atteinte	7.04
 hors d'haleine	7.04
 hors de	7.04
 hors de contrôle	7.04
+hors de danger	7.04
 hors de portée	7.04
 hors de prix	7.04
 hors de propos	7.04
@@ -3270,6 +3702,7 @@ huile essentielle	7.04
 huile moteur	7.04
 hula hoop	7.04
 humour noir	7.04
+hydroalcoolique	7.04
 hydroélectricité	7.04
 hymne national	7.04
 hypermétrope	7.04
@@ -3279,6 +3712,7 @@ hémisphère cérébral	7.04
 héritier du trône	7.04
 héroïne	7.04
 hôpital privé	7.04
+hôpital psychiatrique	7.04
 hôtel de luxe	7.04
 hôtel de ville	7.04
 hôtel particulier	7.04
@@ -3309,6 +3743,7 @@ il vaut mieux	7.04
 il y a un instant	7.04
 il était une fois	7.04
 illusion d'optique	7.04
+images de synthèse	7.04
 imbu de soi-même	7.04
 immeuble en copropriété	7.04
 immunisé	7.04
@@ -3318,18 +3753,22 @@ impôt sur le revenu	7.04
 inarrêtable	7.04
 incendie criminel	7.04
 incendie de forêt	7.04
+incendie volontaire	7.04
 incivilité	7.04
 indemnité de départ	7.04
 indemnité de licenciement	7.04
+indemnités de chômage	7.04
 indicatif régional	7.04
 indigne de	7.04
 indiquer le chemin	7.04
 induire en erreur	7.04
+infarctus du myocarde	7.04
 infection urinaire	7.04
 infime partie	7.04
 influenceur	7.04
 infox	7.04
 ingénieur du son	7.04
+injection intraveineuse	7.04
 insister sur	7.04
 insolvabilité	7.04
 inspirer profondément	7.04
@@ -3341,14 +3780,17 @@ institut polytechnique	7.04
 instrument de musique	7.04
 instruments de bord	7.04
 insuffisance cardiaque	7.04
+insufflation	7.04
 insémination artificielle	7.04
 intelligence artificielle	7.04
 intenter un procès à	7.04
+interconnecté	7.04
 interdiction de fumer	7.04
 interdit d'accès	7.04
 interdit de fumer	7.04
 interdit de stationner	7.04
 interpersonnel	7.04
+interreligieux	7.04
 intervention chirurgicale	7.04
 intoxication alimentaire	7.04
 intraveineuse	7.04
@@ -3356,19 +3798,23 @@ intraçable	7.04
 intérêt personnel	7.04
 inutile de	7.04
 inventer des histoires	7.04
+invite de commandes	7.04
 inviter à sortir	7.04
 invité d'honneur	7.04
 inégalitaire	7.04
 ironie du sort	7.04
 irrité	7.04
+isolation thermique	7.04
 isolement cellulaire	7.04
 issue de secours	7.04
+itération	7.04
 ivre mort	7.04
 jacinthe des bois	7.04
 jamais vu	7.04
 jambon blanc	7.04
 jardin botanique	7.04
 jardin d'enfants	7.04
+jardin d'Éden	7.04
 jardin familial	7.04
 jardin ouvrier	7.04
 jardin public	7.04
@@ -3379,6 +3825,7 @@ je t'en prie	7.04
 je veux dire	7.04
 je vous demande pardon	7.04
 je vous en prie	7.04
+je-sais-tout	7.04
 jet d'eau	7.04
 jet privé	7.04
 jeter l'ancre	7.04
@@ -3401,6 +3848,8 @@ jeu vidéo	7.04
 jeune femme	7.04
 jeune fille	7.04
 jeune fille au pair	7.04
+jeune pousse	7.04
+jeune premier	7.04
 jeunes mariés	7.04
 jeux d'argent	7.04
 jeux de hasard	7.04
@@ -3438,15 +3887,18 @@ journal à scandale	7.04
 journée d'accueil	7.04
 journée de travail	7.04
 journée portes ouvertes	7.04
+joute verbale	7.04
 joyeux Noël	7.04
 joyeux anniversaire	7.04
 juge d'instruction	7.04
 juillettiste	7.04
+jumelles de théâtre	7.04
 juré craché	7.04
 jus d'orange	7.04
 jus de fruits	7.04
 jus de pomme	7.04
 jusqu'au bout	7.04
+jusqu'au bout des ongles	7.04
 jusqu'au moment où	7.04
 jusqu'ici	7.04
 jusqu'ici tout va bien	7.04
@@ -3455,9 +3907,11 @@ jusqu'à nouvel ordre	7.04
 jusqu'à présent	7.04
 juste milieu	7.04
 juste part	7.04
+juste pour cette fois	7.04
 juste retour des choses	7.04
 kiffer	7.04
 kiosque à journaux	7.04
+koweïtien	7.04
 l'air de rien	7.04
 l'habit ne fait pas le moine	7.04
 l'échapper belle	7.04
@@ -3465,6 +3919,8 @@ la goutte d'eau qui fait déborder le vase	7.04
 la moindre des choses	7.04
 la même chose	7.04
 la plupart du temps	7.04
+labiale	7.04
+laine de mouton	7.04
 laisser de côté	7.04
 laisser de marbre	7.04
 laisser des traces	7.04
@@ -3487,11 +3943,13 @@ lait concentré non sucré	7.04
 lait concentré sucré	7.04
 lait de soja	7.04
 lait en poudre	7.04
+lait hydratant	7.04
 lait maternel	7.04
 lait maternisé	7.04
 lait ribot	7.04
 lait écrémé	7.04
 laitue iceberg	7.04
+lampant	7.04
 lampe de chevet	7.04
 lampe de poche	7.04
 lampe frontale	7.04
@@ -3513,12 +3971,15 @@ las de	7.04
 latrines	7.04
 lavage de cerveau	7.04
 laverie automatique	7.04
+le monde est à toi	7.04
+le tour est joué	7.04
 lecteur de cartes	7.04
 lecture aléatoire	7.04
 legging	7.04
 lent d'esprit	7.04
 lentille de contact	7.04
 lentilles de contact	7.04
+les carottes sont cuites	7.04
 les mains vides	7.04
 lesbienne	7.04
 lessivé	7.04
@@ -3536,11 +3997,15 @@ lever le pied	7.04
 lever les yeux	7.04
 lever les yeux au ciel	7.04
 lever son verre	7.04
+levier financier	7.04
 levure chimique	7.04
+levée du courrier	7.04
 leçon de conduite	7.04
 leçon de morale	7.04
 liaison aérienne	7.04
+libertarien	7.04
 liberté d'expression	7.04
+libre accès	7.04
 libre appréciation	7.04
 libre arbitre	7.04
 libération conditionnelle	7.04
@@ -3549,13 +4014,17 @@ licenciement économique	7.04
 lien de parenté	7.04
 lieu commun	7.04
 lieu de naissance	7.04
+lieu de perdition	7.04
 lieu de prédilection	7.04
 lieu de rencontre	7.04
 lieu de rendez-vous	7.04
+lieu de reproduction	7.04
 lieu de travail	7.04
 ligne d'arrivée	7.04
+ligne de démarcation	7.04
 ligne de faille	7.04
 ligne de fond	7.04
+ligne de mire	7.04
 ligne de touche	7.04
 ligne de tramway	7.04
 ligne de vue	7.04
@@ -3563,6 +4032,7 @@ ligne des toits	7.04
 ligne directrice	7.04
 ligne droite	7.04
 ligne fixe	7.04
+ligne électrique	7.04
 liker	7.04
 lime à ongles	7.04
 limitation de vitesse	7.04
@@ -3572,11 +4042,14 @@ linge de maison	7.04
 linge sale	7.04
 lingot d'or	7.04
 lionne	7.04
+liquide amniotique	7.04
 liquide de refroidissement	7.04
 liquide vaisselle	7.04
+liquidités	7.04
 lire en diagonale	7.04
 lire entre les lignes	7.04
 liseuse	7.04
+lisse comme un miroir	7.04
 liste d'attente	7.04
 liste de contrôle	7.04
 liste de courses	7.04
@@ -3596,7 +4069,9 @@ livraison de repas	7.04
 livraison à domicile	7.04
 livre de contes	7.04
 livre de cuisine	7.04
+livre de grammaire	7.04
 livre de poche	7.04
+livre des records	7.04
 livre sterling	7.04
 livre turque	7.04
 livret A	7.04
@@ -3607,16 +4082,19 @@ lobe de l'oreille	7.04
 location de vacances	7.04
 location de voiture	7.04
 locuteur natif	7.04
+logement abordable	7.04
 logement social	7.04
 logiciel espion	7.04
 logiciel gratuit	7.04
 logiciel malveillant	7.04
 loi du silence	7.04
 loi martiale	7.04
+loin de là	7.04
 long de	7.04
 long terme	7.04
 long week-end	7.04
 longue distance	7.04
+longue vie à	7.04
 longueur d'avance	7.04
 longueur d'onde	7.04
 lotion tonique	7.04
@@ -3624,9 +4102,12 @@ lourd de conséquences	7.04
 lourd de sous-entendus	7.04
 lourdeurs administratives	7.04
 louve	7.04
+low cost	7.04
 lueur des bougies	7.04
 lumière des étoiles	7.04
 lumière du jour	7.04
+lumière infrarouge	7.04
+lumière naturelle	7.04
 lumière éblouissante	7.04
 lune de miel	7.04
 lunette des toilettes	7.04
@@ -3635,6 +4116,7 @@ lunettes de protection	7.04
 lunettes de soleil	7.04
 lunettes de vue	7.04
 lycée professionnel	7.04
+lynchage médiatique	7.04
 lâcher l'affaire	7.04
 lâcher prise	7.04
 lève-tôt	7.04
@@ -3661,9 +4143,12 @@ magasin de bonbons	7.04
 magasin de bricolage	7.04
 magasin de disques	7.04
 magasin de proximité	7.04
+magret de canard	7.04
+maillon faible	7.04
 maillot de bain	7.04
 main courante	7.04
 main dans la main	7.04
+mains baladeuses	7.04
 mains libres	7.04
 maintenant ou jamais	7.04
 maintenant que j'y pense	7.04
@@ -3676,9 +4161,14 @@ maison de campagne	7.04
 maison de disques	7.04
 maison de fous	7.04
 maison de retraite	7.04
+maison de vacances	7.04
+maison des jeunes	7.04
 maison individuelle	7.04
 maison jumelée	7.04
 majeure partie	7.04
+major de promotion	7.04
+majorité des voix	7.04
+mal acquis	7.04
 mal au cœur	7.04
 mal au ventre	7.04
 mal comprendre	7.04
@@ -3704,6 +4194,7 @@ mal élevé	7.04
 malade comme un chien	7.04
 malade en voiture	7.04
 maladie chronique	7.04
+maladie mentale	7.04
 malaisant	7.04
 malbouffe	7.04
 malformation congénitale	7.04
@@ -3712,6 +4203,7 @@ malgré moi	7.04
 malgré tout	7.04
 malversations	7.04
 malvoyant	7.04
+managérial	7.04
 manche à balai	7.04
 manette des gaz	7.04
 manger au restaurant	7.04
@@ -3730,6 +4222,7 @@ manque de bol	7.04
 manque de pot	7.04
 manque de respect	7.04
 manque de sommeil	7.04
+manque de tact	7.04
 manquer de	7.04
 manquer de respect	7.04
 manquer de temps	7.04
@@ -3738,7 +4231,10 @@ mante religieuse	7.04
 manteau d'hiver	7.04
 manteau de cheminée	7.04
 manteau de vison	7.04
+manteau neigeux	7.04
 manuel scolaire	7.04
+manœuvre de diversion	7.04
+maquilleuse	7.04
 maraude	7.04
 marchand ambulant	7.04
 marchandises de contrebande	7.04
@@ -3749,11 +4245,13 @@ marcher sur la pointe des pieds	7.04
 marcher sur les pieds	7.04
 marcher à grands pas	7.04
 marcher à quatre pattes	7.04
+marché aux poissons	7.04
 marché aux puces	7.04
 marché boursier	7.04
 marché conclu	7.04
 marché couvert	7.04
 marché de Noël	7.04
+marché de niche	7.04
 marché des changes	7.04
 marché du travail	7.04
 marché immobilier	7.04
@@ -3771,6 +4269,7 @@ marquer les esprits	7.04
 marquer un temps d'arrêt	7.04
 marraine fée	7.04
 marron clair	7.04
+marron foncé	7.04
 marronnier d'Inde	7.04
 marée basse	7.04
 marée haute	7.04
@@ -3781,11 +4280,13 @@ masse d'armes	7.04
 masse salariale	7.04
 masse volumique	7.04
 massif de fleurs	7.04
+match aller	7.04
 match d'entraînement	7.04
 match d'ouverture	7.04
 match de barrage	7.04
 match de qualification	7.04
 match nul	7.04
+match retour	7.04
 match revanche	7.04
 match à rejouer	7.04
 maternelle	7.04
@@ -3842,6 +4343,7 @@ mentir comme un arracheur de dents	7.04
 mer de Chine méridionale	7.04
 merci beaucoup	7.04
 merci d'avance	7.04
+merlebleu	7.04
 message vocal	7.04
 messagerie vocale	7.04
 messe de requiem	7.04
@@ -3937,25 +4439,35 @@ mettre à profit	7.04
 mettre à sac	7.04
 meule de foin	7.04
 micro-entreprise	7.04
+micro-ondable	7.04
+microbiologique	7.04
 microfibre	7.04
 microsieste	7.04
 mieux vaut tard que jamais	7.04
 milieu de nulle part	7.04
 milieu de terrain	7.04
 milieu universitaire	7.04
+militant syndical	7.04
 mille milliards	7.04
+mille sabords	7.04
 mine d'or	7.04
 mine de rien	7.04
+mine renfrognée	7.04
 mine terrestre	7.04
+mini-burger	7.04
+mini-frigo	7.04
+ministre de la Justice	7.04
 ministère des Finances	7.04
 ministère public	7.04
 minute papillon	7.04
+miroir en pied	7.04
 mis à l'écart	7.04
 mise au point	7.04
 mise au sol	7.04
 mise de départ	7.04
 mise en accusation	7.04
 mise en application	7.04
+mise en demeure	7.04
 mise en examen	7.04
 mise en garde	7.04
 mise en ligne	7.04
@@ -3966,6 +4478,8 @@ mise en œuvre	7.04
 mise à jour	7.04
 mise à niveau	7.04
 mise à pied	7.04
+mixité sociale	7.04
+modal	7.04
 mode avion	7.04
 mode d'emploi	7.04
 mode de vie	7.04
@@ -3983,6 +4497,7 @@ moins cher	7.04
 moins que rien	7.04
 moissonneuse	7.04
 moitié prix	7.04
+mojito	7.04
 moment difficile	7.04
 moment fort	7.04
 moment venu	7.04
@@ -3992,10 +4507,12 @@ mon chéri	7.04
 mon cul	7.04
 mon pote	7.04
 mon œil	7.04
+monde entier	7.04
 monde souterrain	7.04
 monnaie fiduciaire	7.04
 monnaie étrangère	7.04
 monsieur je-sais-tout	7.04
+montage photo	7.04
 montagnes russes	7.04
 monter dans les tours	7.04
 monter de toutes pièces	7.04
@@ -4006,6 +4523,7 @@ monter la garde	7.04
 monter le son	7.04
 monter sur	7.04
 monter sur le trône	7.04
+montre à gousset	7.04
 montrer du doigt	7.04
 montrer l'exemple	7.04
 montrer le chemin	7.04
@@ -4031,9 +4549,12 @@ mot-dièse	7.04
 moteur de recherche	7.04
 moteur à réaction	7.04
 motif caché	7.04
+motif à carreaux	7.04
 moto-taxi	7.04
 mots croisés	7.04
+mots magiques	7.04
 mouchoir en papier	7.04
+moules-frites	7.04
 moulin à paroles	7.04
 moulin à vent	7.04
 mourir d'ennui	7.04
@@ -4045,6 +4566,7 @@ mousse coiffante	7.04
 mousse à raser	7.04
 mouton de Panurge	7.04
 mouvement de foule	7.04
+mouvement de protestation	7.04
 moyen de paiement	7.04
 moyen de pression	7.04
 moyen de transport	7.04
@@ -4053,14 +4575,24 @@ mug	7.04
 multi-usage	7.04
 multilingue	7.04
 mur porteur	7.04
+muscu	7.04
+musique d'ambiance	7.04
 musique de film	7.04
+musique instrumentale	7.04
+musique légère	7.04
 musique pop	7.04
 musique soul	7.04
 musique traditionnelle	7.04
 musée de cire	7.04
 mutuelle	7.04
+myope comme une taupe	7.04
+mâchoire inférieure	7.04
+mâchoire supérieure	7.04
+mâle alpha	7.04
 mât de drapeau	7.04
+mât totémique	7.04
 mèche de cheveux	7.04
+mèche lente	7.04
 mère célibataire	7.04
 mère de famille	7.04
 mère patrie	7.04
@@ -4069,24 +4601,31 @@ mètre carré	7.04
 mètre ruban	7.04
 mécanicien auto	7.04
 mécanisme d'horlogerie	7.04
+méchante belle-mère	7.04
 médaille d'argent	7.04
 médaille d'or	7.04
 médaille de bronze	7.04
 médecin de famille	7.04
 médecin généraliste	7.04
 médecin légiste	7.04
+médecin référent	7.04
 médecin traitant	7.04
+médiathèque	7.04
 médiatisé	7.04
 médicament générique	7.04
 mémoire cache	7.04
+mémoire de master	7.04
 ménager la chèvre et le chou	7.04
 ménager ses arrières	7.04
 métadonnées	7.04
 méthodes d'enseignement	7.04
 métier à tisser	7.04
+métissé	7.04
 métro léger	7.04
+même rengaine	7.04
 mûre	7.04
 mûrement réfléchi	7.04
+mœurs légères	7.04
 n'avoir aucune idée	7.04
 n'avoir rien à voir	7.04
 n'importe comment	7.04
@@ -4098,10 +4637,14 @@ n'importe quoi	7.04
 nacho	7.04
 nage libre	7.04
 nager dans le bonheur	7.04
+nager la brasse	7.04
+nager le crawl	7.04
+nager le papillon	7.04
 nain de jardin	7.04
 naissance des cheveux	7.04
 nappe aquifère	7.04
 nappe de pétrole	7.04
+nappe phréatique	7.04
 natation artistique	7.04
 natation synchronisée	7.04
 nature sauvage	7.04
@@ -4123,22 +4666,29 @@ ne pas être sorti de l'auberge	7.04
 ne plus en pouvoir	7.04
 ne quittez pas	7.04
 ne t'inquiète pas	7.04
+neige carbonique	7.04
 neige fondue	7.04
 nettoyage à sec	7.04
+nettoyeur haute pression	7.04
 neurosciences	7.04
+neutralité carbone	7.04
 newsletter	7.04
 nez bouché	7.04
 nez qui coule	7.04
 nez rouge	7.04
+nez à nez avec	7.04
 ni l'un ni l'autre	7.04
 nid de frelons	7.04
+nid de guêpes	7.04
 nid vide	7.04
 ninja	7.04
 niveau de la mer	7.04
 niveau de référence	7.04
 niveau de vie	7.04
 noir de monde	7.04
+noir et blanc	7.04
 noir sur blanc	7.04
+noix d'arec	7.04
 noix de cajou	7.04
 noix de coco	7.04
 noix de muscade	7.04
@@ -4159,9 +4709,12 @@ non identifié	7.04
 non officiel	7.04
 non protégé	7.04
 non seulement	7.04
+noob	7.04
 note de frais	7.04
 note de service	7.04
+note interne	7.04
 notice d'utilisation	7.04
+nouilles de riz	7.04
 nouilles instantanées	7.04
 nourriture pour animaux	7.04
 nouveau départ	7.04
@@ -4171,19 +4724,24 @@ nouvelle année	7.04
 nouvelle génération	7.04
 nouvelle recrue	7.04
 noyer le poisson	7.04
+nu comme un ver	7.04
 nuage de lait	7.04
+nude	7.04
 nugget	7.04
 nuit blanche	7.04
 nul et non avenu	7.04
 numéro d'enregistrement	7.04
+numéro d'identification	7.04
 numéro d'identité	7.04
 numéro d'immatriculation	7.04
+numéro de poste	7.04
 numéro de référence	7.04
 numéro de sécurité sociale	7.04
 numéro de série	7.04
 numéro de téléphone	7.04
 numéro gratuit	7.04
 numéro vert	7.04
+nurserie	7.04
 né de nouveau	7.04
 nœud coulant	7.04
 nœud ferroviaire	7.04
@@ -4195,12 +4753,14 @@ objet piégé	7.04
 objets de valeur	7.04
 objets trouvés	7.04
 occasion manquée	7.04
+occultant	7.04
 offert par la maison	7.04
 office de tourisme	7.04
 officier adjoint	7.04
 officier d'état civil	7.04
 offre d'emploi	7.04
 offre groupée	7.04
+offre promotionnelle	7.04
 offre spéciale	7.04
 oh mon Dieu	7.04
 oh non	7.04
@@ -4215,20 +4775,25 @@ on ne sait jamais	7.04
 on verra bien	7.04
 on y va	7.04
 ongle de pied	7.04
+oolong	7.04
 open space	7.04
 ophtalmo	7.04
 opinion publique	7.04
+opioïde	7.04
 opposer de la résistance	7.04
 opter pour	7.04
 opérateur de marché	7.04
 opérateur sur machine-outil	7.04
 opération du nez	7.04
 orchestre de mariage	7.04
+ordi	7.04
 ordinateur central	7.04
 ordinateur de bureau	7.04
+ordinateur personnel	7.04
 ordinateur portable	7.04
 ordre des avocats	7.04
 ordre du jour	7.04
+ordre religieux	7.04
 ordures ménagères	7.04
 oreillons	7.04
 organe de presse	7.04
@@ -4238,10 +4803,13 @@ organisation d'événements	7.04
 organisme de surveillance	7.04
 orgue à tuyaux	7.04
 orgueil démesuré	7.04
+orientation professionnelle	7.04
 orientation sexuelle	7.04
 origine ethnique	7.04
 ostraciser	7.04
 ou bien	7.04
+ouaf ouaf	7.04
+ouailles	7.04
 oubliettes	7.04
 oups	7.04
 outil de coupe	7.04
@@ -4263,6 +4831,7 @@ paddle	7.04
 page blanche	7.04
 page d'accueil	7.04
 page web	7.04
+paiement sans contact	7.04
 pain au chocolat	7.04
 pain complet	7.04
 pain d'épices	7.04
@@ -4271,7 +4840,10 @@ pain de viande	7.04
 pain pita	7.04
 pain à l'ail	7.04
 paintball	7.04
+pak-choï	7.04
 palais de justice	7.04
+palette de couleurs	7.04
+panda géant	7.04
 panier garni	7.04
 panier percé	7.04
 panier vapeur	7.04
@@ -4285,13 +4857,17 @@ panneau indicateur	7.04
 panneau publicitaire	7.04
 panneau solaire	7.04
 pantacourt	7.04
+pantalon de ski	7.04
 panthère noire	7.04
+papier absorbant	7.04
 papier aluminium	7.04
 papier brouillon	7.04
 papier bulle	7.04
+papier buvard	7.04
 papier cadeau	7.04
 papier cuisson	7.04
 papier d'aluminium	7.04
+papier de riz	7.04
 papier hygiénique	7.04
 papier journal	7.04
 papier kraft	7.04
@@ -4301,6 +4877,7 @@ papier toilette	7.04
 papier à lettres	7.04
 papiers d'identité	7.04
 papillon de nuit	7.04
+paquebot transatlantique	7.04
 paquet de cartes	7.04
 par accident	7.04
 par ailleurs	7.04
@@ -4329,6 +4906,7 @@ par-dessus bord	7.04
 par-dessus tout	7.04
 parade nuptiale	7.04
 paradis fiscal	7.04
+paradis terrestre	7.04
 paralysie cérébrale	7.04
 paramétrer	7.04
 paraît-il	7.04
@@ -4357,6 +4935,7 @@ paroles en l'air	7.04
 part de gâteau	7.04
 partager l'addition	7.04
 partenaire commercial	7.04
+parti politique	7.04
 parti pris	7.04
 participer à	7.04
 partie adverse	7.04
@@ -4366,6 +4945,7 @@ parties génitales	7.04
 parties intimes	7.04
 partir de	7.04
 partir de rien	7.04
+partir de zéro	7.04
 partir en fumée	7.04
 partir en randonnée	7.04
 partir en tournée	7.04
@@ -4412,9 +4992,11 @@ passer au micro-ondes	7.04
 passer au peigne fin	7.04
 passer commande	7.04
 passer de	7.04
+passer de la pommade	7.04
 passer devant	7.04
 passer du coq à l'âne	7.04
 passer du temps	7.04
+passer en jugement	7.04
 passer en revue	7.04
 passer inaperçu	7.04
 passer l'aspirateur	7.04
@@ -4443,9 +5025,11 @@ passer à l'action	7.04
 passer à la caisse	7.04
 passer à tabac	7.04
 passer à table	7.04
+passerelle piétonne	7.04
 passeur de drogue	7.04
 passif-agressif	7.04
 passé de mode	7.04
+pastorat	7.04
 patate douce	7.04
 patati patata	7.04
 patin à glace	7.04
@@ -4464,6 +5048,7 @@ payer en espèces	7.04
 payer en plusieurs fois	7.04
 payer les pots cassés	7.04
 payer par carte	7.04
+pays d'origine	7.04
 pays des merveilles	7.04
 peau grasse	7.04
 peau sèche	7.04
@@ -4525,6 +5110,7 @@ personne ne sait	7.04
 personne âgée	7.04
 perspective d'emploi	7.04
 perspective de carrière	7.04
+perte d'appétit	7.04
 perte d'un proche	7.04
 perte de cheveux	7.04
 perte de connaissance	7.04
@@ -4567,9 +5153,14 @@ photo d'identité	7.04
 photo de profil	7.04
 photo panoramique	7.04
 photocopieuse	7.04
+photothèque	7.04
+photothérapie	7.04
 phrase culte	7.04
 phrase fétiche	7.04
+phytothérapie	7.04
 piano à queue	7.04
+pickles	7.04
+pictographique	7.04
 pied de mouton	7.04
 pied-à-terre	7.04
 pieds nus	7.04
@@ -4577,6 +5168,7 @@ pierre angulaire	7.04
 pierre de touche	7.04
 pierre tombale	7.04
 pierre à feu	7.04
+pierre-feuille-ciseaux	7.04
 pieux mensonge	7.04
 pignon de pin	7.04
 pile AA	7.04
@@ -4604,20 +5196,25 @@ pirate de l'air	7.04
 pirate informatique	7.04
 pire des cas	7.04
 piscine municipale	7.04
+pisseuse	7.04
 piste cyclable	7.04
 piste d'atterrissage	7.04
 piste de danse	7.04
 piste de patinage	7.04
 pitaya	7.04
+pizzaïolo	7.04
 pièce de monnaie	7.04
 pièce de rechange	7.04
 pièce détachée	7.04
 pièce jointe	7.04
+pièce justificative	7.04
 pièce maîtresse	7.04
 pièce montée	7.04
 pièce à conviction	7.04
 pièces justificatives	7.04
+piégeux	7.04
 piété filiale	7.04
+placard de cuisine	7.04
 place assise	7.04
 place côté fenêtre	7.04
 place de marché	7.04
@@ -4663,6 +5260,7 @@ plat du jour	7.04
 plat principal	7.04
 plat réconfortant	7.04
 plat à emporter	7.04
+plat à gratin	7.04
 plateau de télévision	7.04
 plateau tournant	7.04
 plateforme pétrolière	7.04
@@ -4673,13 +5271,16 @@ plein d'esprit	7.04
 plein de	7.04
 plein de vie	7.04
 plein tarif	7.04
+plein vol	7.04
 plein à craquer	7.04
 plein été	7.04
 pleine conscience	7.04
 pleine lune	7.04
+pleine saison	7.04
 pleurer à chaudes larmes	7.04
 pleuvoir des cordes	7.04
 pleuvoir à verse	7.04
+plic ploc	7.04
 plier bagage	7.04
 plier le linge	7.04
 plisser les yeux	7.04
@@ -4711,16 +5312,21 @@ poignarder dans le dos	7.04
 poignée de main	7.04
 poignée de porte	7.04
 poignées d'amour	7.04
+point aveugle	7.04
 point blanc	7.04
 point c'est tout	7.04
 point chaud	7.04
 point commun	7.04
+point critique	7.04
 point culminant	7.04
 point d'avancement	7.04
 point d'exclamation	7.04
 point d'interrogation	7.04
 point d'ébullition	7.04
 point de bascule	7.04
+point de comparaison	7.04
+point de contact	7.04
+point de contrôle	7.04
 point de côté	7.04
 point de départ	7.04
 point de détail	7.04
@@ -4748,6 +5354,7 @@ pois chiche	7.04
 poisson d'avril	7.04
 poisson plat	7.04
 poisson rouge	7.04
+poisson-clown	7.04
 poitrine de porc	7.04
 poivre et sel	7.04
 police d'assurance	7.04
@@ -4757,6 +5364,7 @@ police scientifique	7.04
 politiquement correct	7.04
 pollution sonore	7.04
 polyarthrite rhumatoïde	7.04
+pom-pom	7.04
 pomme d'Adam	7.04
 pomme de discorde	7.04
 pomme de pin	7.04
@@ -4767,27 +5375,36 @@ pompe à essence	7.04
 pompes funèbres	7.04
 ponceuse	7.04
 pont aérien	7.04
+pont d'envol	7.04
 pont routier	7.04
 pop-up	7.04
 population active	7.04
 port d'escale	7.04
 port de plaisance	7.04
 port maritime	7.04
+portage salarial	7.04
+porte coulissante	7.04
 porte d'embarquement	7.04
 porte d'entrée	7.04
 porte de garage	7.04
+porte de sortie	7.04
 porte dérobée	7.04
 porte à porte	7.04
+porte-greffe	7.04
 porte-parole	7.04
 porte-toi bien	7.04
+porte-voitures	7.04
+portefeuille numérique	7.04
 porter atteinte à	7.04
 porter bonheur	7.04
 porter malheur	7.04
 porter plainte	7.04
 porter secours	7.04
 porter ses fruits	7.04
+porter un jugement	7.04
 porter un toast	7.04
 porter à ébullition	7.04
+portique de sécurité	7.04
 portrait craché	7.04
 porté disparu	7.04
 poser des congés	7.04
@@ -4797,17 +5414,23 @@ poser un lapin	7.04
 poser un lapin à	7.04
 poser un problème	7.04
 poser une question	7.04
+position du lotus	7.04
+position fœtale	7.04
 poste d'amarrage	7.04
 poste de contrôle	7.04
+poste de guet	7.04
 poste de pilotage	7.04
 poste de police	7.04
 poste de travail	7.04
 poste de télévision	7.04
 poste vacant	7.04
 poste-frontière	7.04
+pot catalytique	7.04
 pot d'échappement	7.04
 pot de fleurs	7.04
+potabilité	7.04
 poteau indicateur	7.04
+potelet	7.04
 poubelle de tri	7.04
 poudre aux yeux	7.04
 poudre à canon	7.04
@@ -4837,11 +5460,14 @@ pousser à bout	7.04
 poussière d'étoiles	7.04
 poussée d'Archimède	7.04
 poussée d'acné	7.04
+pouvoir absolu	7.04
 pouvoir d'achat	7.04
 pouvoir exécutif	7.04
 pouvoir judiciaire	7.04
 pouvoir se permettre	7.04
+poème épique	7.04
 poêle en fonte	7.04
+poêle à bois	7.04
 poêle à frire	7.04
 poêlée	7.04
 premier amour	7.04
@@ -4850,6 +5476,7 @@ premier jet	7.04
 premier plan	7.04
 premier rang	7.04
 premier étage	7.04
+premiers pas	7.04
 première fois	7.04
 première impression	7.04
 première ligne	7.04
@@ -4900,6 +5527,7 @@ prendre l'habitude	7.04
 prendre l'habitude de	7.04
 prendre la défense de	7.04
 prendre la fuite	7.04
+prendre la main dans le sac	7.04
 prendre la mer	7.04
 prendre la mouche	7.04
 prendre la peine de	7.04
@@ -4965,11 +5593,16 @@ presse-ail	7.04
 pression des pairs	7.04
 prestataire de services	7.04
 prestations sociales	7.04
+preuve matérielle	7.04
 prima donna	7.04
 prime d'assurance	7.04
+prince héritier	7.04
+principe de base	7.04
+principe directeur	7.04
 principes fondamentaux	7.04
 pris sur le fait	7.04
 pris sur le vif	7.04
+prise casque	7.04
 prise de bec	7.04
 prise de conscience	7.04
 prise de contrôle	7.04
@@ -4982,12 +5615,16 @@ prise de tête	7.04
 prise électrique	7.04
 prison à perpétuité	7.04
 prisonnier de guerre	7.04
+privation de sommeil	7.04
 priver de liberté	7.04
 prix Nobel	7.04
 prix d'ami	7.04
+prix d'encouragement	7.04
 prix d'entrée	7.04
+prix de revient	7.04
 prix fixe	7.04
 prière de	7.04
+problème de santé	7.04
 problème épineux	7.04
 proche de	7.04
 procrastiner	7.04
@@ -4996,6 +5633,7 @@ procès simulé	7.04
 procédure de destitution	7.04
 procédure judiciaire	7.04
 producteur de vin	7.04
+produire en masse	7.04
 produit d'entretien	7.04
 produit de base	7.04
 produit de beauté	7.04
@@ -5005,17 +5643,22 @@ produit ménager	7.04
 produit nettoyant	7.04
 produit phare	7.04
 produit pharmaceutique	7.04
+produits alimentaires	7.04
 produits de la mer	7.04
 produits de première nécessité	7.04
 produits laitiers	7.04
 produits surgelés	7.04
 professeur des écoles	7.04
 professeur particulier	7.04
+professeur remplaçant	7.04
 profondément endormi	7.04
 programme d'installation	7.04
 programme scolaire	7.04
 programme électoral	7.04
 programmer une alarme	7.04
+projet d'entreprise	7.04
+projet de construction	7.04
+projet immobilier	7.04
 promener le chien	7.04
 promesse en l'air	7.04
 promis juré	7.04
@@ -5024,21 +5667,26 @@ prononcer un discours	7.04
 propos injurieux	7.04
 proposition d'embauche	7.04
 propre à	7.04
+propriétaire foncier	7.04
 propriétaire terrien	7.04
 propriété intellectuelle	7.04
+prosecco	7.04
 protection d'écran	7.04
 protection sociale	7.04
 protocole d'accord	7.04
 provenir de	7.04
 providence divine	7.04
 prud'hommes	7.04
+prudentiel	7.04
 près d'ici	7.04
 précommander	7.04
 précédent juridique	7.04
+prédéterminé	7.04
 prélèvement automatique	7.04
 préparation physique	7.04
 prépayé	7.04
 prérequis	7.04
+préréglage	7.04
 présence d'esprit	7.04
 présentateur du journal télévisé	7.04
 présenter ses condoléances	7.04
@@ -5048,6 +5696,7 @@ président d'université	7.04
 président de la République	7.04
 président du jury	7.04
 présumer de ses forces	7.04
+prévisionniste	7.04
 prévisions météo	7.04
 prêt immobilier	7.04
 prêt étudiant	7.04
@@ -5061,11 +5710,13 @@ puce d'oreille	7.04
 puce électronique	7.04
 puissance nucléaire	7.04
 puits sans fond	7.04
+pulpe dentaire	7.04
 punaise de lit	7.04
 punk rock	7.04
 pur et dur	7.04
 pur et simple	7.04
 purger une peine	7.04
+pylône électrique	7.04
 pâle comme la mort	7.04
 pâle copie	7.04
 pâte feuilletée	7.04
@@ -5077,13 +5728,18 @@ pénibilité	7.04
 péniche aménagée	7.04
 pénétrer dans	7.04
 pépinière d'entreprises	7.04
+pépite d'or	7.04
 pépite de chocolat	7.04
 péremption	7.04
 période d'essai	7.04
+période d'incubation	7.04
+période de probation	7.04
 période difficile	7.04
 péter les plombs	7.04
 péter un câble	7.04
+pétrole brut	7.04
 pêcheur à la ligne	7.04
+pôle Sud	7.04
 pôle d'attraction	7.04
 qu'est-ce qu'il y a	7.04
 qu'est-ce que	7.04
@@ -5092,6 +5748,8 @@ qu'importe	7.04
 quad	7.04
 qualité d'exécution	7.04
 qualité de vie	7.04
+qualité-prix	7.04
+qualités relationnelles	7.04
 quand il s'agit de	7.04
 quand même	7.04
 quand on parle du loup	7.04
@@ -5099,10 +5757,13 @@ quant à	7.04
 quantité de mouvement	7.04
 quart d'heure	7.04
 quart de finale	7.04
+quartier commerçant	7.04
 quartier général	7.04
 quartier résidentiel	7.04
+quartier universitaire	7.04
 quatre à quatre	7.04
 que dalle	7.04
+queer	7.04
 quel dommage	7.04
 quel que soit	7.04
 quel âge	7.04
@@ -5117,6 +5778,8 @@ questions-réponses	7.04
 queue de cheval	7.04
 queue de poisson	7.04
 qui que ce soit	7.04
+quinte de toux	7.04
+quintuplés	7.04
 quinze jours	7.04
 quittance de loyer	7.04
 quitter l'école	7.04
@@ -5125,30 +5788,40 @@ quoi de neuf	7.04
 quoi qu'il arrive	7.04
 quoi qu'il en soit	7.04
 quoi que	7.04
+rabattement	7.04
 raccourci clavier	7.04
 race humaine	7.04
 raconter des bobards	7.04
 raconter des conneries	7.04
 raconter des histoires	7.04
 raconter sa vie	7.04
+radis blanc	7.04
 rafale de vent	7.04
+raffoler de	7.04
 rafraîchir la mémoire	7.04
 rage de dents	7.04
+ragoût de bœuf	7.04
 raid aérien	7.04
 raisin sec	7.04
+rallye automobile	7.04
+ramasseur de balles	7.04
 ramboutan	7.04
 ramen	7.04
 ramener sa fraise	7.04
 randonnée itinérante	7.04
+rapport de force	7.04
 rapport de police	7.04
 rapport qualité-prix	7.04
 rapport sexuel	7.04
+raptor	7.04
 rasoir électrique	7.04
+rasé de près	7.04
 rat de bibliothèque	7.04
 rater le coche	7.04
 rater le train	7.04
 rater son examen	7.04
 raton laveur	7.04
+rattraper le temps perdu	7.04
 ravi de vous rencontrer	7.04
 rayer de la carte	7.04
 rayon X	7.04
@@ -5157,20 +5830,25 @@ rayons gamma	7.04
 rayé de la carte	7.04
 rebord de fenêtre	7.04
 rebrousser chemin	7.04
+recette miracle	7.04
 recettes publiques	7.04
 recharger ses batteries	7.04
 recherche d'emploi	7.04
+rechigner à	7.04
 recommencer à zéro	7.04
 recueil de chansons	7.04
 reculer devant	7.04
 reculer pour mieux sauter	7.04
+redoubler d'efforts	7.04
 redressement judiciaire	7.04
 refaire surface	7.04
 refuge pour animaux	7.04
+regard d'égout	7.04
 regard fixe	7.04
 regroupement familial	7.04
 reine de beauté	7.04
 relais routier	7.04
+relation causale	7.04
 relation d'amour-haine	7.04
 relation à distance	7.04
 relation à sens unique	7.04
@@ -5178,11 +5856,14 @@ relations intimes	7.04
 relations publiques	7.04
 relecteur	7.04
 relever de	7.04
+relever le défi	7.04
 relevé bancaire	7.04
 relevé de compte	7.04
 relevé de notes	7.04
 relou	7.04
 relâcher ses efforts	7.04
+remaniement ministériel	7.04
+remboursement d'impôt	7.04
 rembourser un prêt	7.04
 remets-toi vite	7.04
 remettre en cause	7.04
@@ -5226,6 +5907,7 @@ rendre public	7.04
 rendre service	7.04
 rendre visite	7.04
 renouveler un passeport	7.04
+renouvellement automatique	7.04
 rentrer chez soi	7.04
 rentrer dans	7.04
 rentrer dans le rang	7.04
@@ -5258,8 +5940,11 @@ respect de soi	7.04
 respectueux de	7.04
 respectueux de l'environnement	7.04
 respirer un grand coup	7.04
+responsabilité juridique	7.04
+responsable de	7.04
 ressource minière	7.04
 ressources humaines	7.04
+ressources minières	7.04
 restaurant universitaire	7.04
 restauration rapide	7.04
 rester au lit	7.04
@@ -5288,11 +5973,13 @@ retour de bâton	7.04
 retour en arrière	7.04
 retour sur investissement	7.04
 retour à l'envoyeur	7.04
+retour à l'expéditeur	7.04
 retourner sa veste	7.04
 retourner à	7.04
 retrait des bagages	7.04
 retraite anticipée	7.04
 retrousser ses manches	7.04
+retrouver la forme	7.04
 retrouver le sourire	7.04
 revenir en arrière	7.04
 revenir sur	7.04
@@ -5303,6 +5990,7 @@ revenir à la vie	7.04
 revenir à soi	7.04
 revers de la médaille	7.04
 revoir son jugement	7.04
+revue spécialisée	7.04
 revue trimestrielle	7.04
 revêtement de sol	7.04
 revêtement extérieur	7.04
@@ -5332,13 +6020,17 @@ robe de mariée	7.04
 robe de soirée	7.04
 robe longue	7.04
 robot de cuisine	7.04
+robot pâtissier	7.04
 robotisé	7.04
 rogner sur la qualité	7.04
 roman d'amour	7.04
 roman graphique	7.04
 roman policier	7.04
+romantique incurable	7.04
 rompre la glace	7.04
 rond comme une queue de pelle	7.04
+rose clair	7.04
+rose fuchsia	7.04
 rose pâle	7.04
 rotation du personnel	7.04
 roue de secours	7.04
@@ -5357,12 +6049,15 @@ rouler sur l'or	7.04
 rouler à contresens	7.04
 rouler à toute allure	7.04
 roulette russe	7.04
+route côtière	7.04
 route départementale	7.04
 route nationale	7.04
 route transversale	7.04
 route à péage	7.04
 routine quotidienne	7.04
 ruban adhésif	7.04
+ruban adhésif transparent	7.04
+rubrique nécrologique	7.04
 rue sans issue	7.04
 rue à sens unique	7.04
 rugby à sept	7.04
@@ -5370,7 +6065,9 @@ rupture conventionnelle	7.04
 ruralité	7.04
 ruée vers l'or	7.04
 rythme cardiaque	7.04
+rythme de travail	7.04
 rythme de vie	7.04
+râle d'agonie	7.04
 râpe à fromage	7.04
 règle générale	7.04
 règlement intérieur	7.04
@@ -5378,7 +6075,11 @@ règles douloureuses	7.04
 réaction allergique	7.04
 réalité augmentée	7.04
 réalité virtuelle	7.04
+réarrangé	7.04
+réchaud de camping	7.04
 réchauffement climatique	7.04
+récif de corail	7.04
+réciter d'une traite	7.04
 réclusion à perpétuité	7.04
 récolter de l'argent	7.04
 rédacteur en chef	7.04
@@ -5386,6 +6087,8 @@ réduire de moitié	7.04
 réduire en cendres	7.04
 réduire en esclavage	7.04
 réduire en purée	7.04
+réexpliquer	7.04
+réexporter	7.04
 réflexion faite	7.04
 réfléchir à	7.04
 réfléchir à deux fois	7.04
@@ -5395,6 +6098,7 @@ réglementé	7.04
 régler sa dette	7.04
 régler ses comptes	7.04
 régner sur	7.04
+régulateur de vitesse	7.04
 réinventer la roue	7.04
 rénovation urbaine	7.04
 répondeur automatique	7.04
@@ -5407,6 +6111,7 @@ réseau électrique	7.04
 réseautage	7.04
 réseaux sociaux	7.04
 réserve d'argent	7.04
+réserve de sang	7.04
 réserve naturelle	7.04
 réserver une table	7.04
 réservez la date	7.04
@@ -5415,6 +6120,8 @@ résidence officielle	7.04
 résidence secondaire	7.04
 résidence universitaire	7.04
 résider dans	7.04
+résilient	7.04
+résine de cannabis	7.04
 résine époxy	7.04
 résistance à la traction	7.04
 rétablir la vérité	7.04
@@ -5430,6 +6137,7 @@ réveillon du Nouvel An	7.04
 rêve éveillé	7.04
 rêver de	7.04
 rôle principal	7.04
+rôti de bœuf	7.04
 s'arrêter net	7.04
 s'avouer vaincu	7.04
 s'en aller	7.04
@@ -5454,19 +6162,24 @@ sac banane	7.04
 sac d'école	7.04
 sac de couchage	7.04
 sac de courses	7.04
+sac de frappe	7.04
 sac de sable	7.04
 sac en plastique	7.04
 sac plastique	7.04
 sac poubelle	7.04
+sac à bandoulière	7.04
 sac à dos	7.04
+sac à provisions	7.04
 sachet parfumé	7.04
 sacoche d'ordinateur	7.04
+sacrifiable	7.04
 saignement de nez	7.04
 sain d'esprit	7.04
 sain et sauf	7.04
 saint des saints	7.04
 saisie de données	7.04
 saison des pluies	7.04
+saison du rut	7.04
 salade César	7.04
 salade composée	7.04
 salade de fruits	7.04
@@ -5475,6 +6188,7 @@ sale gosse	7.04
 sale tour	7.04
 sale type	7.04
 salle comble	7.04
+salle commune	7.04
 salle d'arcade	7.04
 salle d'attente	7.04
 salle d'audience	7.04
@@ -5484,12 +6198,15 @@ salle d'exposition	7.04
 salle d'opération	7.04
 salle de bal	7.04
 salle de classe	7.04
+salle de concert	7.04
 salle de jeux	7.04
 salle de rédaction	7.04
 salle de réunion	7.04
+salle de spectacle	7.04
 salle de séjour	7.04
 salle des fêtes	7.04
 salle du conseil	7.04
+salle polyvalente	7.04
 salle à manger	7.04
 salon de beauté	7.04
 salon de coiffure	7.04
@@ -5513,6 +6230,7 @@ sans conteste	7.04
 sans crier gare	7.04
 sans cœur	7.04
 sans danger	7.04
+sans discontinuer	7.04
 sans domicile	7.04
 sans défense	7.04
 sans détour	7.04
@@ -5566,8 +6284,10 @@ sans égal	7.04
 sans égards	7.04
 sans-abri	7.04
 sans-gêne	7.04
+sans-papiers	7.04
 santé !	7.04
 santé mentale	7.04
+santé physique	7.04
 sapin de Noël	7.04
 sauce piquante	7.04
 sauce salade	7.04
@@ -5596,6 +6316,7 @@ savoir par cœur	7.04
 scie sauteuse	7.04
 sciences humaines	7.04
 sciences occultes	7.04
+sciences sociales	7.04
 sciences économiques	7.04
 sclérose en plaques	7.04
 score de crédit	7.04
@@ -5603,16 +6324,21 @@ scroller	7.04
 scène de crime	7.04
 se casser la figure	7.04
 se casser la tête	7.04
+se clasher	7.04
+se coltiner	7.04
 se coucher tard	7.04
 se creuser la tête	7.04
 se curer le nez	7.04
 se donner des airs	7.04
 se donner à fond	7.04
 se débrouiller	7.04
+se dédire	7.04
+se défausser	7.04
 se dégarnir	7.04
 se déliter	7.04
 se désengager	7.04
 se désinscrire	7.04
+se désister	7.04
 se faire avoir	7.04
 se faire avorter	7.04
 se faire beau	7.04
@@ -5654,17 +6380,21 @@ se mutiner	7.04
 se passer de	7.04
 se pelotonner	7.04
 se prendre la tête	7.04
+se prémunir	7.04
 se prémunir contre	7.04
 se racler la gorge	7.04
 se remettre ensemble	7.04
 se rendre utile	7.04
+se repoudrer	7.04
 se ressembler comme deux gouttes d'eau	7.04
 se ressouder	7.04
 se ressourcer	7.04
 se retourner contre	7.04
 se rouler en boule	7.04
+se réadapter	7.04
 se serrer la ceinture	7.04
 se serrer la main	7.04
+se solidifier	7.04
 se sécher les cheveux	7.04
 se tenir mal	7.04
 se tordre la cheville	7.04
@@ -5672,8 +6402,11 @@ se tourner les pouces	7.04
 se téléporter	7.04
 seconde chance	7.04
 secouer la tête	7.04
+secret de Polichinelle	7.04
+secteur financier	7.04
 secteur privé	7.04
 secteur scolaire	7.04
+segment de droite	7.04
 segmentation	7.04
 seins nus	7.04
 sel minéral	7.04
@@ -5682,6 +6415,7 @@ selon certaines informations	7.04
 selon le règlement	7.04
 selon moi	7.04
 selon toute vraisemblance	7.04
+semblable à	7.04
 semer la discorde	7.04
 semer la pagaille	7.04
 semer la zizanie	7.04
@@ -5689,6 +6423,7 @@ semer le trouble	7.04
 sens de l'humour	7.04
 sens de l'orientation	7.04
 sens dessus dessous	7.04
+sens du contact	7.04
 sens esthétique	7.04
 sens interdit	7.04
 sens moral	7.04
@@ -5712,9 +6447,12 @@ service d'incendie	7.04
 service de blanchisserie	7.04
 service de messagerie	7.04
 service de ménage	7.04
+service des ressources humaines	7.04
 service des urgences	7.04
 service militaire	7.04
 service traiteur	7.04
+services de renseignement	7.04
+services de santé	7.04
 services publics	7.04
 serviette de bain	7.04
 serviette hygiénique	7.04
@@ -5723,12 +6461,16 @@ servir à	7.04
 set de table	7.04
 seul au monde	7.04
 seul à seul	7.04
+sexe oral	7.04
+shiitaké	7.04
 short de bain	7.04
+shot	7.04
 si jamais	7.04
 si seulement	7.04
 signal d'alarme	7.04
 signe astrologique	7.04
 signe avant-coureur	7.04
+signe chinois	7.04
 signe de la main	7.04
 signe de ponctuation	7.04
 signe de tête	7.04
@@ -5740,6 +6482,7 @@ signer un contrat	7.04
 signes vitaux	7.04
 silence radio	7.04
 silhouette urbaine	7.04
+silo à grains	7.04
 simagrées	7.04
 simple citoyen	7.04
 simple comme bonjour	7.04
@@ -5765,6 +6508,7 @@ siège passager	7.04
 siège social	7.04
 skatepark	7.04
 skateur	7.04
+ski hors-piste	7.04
 slime	7.04
 smartphone	7.04
 smic	7.04
@@ -5773,24 +6517,29 @@ snowboard	7.04
 soap opera	7.04
 société de courtage	7.04
 société de personnes	7.04
+société en nom collectif	7.04
 soda au gingembre	7.04
 soin du visage	7.04
 soins de santé	7.04
 soins infirmiers	7.04
 soins intensifs	7.04
 soins médicaux	7.04
+soins à domicile	7.04
 soirée dansante	7.04
 soirée en amoureux	7.04
 soirée pyjama	7.04
 soldat de la paix	7.04
 solde de tout compte	7.04
 solide comme le roc	7.04
+solstice d'hiver	7.04
+solstice d'été	7.04
 solution aqueuse	7.04
 solution de facilité	7.04
 solution de rechange	7.04
 solution de secours	7.04
 solution saline	7.04
 somme d'argent	7.04
+sommeil paradoxal	7.04
 sommeil profond	7.04
 sondage d'opinion	7.04
 sonde orbitale	7.04
@@ -5800,6 +6549,7 @@ sonner la cloche	7.04
 sonnerie de cloches	7.04
 sopalin	7.04
 sortie de secours	7.04
+sortie scolaire	7.04
 sortir boire un verre	7.04
 sortir de	7.04
 sortir de l'ordinaire	7.04
@@ -5813,19 +6563,25 @@ sortir la poubelle	7.04
 sortir les poubelles	7.04
 souffle au cœur	7.04
 souffler les bougies	7.04
+souffleur de feuilles	7.04
 souffrir de	7.04
 souffrir de la faim	7.04
 souhaiter la bienvenue	7.04
 soulagé	7.04
 soulever un lièvre	7.04
 soumettre à	7.04
+soumissionnaire	7.04
+soupape de sécurité	7.04
 soupe au lait	7.04
 soupe de nouilles	7.04
 source d'inspiration	7.04
+source de revenus	7.04
 source interne	7.04
+source thermale	7.04
 sous alarme	7.04
 sous couverture	7.04
 sous l'eau	7.04
+sous l'égide de	7.04
 sous la main	7.04
 sous le charme	7.04
 sous le choc	7.04
@@ -5839,12 +6595,17 @@ sous terre	7.04
 sous vide	7.04
 sous-payé	7.04
 souscrire à	7.04
+soutenance de mémoire	7.04
 soutien de famille	7.04
 spam	7.04
 spectacle de marionnettes	7.04
+spectacle de variétés	7.04
+sphynx	7.04
+spinner	7.04
 spitz nain	7.04
 spot publicitaire	7.04
 spray anti-moustiques	7.04
+sprint final	7.04
 spécifications	7.04
 stage de formation	7.04
 standard téléphonique	7.04
@@ -5858,6 +6619,7 @@ station thermale	7.04
 stationnement interdit	7.04
 stats	7.04
 steak haché	7.04
+steak tartare	7.04
 stigmatisation	7.04
 stimulateur cardiaque	7.04
 stockage en ligne	7.04
@@ -5871,11 +6633,13 @@ structure gonflable	7.04
 studio de cinéma	7.04
 style de vie	7.04
 stylo-plume	7.04
+stèle commémorative	7.04
 substance cancérogène	7.04
 substrat rocheux	7.04
 subvenir aux besoins de	7.04
 succéder à	7.04
 sucer son pouce	7.04
+sucre candi	7.04
 sucre en poudre	7.04
 sucré-salé	7.04
 sudoku	7.04
@@ -5887,8 +6651,12 @@ suivre son cours	7.04
 sujet de plainte	7.04
 sujet à	7.04
 super-héros	7.04
+supercar	7.04
 supermodèle	7.04
+superprédateur	7.04
 support technique	7.04
+suprémaciste	7.04
+supériorité morale	7.04
 sur Internet	7.04
 sur commande	7.04
 sur demande	7.04
@@ -5913,21 +6681,31 @@ sur un petit nuage	7.04
 surcoté	7.04
 surendettement	7.04
 surexcité	7.04
+surexposé	7.04
 surfer sur internet	7.04
 surgir de nulle part	7.04
+surpâturage	7.04
+surpêche	7.04
+surtitre	7.04
 surveillant pénitentiaire	7.04
 surveiller son langage	7.04
+survendre	7.04
 susceptible de	7.04
 sweat	7.04
+swiper	7.04
 syndicat du crime	7.04
 syndrome de l'imposteur	7.04
+synovie	7.04
 système d'exploitation	7.04
+système d'éclairage	7.04
+système de ventilation	7.04
 système immunitaire	7.04
 système judiciaire	7.04
 système solaire	7.04
 séance d'entraînement	7.04
 séance d'identification	7.04
 séance de dédicaces	7.04
+séance de formation	7.04
 séance de l'après-midi	7.04
 séance de sport	7.04
 séance photo	7.04
@@ -5937,6 +6715,7 @@ sécurité de l'emploi	7.04
 sécurité routière	7.04
 sécurité sociale	7.04
 séjour linguistique	7.04
+série policière	7.04
 série télé	7.04
 série télévisée	7.04
 séries éliminatoires	7.04
@@ -5959,10 +6738,12 @@ tableau noir	7.04
 tableau périodique	7.04
 tableau vivant	7.04
 tablette de chocolat	7.04
+tabouret pliant	7.04
 tache de naissance	7.04
 tache solaire	7.04
 taches de rousseur	7.04
 tacheté	7.04
+tacite reconduction	7.04
 taie d'oreiller	7.04
 taille unique	7.04
 taillé sur mesure	7.04
@@ -5982,6 +6763,7 @@ taper du pied	7.04
 taper sur les nerfs de	7.04
 tapette à mouches	7.04
 tapis de course	7.04
+tapis de sol	7.04
 tapis de yoga	7.04
 tapis rouge	7.04
 tapis roulant	7.04
@@ -5989,15 +6771,19 @@ tard dans la nuit	7.04
 tarif aérien	7.04
 tarif forfaitaire	7.04
 tarif réduit	7.04
+tarifaire	7.04
 tartiflette	7.04
+tas de ferraille	7.04
 tasse de thé	7.04
 taux d'adoption	7.04
+taux d'approbation	7.04
 taux d'attrition	7.04
 taux d'intérêt	7.04
 taux d'occupation	7.04
 taux de change	7.04
 taux de chômage	7.04
 taux de criminalité	7.04
+taux de mortalité	7.04
 taux de participation	7.04
 taux de prêt immobilier	7.04
 taux de pénétration	7.04
@@ -6006,10 +6792,13 @@ taxe d'habitation	7.04
 taxe de vente	7.04
 taxe foncière	7.04
 taïwanais	7.04
+teinture pour cheveux	7.04
+teinture à l'indigo	7.04
 temple de la renommée	7.04
 temps d'arrêt	7.04
 temps d'écran	7.04
 temps de paix	7.04
+temps de pose	7.04
 temps de travail	7.04
 temps fort	7.04
 temps libre	7.04
@@ -6019,6 +6808,7 @@ tempérament de feu	7.04
 température ambiante	7.04
 tempête de neige	7.04
 tenant du titre	7.04
+tenants et aboutissants	7.04
 tendon du jarret	7.04
 tendre la main	7.04
 tendre une embuscade	7.04
@@ -6035,12 +6825,14 @@ tenir le coup	7.04
 tenir par la main	7.04
 tenir parole	7.04
 tenir pour acquis	7.04
+tenir sa langue	7.04
 tenir sa promesse	7.04
 tenir tête	7.04
 tenir à	7.04
 tenir à distance	7.04
 tenir à l'écart	7.04
 tennis de table	7.04
+tenniswoman	7.04
 tension artérielle	7.04
 tente de camping	7.04
 tenter de	7.04
@@ -6067,6 +6859,7 @@ terre de Sienne	7.04
 terre en jachère	7.04
 terre à terre	7.04
 terre-plein central	7.04
+terreau fertile	7.04
 terres agricoles	7.04
 territoire dépendant	7.04
 test de grossesse	7.04
@@ -6079,10 +6872,12 @@ ticket de parking	7.04
 ticket restaurant	7.04
 tiens-moi au courant	7.04
 tiers payant	7.04
+tilapia	7.04
 tilde	7.04
 timbre fiscal	7.04
 tir au canon	7.04
 tir de barrage	7.04
+tir de sommation	7.04
 tir à l'arc	7.04
 tir à la corde	7.04
 tirage au sort	7.04
@@ -6100,6 +6895,7 @@ tirer un trait sur	7.04
 tirer à pile ou face	7.04
 tiret bas	7.04
 tireur d'élite	7.04
+tireur embusqué	7.04
 tiré d'affaire	7.04
 tiré par les cheveux	7.04
 tiré à quatre épingles	7.04
@@ -6133,6 +6929,7 @@ tombée de la nuit	7.04
 tondeuse	7.04
 tondeuse à gazon	7.04
 top secret	7.04
+touchdown	7.04
 touche finale	7.04
 touche muet	7.04
 toucher du bois	7.04
@@ -6145,6 +6942,7 @@ tour de cou	7.04
 tour de forage	7.04
 tour de guet	7.04
 tour de magie	7.04
+tour de passe-passe	7.04
 tour de poitrine	7.04
 tour de reins	7.04
 tour de taille	7.04
@@ -6199,10 +6997,15 @@ toutes taxes comprises	7.04
 tracasseries	7.04
 trace de pas	7.04
 traction avant	7.04
+trading	7.04
+trafic d'êtres humains	7.04
 trafiquant de drogue	7.04
 trahir ses principes	7.04
 train de banlieue	7.04
+train de marchandises	7.04
+train omnibus	7.04
 train à grande vitesse	7.04
+train-train quotidien	7.04
 trait d'union	7.04
 trait de caractère	7.04
 trait distinctif	7.04
@@ -6212,6 +7015,7 @@ traite négrière	7.04
 traiter de	7.04
 trajet domicile-travail	7.04
 tramway à câble	7.04
+tranchant comme un rasoir	7.04
 tranche d'âge	7.04
 tranquillité d'esprit	7.04
 transfert d'argent	7.04
@@ -6229,8 +7033,13 @@ travail d'équipe	7.04
 travail de bureau	7.04
 travail de nuit	7.04
 travail de terrain	7.04
+travail dissimulé	7.04
 travail du bois	7.04
+travail humanitaire	7.04
 travail préparatoire	7.04
+travail saisonnier	7.04
+travail temporaire	7.04
+travail à temps partiel	7.04
 travailler au noir	7.04
 travailler d'arrache-pied	7.04
 travailler de chez soi	7.04
@@ -6242,6 +7051,7 @@ travaux d'aiguille	7.04
 travaux d'intérêt général	7.04
 travaux dirigés	7.04
 travaux forcés	7.04
+travaux publics	7.04
 traverser l'esprit	7.04
 traverser une période difficile	7.04
 traverser à gué	7.04
@@ -6256,14 +7066,17 @@ trembler comme une feuille	7.04
 tri sélectif	7.04
 tribune principale	7.04
 trier sur le volet	7.04
+tringle à rideaux	7.04
 tristement célèbre	7.04
 trié sur le volet	7.04
+trois fois rien	7.04
 troisième cycle	7.04
 troisième âge	7.04
 tronc d'arbre	7.04
 trop de	7.04
 trop sûr de soi	7.04
 trottinette électrique	7.04
+trottoir roulant	7.04
 trou de mémoire	7.04
 trou de serrure	7.04
 trou de ver	7.04
@@ -6271,6 +7084,7 @@ trou du cul	7.04
 trou noir	7.04
 trou perdu	7.04
 trou à rats	7.04
+trouble obsessionnel compulsif	7.04
 trousse de secours	7.04
 trouver chaussure à son pied	7.04
 trouver du travail	7.04
@@ -6279,6 +7093,8 @@ trouver le sommeil	7.04
 trouver le temps long	7.04
 trouver refuge	7.04
 trouver son rythme	7.04
+trouver un compromis	7.04
+trouver un emploi	7.04
 truffe au chocolat	7.04
 truffé de	7.04
 très bien	7.04
@@ -6286,6 +7102,7 @@ très demandé	7.04
 tu sais	7.04
 tu sais quoi	7.04
 tube à essai	7.04
+tubéreuse	7.04
 tuer dans l'œuf	7.04
 tuer le temps	7.04
 tueur à gages	7.04
@@ -6293,6 +7110,8 @@ tuteur légal	7.04
 tuto	7.04
 tutoriel	7.04
 tuyau d'arrosage	7.04
+tuyau d'évacuation	7.04
+tuyau souple	7.04
 tweet	7.04
 tweeter	7.04
 type bien	7.04
@@ -6300,9 +7119,12 @@ tâche ménagère	7.04
 tâches ménagères	7.04
 tâter le terrain	7.04
 télécommunications	7.04
+télécoms	7.04
+téléconseiller	7.04
 téléguidé	7.04
 téléphone fixe	7.04
 téléphone portable	7.04
+téléréalité	7.04
 télétravailler	7.04
 téléverser	7.04
 télévision par câble	7.04
@@ -6310,6 +7132,7 @@ témoigner de	7.04
 témoin du marié	7.04
 témoin oculaire	7.04
 tête baissée	7.04
+tête de gondole	7.04
 tête de linotte	7.04
 tête de mât	7.04
 tête de série	7.04
@@ -6321,7 +7144,9 @@ tôt ou tard	7.04
 un de ces quatre	7.04
 un peu partout	7.04
 un tas de	7.04
+undercut	7.04
 une fois pour toutes	7.04
+uniforme militaire	7.04
 union civile	7.04
 union libre	7.04
 unique en son genre	7.04
@@ -6338,12 +7163,17 @@ vague de chaleur	7.04
 vaisseau sanguin	7.04
 valet de chambre	7.04
 valeur par défaut	7.04
+valeur symbolique	7.04
 valeur sûre	7.04
+valeurs morales	7.04
 valeurs nutritionnelles	7.04
 valise cabine	7.04
 valoir la peine	7.04
 valoir le coup	7.04
 valoir mieux	7.04
+vapotage	7.04
+vapoter	7.04
+vapoteur	7.04
 vapoteuse	7.04
 vas-y	7.04
 vedette de cinéma	7.04
@@ -6377,18 +7207,23 @@ ver blanc	7.04
 ver de terre	7.04
 verbe auxiliaire	7.04
 verbe modal	7.04
+vermicelles	7.04
+vermifuger	7.04
 vernis à ongles	7.04
 verre de contact	7.04
 verre doseur	7.04
 verre à pied	7.04
+verres progressifs	7.04
 vers le bas	7.04
 vers le haut	7.04
 verser des larmes	7.04
 verser un acompte	7.04
 version bêta	7.04
+version d'essai	7.04
 versé dans	7.04
 vert olive	7.04
 veste de costume	7.04
+vestibulaire	7.04
 veuillez	7.04
 veuillez patienter	7.04
 veuve	7.04
@@ -6413,17 +7248,21 @@ vie de famille	7.04
 vie nocturne	7.04
 vie privée	7.04
 vie quotidienne	7.04
+vie sexuelle	7.04
 vie sociale	7.04
+vie spirituelle	7.04
 vieille fille	7.04
 vieille ville	7.04
 vieux comme le monde	7.04
 vieux jeu	7.04
 vif d'esprit	7.04
+village vacances	7.04
 ville natale	7.04
 vin blanc	7.04
 vin chaud	7.04
 vin mousseux	7.04
 vin pétillant	7.04
+vin rosé	7.04
 vin rouge	7.04
 vingt et un	7.04
 vingt-quatre heures sur vingt-quatre	7.04
@@ -6438,16 +7277,23 @@ viser à	7.04
 visio	7.04
 visite guidée	7.04
 visite médicale	7.04
+visière de protection	7.04
 vitesse de téléchargement	7.04
+vitesse maximale	7.04
 vivacité d'esprit	7.04
+vivier de talents	7.04
 vivre aux crochets de	7.04
 vivre d'amour et d'eau fraîche	7.04
 vivre ensemble	7.04
 vivre sa vie	7.04
 vivre un enfer	7.04
+vlog	7.04
 voie d'eau	7.04
 voie de garage	7.04
+voie fluviale	7.04
+voie maritime	7.04
 voie navigable	7.04
+voie publique	7.04
 voie rapide	7.04
 voie sans issue	7.04
 voies de fait	7.04
@@ -6465,11 +7311,14 @@ voiture de fonction	7.04
 voiture de location	7.04
 voiture de patrouille	7.04
 voiture de police	7.04
+voiture diesel	7.04
 voiture hybride	7.04
 voiture à hayon	7.04
 voiture électrique	7.04
+voix grave	7.04
 voix off	7.04
 voix passive	7.04
+vol charter	7.04
 vol d'identité	7.04
 vol à l'étalage	7.04
 vol à la tire	7.04
@@ -6505,9 +7354,12 @@ vélo électrique	7.04
 véner	7.04
 vérifier par recoupement	7.04
 vésicule biliaire	7.04
+véto	7.04
+vététiste	7.04
 vêtements d'occasion	7.04
 vœu pieux	7.04
 week-end prolongé	7.04
+whisky écossais	7.04
 widget	7.04
 wifi	7.04
 wok	7.04
@@ -6517,21 +7369,27 @@ y laisser des plumes	7.04
 y laisser sa peau	7.04
 y passer	7.04
 zone de confort	7.04
+zone de couverture	7.04
+zone de non-droit	7.04
 zone de pêche	7.04
+zone frontalière	7.04
 zone humide	7.04
 zone industrielle	7.04
 zone piétonne	7.04
 zone rouge	7.04
 zone rurale	7.04
 zone résidentielle	7.04
+zone tempérée	7.04
 zone urbaine	7.04
 Écosse	7.04
 Égypte	7.04
+Épiphanie	7.04
 Île-de-France	7.04
 à bas prix	7.04
 à bien des égards	7.04
 à bientôt	7.04
 à bon entendeur	7.04
+à bon entendeur salut	7.04
 à bord	7.04
 à bout	7.04
 à bout de forces	7.04
@@ -6555,6 +7413,7 @@ zone urbaine	7.04
 à côté	7.04
 à côté de la plaque	7.04
 à demain	7.04
+à demi-mot	7.04
 à deux doigts de	7.04
 à domicile	7.04
 à double tranchant	7.04
@@ -6620,6 +7479,7 @@ zone urbaine	7.04
 à la queue leu leu	7.04
 à la retraite	7.04
 à la rigueur	7.04
+à la sauvette	7.04
 à la suite de	7.04
 à la va-vite	7.04
 à long terme	7.04
@@ -6708,6 +7568,7 @@ zone urbaine	7.04
 âge légal	7.04
 âme perdue	7.04
 âme sœur	7.04
+âprement disputé	7.04
 ça alors	7.04
 ça dépend	7.04
 ça fait longtemps	7.04
@@ -6723,6 +7584,7 @@ zone urbaine	7.04
 ça ne me dit rien	7.04
 ça se comprend	7.04
 ça se fête	7.04
+ça se tient	7.04
 ça sert de leçon	7.04
 ça suffit	7.04
 ça te dit	7.04
@@ -6755,6 +7617,7 @@ zone urbaine	7.04
 école publique	7.04
 école élémentaire	7.04
 écologisme	7.04
+écologue	7.04
 économie des petits boulots	7.04
 écoresponsable	7.04
 écouter aux portes	7.04
@@ -6764,6 +7627,7 @@ zone urbaine	7.04
 écran tactile	7.04
 écrire en toutes lettres	7.04
 écrit à la main	7.04
+éditeur de texte	7.04
 éducation des enfants	7.04
 égal à soi-même	7.04
 égalité d'humeur	7.04
@@ -6772,6 +7636,7 @@ zone urbaine	7.04
 électeur inscrit	7.04
 élection primaire	7.04
 élections de mi-mandat	7.04
+élections législatives	7.04
 électricité statique	7.04
 élever la voix	7.04
 élimination directe	7.04
@@ -6781,8 +7646,10 @@ zone urbaine	7.04
 éléphant dans la pièce	7.04
 émettre l'hypothèse	7.04
 émission de télé	7.04
+émission en direct	7.04
 émission spéciale	7.04
 émission télévisée	7.04
+émissions de carbone	7.04
 émoticône	7.04
 énergie cinétique	7.04
 énergie nucléaire	7.04
@@ -6833,6 +7700,7 @@ zone urbaine	7.04
 étroitesse d'esprit	7.04
 étude de marché	7.04
 études de troisième cycle	7.04
+études secondaires	7.04
 évacuation des eaux	7.04
 être au bout du fil	7.04
 être au courant	7.04
@@ -6885,6 +7753,7 @@ zone urbaine	7.04
 œil nu	7.04
 œil pour œil	7.04
 œillet d'Inde	7.04
+œsophagite	7.04
 œuf au plat	7.04
 œuf de Pâques	7.04
 œuf dur	7.04
